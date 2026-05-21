@@ -7,9 +7,9 @@
   <title>Tinh Hoa Việt - Tiểu sử</title>
   <link rel="icon" href="favicon.png" type="image/png" />
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;0,700;1,400;1,600&amp;family=Manrope:wght@400;500;600;700&amp;display=swap"
-    rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link
     href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
     rel="stylesheet" />
@@ -69,9 +69,9 @@
             "on-tertiary": "#ffffff"
           },
           fontFamily: {
-            "headline": ["Newsreader", "serif"],
-            "body": ["Manrope", "sans-serif"],
-            "label": ["Manrope", "sans-serif"]
+            "headline": ["Playfair Display", "serif"],
+            "body": ["Inter", "sans-serif"],
+            "label": ["Inter", "sans-serif"]
           },
           borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
         },
@@ -86,11 +86,14 @@
     body {
       background-color: #fcf9f0;
       color: #1c1c17;
-      font-family: 'Manrope', sans-serif;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
     }
 
     .serif-text {
-      font-family: 'Newsreader', serif;
+      font-family: 'Playfair Display', serif;
     }
 
     /* Page Transition Animation CSS */
@@ -105,7 +108,7 @@
       transform: translateY(0);
     }
 
-    /* Custom Scrollbar cho Tabs */
+    /* Custom Scrollbar */
     .custom-scrollbar::-webkit-scrollbar {
       height: 6px;
       width: 6px;
@@ -115,25 +118,206 @@
       border-radius: 4px;
     }
     .custom-scrollbar::-webkit-scrollbar-thumb {
-      background: rgba(139, 26, 26, 0.4); 
+      background: rgba(105, 0, 8, 0.2); 
       border-radius: 4px;
     }
     .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-      background: rgba(139, 26, 26, 0.8); 
+      background: rgba(105, 0, 8, 0.5); 
+    }
+
+    /* Dropdown Animation */
+    #dropdown-menu {
+      transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      transform: translateY(-10px) scale(0.98);
+      opacity: 0;
+      pointer-events: none;
+    }
+    #dropdown-menu.show {
+      transform: translateY(0) scale(1);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* Sidebar Active / Inactive states */
+    .sidebar-item-active {
+      background: linear-gradient(90deg, #ffffff 0%, rgba(212, 175, 55, 0.08) 100%) !important;
+      border: 1px solid rgba(212, 175, 55, 0.45) !important;
+      box-shadow: 0 4px 15px rgba(105, 0, 8, 0.05) !important;
+      color: #690008 !important;
+    }
+    .sidebar-item-inactive {
+      border: 1px solid transparent !important;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+    .sidebar-item-inactive:hover {
+      border-color: rgba(212, 175, 55, 0.2) !important;
+      background-color: rgba(105, 0, 8, 0.03) !important;
+      color: #690008 !important;
+    }
+
+    /* Pill Tabs styling */
+    .tab-btn {
+      padding: 8px 18px !important;
+      border-radius: 9999px !important;
+      font-size: 13px !important;
+      font-weight: 700 !important;
+      letter-spacing: 0.1em !important;
+      text-transform: uppercase !important;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+      border: 1px solid transparent !important;
+      white-space: nowrap !important;
+      cursor: pointer !important;
+    }
+    .tab-btn-active {
+      background-color: #690008 !important;
+      color: #fcf9f0 !important;
+      border-color: #690008 !important;
+      box-shadow: 0 4px 12px rgba(105, 0, 8, 0.15) !important;
+    }
+    .tab-btn-inactive {
+      color: #7c7c75 !important;
+      background-color: transparent !important;
+    }
+    .tab-btn-inactive:hover {
+      color: #690008 !important;
+      background-color: rgba(105, 0, 8, 0.04) !important;
+      border-color: rgba(105, 0, 8, 0.15) !important;
+    }
+
+    /* Info Chips styling */
+    .info-chip-card {
+      background-color: #fcf9f0 !important;
+      border: 1px solid rgba(212, 175, 55, 0.25) !important;
+      border-radius: 16px !important;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02) !important;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+    .info-chip-card:hover {
+      border-color: rgba(212, 175, 55, 0.6) !important;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(212, 175, 55, 0.08) !important;
+    }
+
+    /* FAQ Buttons */
+    .faq-btn {
+      background-color: #ffffff !important;
+      border: 1px solid rgba(140, 113, 110, 0.12) !important;
+      border-radius: 12px !important;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+    .faq-btn:hover {
+      border-color: rgba(212, 175, 55, 0.5) !important;
+      color: #690008 !important;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(105, 0, 8, 0.04) !important;
+    }
+
+    /* Float Chat Button Pulse Glow */
+    @keyframes pulse-gold-glow {
+      0% {
+        box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.5);
+      }
+      70% {
+        box-shadow: 0 0 0 15px rgba(212, 175, 55, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
+      }
+    }
+    #float-chat-btn {
+      background: linear-gradient(135deg, #690008, #8b1a1a) !important;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      animation: pulse-gold-glow 2.5s infinite;
+    }
+    #float-chat-btn:hover {
+      transform: scale(1.1) rotate(3deg);
+      border-color: rgba(212, 175, 55, 0.8);
+    }
+
+    /* Table styling */
+    .table-premium {
+      border-collapse: separate !important;
+      border-spacing: 0 !important;
+      border-radius: 12px !important;
+      overflow: hidden !important;
+      border: 1px solid rgba(140, 113, 110, 0.15) !important;
+    }
+    .table-premium th {
+      background-color: #f6f3ea !important;
+      color: #690008 !important;
+      font-weight: 700 !important;
+      border-bottom: 2px solid rgba(105, 0, 8, 0.1) !important;
+    }
+    .table-premium td {
+      border-bottom: 1px solid rgba(140, 113, 110, 0.1) !important;
+    }
+    .table-premium tr:last-child td {
+      border-bottom: none !important;
+    }
+
+    /* Quiz Card & Buttons */
+    .quiz-card {
+      background-color: #ffffff !important;
+      border: 1px solid rgba(140, 113, 110, 0.15) !important;
+      border-radius: 16px !important;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02) !important;
+      transition: all 0.3s ease !important;
+    }
+    .quiz-card:hover {
+      border-color: rgba(212, 175, 55, 0.3) !important;
+      box-shadow: 0 8px 30px rgba(105, 0, 8, 0.03) !important;
+    }
+    .quiz-btn-true {
+      border: 2px solid #690008 !important;
+      color: #690008 !important;
+      background: transparent !important;
+      border-radius: 10px !important;
+      transition: all 0.2s ease !important;
+    }
+    .quiz-btn-true:hover:not(:disabled) {
+      background-color: #690008 !important;
+      color: #ffffff !important;
+      box-shadow: 0 4px 12px rgba(105, 0, 8, 0.15) !important;
+    }
+    .quiz-btn-false {
+      border: 2px solid #7c7c75 !important;
+      color: #7c7c75 !important;
+      background: transparent !important;
+      border-radius: 10px !important;
+      transition: all 0.2s ease !important;
+    }
+    .quiz-btn-false:hover:not(:disabled) {
+      background-color: #7c7c75 !important;
+      color: #ffffff !important;
+      box-shadow: 0 4px 12px rgba(124, 124, 117, 0.15) !important;
+    }
+
+    /* Resource Cards */
+    .resource-card {
+      border-radius: 16px !important;
+      border: 1px solid rgba(140, 113, 110, 0.15) !important;
+      background-color: #ffffff !important;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+      overflow: hidden !important;
+    }
+    .resource-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(212, 175, 55, 0.5) !important;
+      box-shadow: 0 12px 24px rgba(105, 0, 8, 0.08), 0 0 15px rgba(212, 175, 55, 0.1) !important;
     }
   </style>
 </head>
 
 <body class="bg-background">
   <nav
-    class="flex justify-between items-center px-4 md:px-8 py-4 w-full sticky top-0 bg-[#fcf9f0] dark:bg-stone-900/90 z-50 backdrop-blur-md border-b border-outline-variant/10">
+    class="flex justify-between items-center px-4 md:px-8 py-4 w-full sticky top-0 bg-[#fcf9f0]/90 dark:bg-stone-900/90 z-50 backdrop-blur-md border-b border-outline-variant/10">
     <div class="flex items-center gap-4">
       <!-- Hamburger Menu -->
       <div class="relative">
         <button id="menu-btn" class="flex items-center justify-center w-10 h-10 text-[#690008] hover:bg-[#690008]/10 rounded-lg transition-colors">
           <span class="material-symbols-outlined text-3xl">menu</span>
         </button>
-        <div id="dropdown-menu" class="hidden absolute top-full left-0 mt-2 w-64 bg-[#fcf9f0] border border-[#690008]/20 rounded-xl shadow-2xl overflow-hidden z-50">
+        <div id="dropdown-menu" class="absolute top-full left-0 mt-2 w-64 bg-[#fcf9f0]/95 border border-[#690008]/20 rounded-xl shadow-2xl overflow-hidden z-50 backdrop-blur-xl">
           <div class="p-2 space-y-1">
             <a href="index.html" class="flex items-center px-4 py-3 text-[13px] font-bold tracking-[0.2em] text-stone-700 hover:text-[#690008] hover:bg-[#690008]/10 rounded-lg transition-all uppercase">Trang Chủ</a>
             <a href="tailieu.html" class="flex items-center px-4 py-3 text-[13px] font-bold tracking-[0.2em] text-stone-700 hover:text-[#690008] hover:bg-[#690008]/10 rounded-lg transition-all uppercase">Tài Liệu</a>
@@ -152,7 +336,7 @@
       </a>
     </div>
     <div class="hidden md:flex gap-12 items-center">
-      <a id="nav-bio" class="cursor-pointer text-[#690008] dark:text-[#8b1a1a] font-bold border-b-2 border-[#690008] pb-1 font-sans text-[16px] uppercase tracking-[0.2em]">TIỂU SỚ & DẤU ẤN</a>
+      <a id="nav-bio" class="cursor-pointer text-[#690008] dark:text-[#8b1a1a] font-bold border-b-2 border-[#690008] pb-1 font-sans text-[16px] uppercase tracking-[0.2em]">TIỂU SỬ & DẤU ẤN</a>
       <a id="nav-chat" class="cursor-pointer text-stone-600 dark:text-stone-400 font-bold hover:text-[#690008] transition-colors duration-300 font-sans text-[16px] uppercase tracking-[0.2em]">Hỏi ĐÁP CÙNG AI</a>
     </div>
     <div class="flex items-center gap-4"></div>
@@ -162,8 +346,8 @@
       const btn = document.getElementById('menu-btn');
       const menu = document.getElementById('dropdown-menu');
       if(btn && menu){
-        btn.addEventListener('click', e => { e.stopPropagation(); menu.classList.toggle('hidden'); });
-        document.addEventListener('click', () => menu.classList.add('hidden'));
+        btn.addEventListener('click', e => { e.stopPropagation(); menu.classList.toggle('show'); });
+        document.addEventListener('click', () => menu.classList.remove('show'));
         menu.addEventListener('click', e => e.stopPropagation());
       }
     })();
@@ -192,7 +376,7 @@
     <!-- Main Content Area -->
     <main id="main-content" class="lg:ml-72 flex-1 p-4 md:p-8 lg:p-16 max-w-[1600px] mx-auto w-full overflow-hidden page-transition">
       <!-- Hero Section -->
-      <header class="mb-16 relative overflow-hidden flex flex-col items-center text-center">
+      <header class="mb-16 relative flex flex-col items-center text-center">
         <div
           class="absolute -top-24 -right-24 w-96 h-96 bg-primary-container/5 rounded-full blur-3xl pointer-events-none">
         </div>
@@ -202,7 +386,7 @@
           <img id="infographic-element" src="" alt="Poster" class="w-full h-auto rounded-2xl shadow-2xl border border-outline-variant/20 transition-transform duration-500 hover:scale-[1.01]" />
         </div>
 
-        <h1 id="hero-name" class="serif-text text-8xl font-bold text-primary mb-6 tracking-tight"></h1>
+        <h1 id="hero-name" class="serif-text text-5xl md:text-7xl lg:text-8xl font-bold text-primary mb-6 tracking-tight leading-[1.2] pt-4 pb-2"></h1>
         <div class="flex items-center gap-4 mb-8">
           <div class="h-px w-12 bg-outline-variant/40"></div>
           <span id="hero-title"
@@ -229,11 +413,11 @@
           <div class="col-span-12 lg:col-span-7 space-y-8">
             <p id="bio-desc" class="font-sans text-stone-700 leading-relaxed text-lg"></p>
             <div class="grid grid-cols-2 gap-6">
-              <div class="bg-surface-container-low p-6 rounded-lg text-center shadow-sm">
+              <div class="info-chip-card p-6 text-center shadow-sm">
                 <span class="text-[14px] font-bold text-secondary uppercase tracking-widest block mb-2">Sinh thời</span>
                 <span id="bio-lifespan" class="serif-text text-2xl text-primary font-semibold"></span>
               </div>
-              <div class="bg-surface-container-low p-6 rounded-lg text-center shadow-sm">
+              <div class="info-chip-card p-6 text-center shadow-sm">
                 <span class="text-[14px] font-bold text-secondary uppercase tracking-widest block mb-2">Quê quán</span>
                 <span id="bio-hometown" class="serif-text text-2xl text-primary font-semibold"></span>
               </div>
@@ -356,9 +540,9 @@
         const a = document.createElement('a');
 
         if (isActive) {
-          a.className = "cursor-pointer bg-[#ffffff] dark:bg-stone-700 text-[#690008] dark:text-white lg:rounded-l-full rounded-full shrink-0 lg:ml-4 shadow-sm flex items-center px-4 py-3 lg:px-8 lg:py-4 transition-all duration-200 border border-outline-variant/10 lg:border-none";
+          a.className = "cursor-pointer sidebar-item-active lg:rounded-l-full rounded-full shrink-0 lg:ml-4 flex items-center px-4 py-3 lg:px-8 lg:py-4 transition-all duration-200";
         } else {
-          a.className = "cursor-pointer text-stone-500 dark:text-stone-400 hover:translate-y-[1px] lg:hover:translate-y-0 lg:hover:translate-x-1 hover:bg-[#f1eee5] dark:hover:bg-stone-700 transition-all duration-200 flex items-center px-4 py-3 lg:px-8 lg:py-4 lg:ml-4 shrink-0 rounded-full lg:rounded-l-full bg-surface-container-high/50 lg:bg-transparent";
+          a.className = "cursor-pointer sidebar-item-inactive text-stone-500 dark:text-stone-400 lg:hover:translate-x-1 flex items-center px-4 py-3 lg:px-8 lg:py-4 lg:ml-4 shrink-0 rounded-full lg:rounded-l-full bg-surface-container-high/50 lg:bg-transparent";
         }
 
         a.innerHTML = `
@@ -416,11 +600,11 @@
       const achList = document.getElementById('achievements-list');
       person.achievements.forEach((ach, index) => {
         const li = document.createElement('li');
-        li.className = "flex gap-4";
+        li.className = "flex gap-4 items-start";
         li.innerHTML = `
-          <span class="serif-text text-primary-fixed text-4xl font-bold opacity-40">0${index + 1}</span>
+          <span class="serif-text text-[#d4af37] text-5xl font-bold leading-none opacity-90 select-none pt-1">0${index + 1}</span>
           <div>
-            <h5 class="font-sans font-bold text-lg mb-1">${ach.title}</h5>
+            <h5 class="font-sans font-bold text-lg mb-1 text-white">${ach.title}</h5>
             <p class="text-white/70 text-sm leading-relaxed">${ach.desc}</p>
           </div>
         `;
@@ -431,12 +615,12 @@
       const faqList = document.getElementById('faq-list');
       person.faqs.forEach(faq => {
         const btn = document.createElement('button');
-        btn.className = "w-full text-left p-4 bg-surface-container-lowest rounded-lg text-sm font-semibold text-stone-700 hover:text-primary transition-colors flex justify-between items-center group";
+        btn.className = "w-full text-left p-4 faq-btn text-sm font-semibold text-stone-700 flex justify-between items-center group mb-3 shadow-sm";
         // Click to jump to AI Chatbot section
         btn.onclick = () => smoothNavigate(`code_chatbot.html?id=${currentId}&q=${encodeURIComponent(faq)}`);
         btn.innerHTML = `
           <span>${faq}</span>
-          <span class="material-symbols-outlined text-xs group-hover:translate-x-1 transition-transform">arrow_forward</span>
+          <span class="material-symbols-outlined text-xs group-hover:translate-x-1 transition-transform text-[#690008]">arrow_forward</span>
         `;
         faqList.appendChild(btn);
       });
@@ -502,28 +686,28 @@
                    innerHtml += `</div>`;
                 }
                 else if (blk.type === 'table_task') {
-                   innerHtml += `<div class="bg-tertiary-container/10 border-l-4 border-tertiary p-6 rounded-r-lg">`;
-                   innerHtml += `  <div class="flex items-center gap-2 text-tertiary font-bold mb-2"><span class="material-symbols-outlined">edit_note</span> Nhiệm vụ học tập</div>`;
-                   innerHtml += `  <p class="text-stone-700 font-medium mb-4">${blk.task}</p>`;
-                   if (blk.taskUrl) {
-                      innerHtml += `<a href="${blk.taskUrl}" target="_blank" class="inline-flex items-center gap-2 mb-4 px-5 py-2 bg-[#00c4cc] text-white font-bold rounded-lg shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all"><span class="material-symbols-outlined text-[20px]">open_in_new</span> Thực hành trên Canva</a>`;
-                   }
-                   innerHtml += `  <div class="overflow-x-auto"><table class="w-full text-left border-collapse border border-outline-variant/50 bg-white">`;
-                   innerHtml += `    <thead class="bg-surface-container-highest"><tr>${blk.headers.map(h => `<th class="p-3 border border-outline-variant/30 text-sm text-stone-700 font-bold">${h}</th>`).join('')}</tr></thead>`;
-                   innerHtml += `    <tbody>${blk.rows.map(r => `<tr>${r.map(c => `<td class="p-4 border border-outline-variant/30 text-sm text-stone-500 italic">${c}</td>`).join('')}</tr>`).join('')}</tbody>`;
-                   innerHtml += `  </table></div>`;
-                   innerHtml += `</div>`;
-                }
+                    innerHtml += `<div class="bg-tertiary-container/10 border-l-4 border-tertiary p-6 rounded-r-lg">`;
+                    innerHtml += `  <div class="flex items-center gap-2 text-tertiary font-bold mb-2"><span class="material-symbols-outlined">edit_note</span> Nhiệm vụ học tập</div>`;
+                    innerHtml += `  <p class="text-stone-700 font-medium mb-4">${blk.task}</p>`;
+                    if (blk.taskUrl) {
+                       innerHtml += `<a href="${blk.taskUrl}" target="_blank" class="inline-flex items-center gap-2 mb-4 px-5 py-2 bg-[#00c4cc] text-white font-bold rounded-lg shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all"><span class="material-symbols-outlined text-[20px]">open_in_new</span> Thực hành trên Canva</a>`;
+                    }
+                    innerHtml += `  <div class="overflow-x-auto"><table class="w-full text-left table-premium bg-white">`;
+                    innerHtml += `    <thead class="bg-surface-container-highest"><tr>${blk.headers.map(h => `<th class="p-3 border border-outline-variant/30 text-sm text-stone-700 font-bold">${h}</th>`).join('')}</tr></thead>`;
+                    innerHtml += `    <tbody>${blk.rows.map(r => `<tr>${r.map(c => `<td class="p-4 border border-outline-variant/30 text-sm text-stone-500 italic">${c}</td>`).join('')}</tr>`).join('')}</tbody>`;
+                    innerHtml += `  </table></div>`;
+                    innerHtml += `</div>`;
+                 }
                 innerHtml += `</div>`;
              });
              innerHtml += `</div>`;
           }
           else if (mod.type === 'table_task') {
-             innerHtml += `<div class="overflow-x-auto mb-6"><table class="w-full text-left border border-outline-variant/50 bg-white rounded-lg overflow-hidden">`;
-             innerHtml += `  <thead class="bg-primary/5 text-primary"><tr>${mod.headers.map(h => `<th class="p-4 border-b border-outline-variant/30 text-sm font-bold">${h}</th>`).join('')}</tr></thead>`;
-             innerHtml += `  <tbody>${mod.rows.map(r => `<tr>${r.map(c => `<td class="p-4 border-b border-outline-variant/30 text-sm text-stone-700">${c}</td>`).join('')}</tr>`).join('')}</tbody>`;
-             innerHtml += `</table></div>`;
-             if (mod.task) {
+              innerHtml += `<div class="overflow-x-auto mb-6"><table class="w-full text-left table-premium bg-white">`;
+              innerHtml += `  <thead class="bg-primary/5 text-primary"><tr>${mod.headers.map(h => `<th class="p-4 border-b border-outline-variant/30 text-sm font-bold">${h}</th>`).join('')}</tr></thead>`;
+              innerHtml += `  <tbody>${mod.rows.map(r => `<tr>${r.map(c => `<td class="p-4 border-b border-outline-variant/30 text-sm text-stone-700">${c}</td>`).join('')}</tr>`).join('')}</tbody>`;
+              innerHtml += `</table></div>`;
+              if (mod.task) {
                 innerHtml += `<div class="bg-tertiary-container/10 border-l-4 border-tertiary p-6 rounded-r-lg">`;
                 innerHtml += `  <div class="flex items-center gap-2 text-tertiary font-bold mb-2"><span class="material-symbols-outlined">edit_note</span> Nhiệm vụ học tập</div>`;
                 innerHtml += `  <p class="text-stone-700">${mod.task}</p>`;
@@ -559,16 +743,16 @@
              }
              innerHtml += `<div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="quiz-${mod.id}">`;
              mod.questions.forEach((q, i) => {
-                innerHtml += `<div class="bg-surface-container p-6 rounded-xl border border-outline-variant/30 shadow-sm quiz-item" data-ans="${q.a}">`;
-                innerHtml += `  <p class="font-bold text-stone-800 mb-6 text-[15px] leading-relaxed"><span class="text-primary mr-2 bg-primary/10 px-2 py-1 rounded">Câu ${i+1}</span> ${q.q}</p>`;
-                innerHtml += `  <div class="flex gap-4">`;
-                innerHtml += `    <button class="flex-1 py-3 rounded-lg font-bold border-2 border-primary text-primary hover:bg-primary hover:text-white transition-all active:scale-95" onclick="checkAnswer(this, 'Đ')">Đúng</button>`;
-                innerHtml += `    <button class="flex-1 py-3 rounded-lg font-bold border-2 border-stone-400 text-stone-500 hover:bg-stone-500 hover:text-white transition-all active:scale-95" onclick="checkAnswer(this, 'S')">Sai</button>`;
-                innerHtml += `  </div>`;
-                innerHtml += `  <div class="feedback-msg mt-4 text-center rounded-lg p-3 hidden"></div>`;
-                innerHtml += `</div>`;
-             });
-             innerHtml += `</div>`;
+                 innerHtml += `<div class="quiz-card p-6 quiz-item" data-ans="${q.a}">`;
+                 innerHtml += `  <p class="font-bold text-stone-800 mb-6 text-[15px] leading-relaxed"><span class="text-[#690008] mr-2 bg-[#690008]/10 px-2 py-1 rounded">Câu ${i+1}</span> ${q.q}</p>`;
+                 innerHtml += `  <div class="flex gap-4">`;
+                 innerHtml += `    <button class="flex-1 py-3 quiz-btn-true font-bold active:scale-95" onclick="checkAnswer(this, 'Đ')">Đúng</button>`;
+                 innerHtml += `    <button class="flex-1 py-3 quiz-btn-false font-bold active:scale-95" onclick="checkAnswer(this, 'S')">Sai</button>`;
+                 innerHtml += `  </div>`;
+                 innerHtml += `  <div class="feedback-msg mt-4 text-center rounded-lg p-3 hidden"></div>`;
+                 innerHtml += `</div>`;
+              });
+              innerHtml += `</div>`;
           }
           else if (mod.type === 'integration') {
              innerHtml += `<div class="grid grid-cols-1 md:grid-cols-2 gap-8">`;
@@ -617,9 +801,9 @@
          
          Array.from(dynamicTabs.children).forEach(btn => {
             if (btn.dataset.target === activeId) {
-               btn.className = "cursor-pointer pb-4 border-b-2 border-primary text-primary font-bold text-sm tracking-wide transition-colors uppercase whitespace-nowrap px-2";
+               btn.className = "tab-btn tab-btn-active";
             } else {
-               btn.className = "cursor-pointer pb-4 border-b-2 border-transparent text-stone-400 hover:text-stone-600 font-bold text-sm tracking-wide transition-colors uppercase whitespace-nowrap px-2";
+               btn.className = "tab-btn tab-btn-inactive";
             }
          });
       }
@@ -628,6 +812,7 @@
          const btn = document.createElement('a');
          btn.dataset.target = sec.id;
          btn.textContent = sec.label;
+         btn.className = "tab-btn tab-btn-inactive";
          btn.onclick = () => switchTab(sec.id);
          dynamicTabs.appendChild(btn);
       });
@@ -698,7 +883,7 @@
             if (item.type === 'folder') icon = 'folder';
             
             html += `
-              <a href="${item.link}" target="_blank" class="group block relative rounded-lg overflow-hidden border border-outline-variant/20 bg-surface h-48 hover:shadow-md transition-shadow">
+              <a href="${item.link}" target="_blank" class="resource-card group block relative h-48">
                 ${item.thumbnail ? 
                   `<img src="${item.thumbnail}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="${item.title}" />` : 
                   `<div class="w-full h-full flex flex-col items-center justify-center bg-surface-container-low text-stone-400 group-hover:text-primary transition-colors">
