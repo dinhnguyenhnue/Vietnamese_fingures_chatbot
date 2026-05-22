@@ -313,6 +313,49 @@
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
+
+    /* Scientific Publications Section Styling */
+    .pub-card {
+      background: linear-gradient(135deg, rgba(28, 3, 4, 0.6) 0%, rgba(13, 1, 2, 0.6) 100%) !important;
+      border: 1px solid rgba(212, 175, 55, 0.15) !important;
+      transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+    .pub-card::after {
+      content: '';
+      position: absolute;
+      inset: 4px;
+      border: 1px solid rgba(212, 175, 55, 0.04);
+      border-radius: 12px;
+      pointer-events: none;
+      transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .pub-card:hover {
+      border-color: rgba(212, 175, 55, 0.45) !important;
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.6), 0 0 15px rgba(212, 175, 55, 0.08) !important;
+      transform: translateY(-2px);
+    }
+    .pub-card.active {
+      border-color: rgba(212, 175, 55, 0.8) !important;
+      background: linear-gradient(135deg, rgba(105, 0, 8, 0.25) 0%, rgba(28, 3, 4, 0.8) 100%) !important;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.75), 0 0 20px rgba(212, 175, 55, 0.15) !important;
+    }
+    .pub-card.active::after {
+      border-color: rgba(212, 175, 55, 0.2);
+    }
+    
+    .doc-sub-btn {
+      color: rgba(252, 249, 240, 0.6);
+      transition: all 0.3s ease;
+    }
+    .doc-sub-btn:hover {
+      color: #d4af37;
+      background-color: rgba(212, 175, 55, 0.05);
+    }
+    .doc-sub-btn.active {
+      background-color: #d4af37;
+      color: #120102;
+      box-shadow: 0 4px 12px rgba(212, 175, 55, 0.25);
+    }
   </style>
 </head>
 
@@ -460,6 +503,112 @@
       </div>
     </div>
 
+    <!-- Scientific Publications Section -->
+    <section class="mt-20 mb-24 relative z-10">
+      <!-- Title -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10 border-b border-accent/15 pb-6">
+        <div>
+          <div class="flex items-center gap-2 text-accent text-xs font-bold tracking-[0.25em] uppercase mb-1">
+            <span class="material-symbols-outlined text-[16px]">menu_book</span>
+            Nghiên cứu &amp; Phát triển
+          </div>
+          <h2 class="serif-text text-3xl md:text-4xl font-bold text-white tracking-wide">Công Bố Khoa Học</h2>
+        </div>
+        <p class="text-[#fcf9f0]/60 text-xs md:text-sm max-w-xl md:text-right leading-relaxed font-body">
+          Các nghiên cứu khoa học chính thức về giải pháp xây dựng trợ lý ảo thông minh (chatbot) hỗ trợ học tập và tìm hiểu lịch sử, văn hóa dân tộc Việt Nam.
+        </p>
+      </div>
+
+      <!-- Publication Layout Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left: Publications List Selection (4 cols) -->
+        <div class="lg:col-span-4 flex flex-col gap-4">
+          <!-- Card 1 -->
+          <button onclick="switchPub(1)" id="pub-card-1" class="pub-card active text-left p-5 rounded-2xl border transition-all duration-500 relative overflow-hidden group flex flex-col justify-between h-full">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-accent/10 border border-accent/30 flex items-center justify-center text-accent shrink-0 group-hover:scale-110 transition-transform duration-300">
+                <span class="material-symbols-outlined">description</span>
+              </div>
+              <div class="space-y-1">
+                <p class="text-[9px] font-bold text-accent tracking-widest uppercase">Công bố số 1</p>
+                <h3 class="font-headline text-[#fcf9f0] font-semibold text-base leading-snug group-hover:text-accent transition-colors duration-300">Nghiên cứu khoa học số I</h3>
+                <p class="text-[#fcf9f0]/45 text-[11px] leading-relaxed pt-2 font-body line-clamp-2">Khảo sát, thiết kế và xây dựng trợ lý ảo hỗ trợ học sinh THPT học lịch sử dân tộc qua đối thoại trực tiếp.</p>
+              </div>
+            </div>
+          </button>
+          
+          <!-- Card 2 -->
+          <button onclick="switchPub(2)" id="pub-card-2" class="pub-card text-left p-5 rounded-2xl border transition-all duration-500 relative overflow-hidden group flex flex-col justify-between h-full">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-accent/10 border border-accent/30 flex items-center justify-center text-accent shrink-0 group-hover:scale-110 transition-transform duration-300">
+                <span class="material-symbols-outlined">description</span>
+              </div>
+              <div class="space-y-1">
+                <p class="text-[9px] font-bold text-accent tracking-widest uppercase">Công bố số 2</p>
+                <h3 class="font-headline text-[#fcf9f0] font-semibold text-base leading-snug group-hover:text-accent transition-colors duration-300">Nghiên cứu khoa học số II</h3>
+                <p class="text-[#fcf9f0]/45 text-[11px] leading-relaxed pt-2 font-body line-clamp-2">Nâng cấp cơ sở dữ liệu lớn và thuật toán truy vấn thông minh đa chiều cho chatbot danh nhân lịch sử.</p>
+              </div>
+            </div>
+          </button>
+          
+          <!-- Card 3 -->
+          <button onclick="switchPub(3)" id="pub-card-3" class="pub-card text-left p-5 rounded-2xl border transition-all duration-500 relative overflow-hidden group flex flex-col justify-between h-full">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-accent/10 border border-accent/30 flex items-center justify-center text-accent shrink-0 group-hover:scale-110 transition-transform duration-300">
+                <span class="material-symbols-outlined">description</span>
+              </div>
+              <div class="space-y-1">
+                <p class="text-[9px] font-bold text-accent tracking-widest uppercase">Công bố số 3</p>
+                <h3 class="font-headline text-[#fcf9f0] font-semibold text-base leading-snug group-hover:text-accent transition-colors duration-300">Nghiên cứu khoa học số III</h3>
+                <p class="text-[#fcf9f0]/45 text-[11px] leading-relaxed pt-2 font-body line-clamp-2">Khảo sát thực nghiệm diện rộng, đánh giá mức độ tương tác học tập và hiệu quả giáo dục của học sinh THPT.</p>
+              </div>
+            </div>
+          </button>
+        </div>
+
+        <!-- Right: Active Document Viewer (8 cols) -->
+        <div class="lg:col-span-8 bg-gradient-to-b from-[#1c0304] to-[#0d0102] border border-accent/20 rounded-3xl p-6 md:p-8 shadow-2xl relative flex flex-col justify-between">
+          <!-- Inner border accent -->
+          <div class="absolute inset-2 border border-accent/5 rounded-2xl pointer-events-none"></div>
+
+          <!-- Document Header Info -->
+          <div class="mb-6 relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div>
+              <h3 id="current-pub-title" class="font-headline text-xl text-white font-bold tracking-wide">Nghiên cứu khoa học số I</h3>
+              <p id="current-pub-desc" class="text-accent/70 text-xs tracking-wider mt-1 font-body">Khảo sát, thiết kế và xây dựng trợ lý ảo hỗ trợ học sinh THPT học lịch sử dân tộc qua đối thoại trực tiếp.</p>
+            </div>
+            <!-- Switch Document Stage Tabs -->
+            <div class="flex gap-1 p-1 bg-black/40 border border-accent/15 rounded-xl max-w-max self-start md:self-auto shrink-0">
+              <button onclick="switchDoc('bia')" id="doc-btn-bia" class="doc-sub-btn active px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-lg transition-all duration-300">Bìa</button>
+              <button onclick="switchDoc('mucluc')" id="doc-btn-mucluc" class="doc-sub-btn px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-lg transition-all duration-300">Mục Lục</button>
+              <button onclick="switchDoc('baibao')" id="doc-btn-baibao" class="doc-sub-btn px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-lg transition-all duration-300">Bài Báo</button>
+            </div>
+          </div>
+
+          <!-- Document Preview Window -->
+          <div class="relative w-full max-w-[420px] md:max-w-[580px] lg:max-w-[680px] mx-auto rounded-2xl overflow-hidden border border-accent/15 bg-black/50 shadow-inner mb-6 h-[750px] md:h-[980px] lg:h-[1150px]">
+            <iframe id="pub-iframe" class="absolute top-0 left-0 w-full h-full border-0 transition-all duration-300"
+              src="https://drive.google.com/file/d/1DKHwvbqJciH0M8igg171G-4R6HxDP1CO/preview"
+              allow="autoplay" title="Tài liệu công bố">
+            </iframe>
+          </div>
+
+          <!-- Viewer Actions -->
+          <div class="flex flex-col sm:flex-row justify-between items-center gap-4 relative z-10 border-t border-accent/15 pt-6">
+            <div class="flex items-center gap-2 text-[11px] text-[#fcf9f0]/50 font-body">
+              <span class="material-symbols-outlined text-[16px] text-accent">info</span>
+              <span>Nếu tài liệu tải chậm hoặc bị chặn hiển thị, vui lòng nhấn nút bên cạnh.</span>
+            </div>
+            <a id="pub-direct-link" href="https://drive.google.com/file/d/1DKHwvbqJciH0M8igg171G-4R6HxDP1CO/view?usp=drive_link" target="_blank"
+              class="flex items-center gap-2 px-5 py-2.5 bg-accent hover:bg-[#ebd068] text-black font-bold rounded-xl shadow-lg hover:shadow-accent/10 transition-all duration-300 text-xs tracking-wider uppercase whitespace-nowrap">
+              <span class="material-symbols-outlined text-[16px] font-bold">open_in_new</span>
+              Mở trên Google Drive ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Hero Title (Positioned far below to avoid overlap) -->
     <div class="text-center mt-32 mb-16 relative z-10">
       <h2 class="serif-text text-5xl md:text-7xl font-bold text-white mb-4 drop-shadow-lg opacity-90 leading-[1.3] pt-6 pb-2">Tinh Hoa Việt</h2>
@@ -484,6 +633,99 @@
 
   <script src="data.js"></script>
   <script>
+    // Scientific Publications Data
+    const pubData = {
+      1: {
+        title: "Nghiên cứu khoa học số I",
+        desc: "Khảo sát, thiết kế và xây dựng trợ lý ảo hỗ trợ học sinh THPT học lịch sử dân tộc qua đối thoại trực tiếp.",
+        bia: "https://drive.google.com/file/d/1DKHwvbqJciH0M8igg171G-4R6HxDP1CO/preview",
+        biaLink: "https://drive.google.com/file/d/1DKHwvbqJciH0M8igg171G-4R6HxDP1CO/view?usp=drive_link",
+        mucluc: "https://drive.google.com/file/d/1LiDXcN7w1WEEKuhCTBP8RdEdp4K0GOV6/preview",
+        muclucLink: "https://drive.google.com/file/d/1LiDXcN7w1WEEKuhCTBP8RdEdp4K0GOV6/view?usp=drive_link",
+        baibao: "https://drive.google.com/file/d/1XKJrvIaXStT9DptF4goRcQOg8Oc2-q6x/preview",
+        baibaoLink: "https://drive.google.com/file/d/1XKJrvIaXStT9DptF4goRcQOg8Oc2-q6x/view?usp=drive_link"
+      },
+      2: {
+        title: "Nghiên cứu khoa học số II",
+        desc: "Nâng cấp cơ sở dữ liệu lớn và thuật toán truy vấn thông minh đa chiều cho chatbot danh nhân lịch sử.",
+        bia: "https://drive.google.com/file/d/1WrgFirPXAaQ3bGraT0pfs0tAn8RQh3j5/preview",
+        biaLink: "https://drive.google.com/file/d/1WrgFirPXAaQ3bGraT0pfs0tAn8RQh3j5/view?usp=drive_link",
+        mucluc: "https://drive.google.com/file/d/1bXrFJHYyPXVXks48sMexKxjaWFM0wBOb/preview",
+        muclucLink: "https://drive.google.com/file/d/1bXrFJHYyPXVXks48sMexKxjaWFM0wBOb/view?usp=drive_link",
+        baibao: "https://drive.google.com/file/d/1j1qpayZ-0xsNnO42wXwvv_lhx_aEbpbV/preview",
+        baibaoLink: "https://drive.google.com/file/d/1j1qpayZ-0xsNnO42wXwvv_lhx_aEbpbV/view?usp=drive_link"
+      },
+      3: {
+        title: "Nghiên cứu khoa học số III",
+        desc: "Khảo sát thực nghiệm diện rộng, đánh giá mức độ tương tác học tập và hiệu quả giáo dục của học sinh THPT.",
+        bia: "https://drive.google.com/file/d/1jPmxuZXxsgcKZyBscuqQLj6Sk8nA0TtA/preview",
+        biaLink: "https://drive.google.com/file/d/1jPmxuZXxsgcKZyBscuqQLj6Sk8nA0TtA/view?usp=drive_link",
+        mucluc: "https://drive.google.com/file/d/1iPEdLDuQmhCcRMBy2mQyMDswvQpRdDeJ/preview",
+        muclucLink: "https://drive.google.com/file/d/1iPEdLDuQmhCcRMBy2mQyMDswvQpRdDeJ/view?usp=drive_link",
+        baibao: "https://drive.google.com/file/d/1eEe6iBgHN9Qt7Ta1MmIyAJB6nLHQdkwh/preview",
+        baibaoLink: "https://drive.google.com/file/d/1eEe6iBgHN9Qt7Ta1MmIyAJB6nLHQdkwh/view?usp=drive_link"
+      }
+    };
+
+    let currentPub = 1;
+    let currentDoc = "bia";
+
+    function updatePubViewer() {
+      const pub = pubData[currentPub];
+      const iframe = document.getElementById("pub-iframe");
+      const titleEl = document.getElementById("current-pub-title");
+      const descEl = document.getElementById("current-pub-desc");
+      const linkEl = document.getElementById("pub-direct-link");
+
+      if (!pub || !iframe || !titleEl || !descEl || !linkEl) return;
+
+      titleEl.textContent = pub.title;
+      descEl.textContent = pub.desc;
+
+      iframe.style.opacity = "0";
+      setTimeout(() => {
+        iframe.src = pub[currentDoc];
+        linkEl.href = pub[currentDoc + "Link"];
+        iframe.style.opacity = "1";
+      }, 250);
+
+      for (let i = 1; i <= 3; i++) {
+        const card = document.getElementById(`pub-card-${i}`);
+        if (card) {
+          if (i === currentPub) {
+            card.classList.add("active");
+          } else {
+            card.classList.remove("active");
+          }
+        }
+      }
+
+      const docTypes = ["bia", "mucluc", "baibao"];
+      docTypes.forEach(type => {
+        const btn = document.getElementById(`doc-btn-${type}`);
+        if (btn) {
+          if (type === currentDoc) {
+            btn.classList.add("active");
+          } else {
+            btn.classList.remove("active");
+          }
+        }
+      });
+    }
+
+    function switchPub(pubId) {
+      if (currentPub === pubId) return;
+      currentPub = pubId;
+      currentDoc = "bia";
+      updatePubViewer();
+    }
+
+    function switchDoc(docType) {
+      if (currentDoc === docType) return;
+      currentDoc = docType;
+      updatePubViewer();
+    }
+
     document.addEventListener("DOMContentLoaded", () => {
       // Dropdown Logic
       const menuBtn = document.getElementById('menu-btn');
