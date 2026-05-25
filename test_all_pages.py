@@ -3,6 +3,8 @@ import sys
 import time
 from playwright.sync_api import sync_playwright
 
+sys.stdout.reconfigure(encoding='utf-8')
+
 # Setup screenshot output directories
 OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "test_output_screenshots")
 os.makedirs(OUTPUT_DIR, exist_ok=True)
@@ -41,7 +43,7 @@ def run_tests():
             
             # Setup console error logging
             errors = []
-            page.on("pageerror", lambda err: errors.append(f"JS Error: {err.message}"))
+            page.on("pageerror", lambda err: errors.append(f"JS Error: {err.message}\nStack:\n{err.stack}"))
             page.on("console", lambda msg: errors.append(f"Console {msg.type}: {msg.text}") if msg.type == "error" else None)
             
             try:

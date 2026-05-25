@@ -500,11 +500,21 @@
             Khám phá ngay →
           </div>
         </a>
+
+        <!-- Toggle Bar for Scientific Publications -->
+        <button id="toggle-pub-btn" onclick="togglePublications()"
+          class="relative w-full rounded-2xl border border-accent/20 p-5 flex items-center justify-between shadow-lg group hover:border-accent/40 bg-gradient-to-r from-accent/5 to-transparent transition-all duration-300 cursor-pointer select-none">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-accent text-xl group-hover:scale-110 transition-transform duration-300">menu_book</span>
+            <span class="font-headline text-xs font-bold text-[#fcf9f0] uppercase tracking-wider">Công bố bài báo khoa học</span>
+          </div>
+          <span id="toggle-pub-icon" class="material-symbols-outlined text-accent transition-transform duration-300">expand_more</span>
+        </button>
       </div>
     </div>
 
     <!-- Scientific Publications Section -->
-    <section class="mt-20 mb-24 relative z-10">
+    <section id="publications-section" class="mt-20 mb-24 relative z-10 hidden transition-all duration-500">
       <!-- Title -->
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10 border-b border-accent/15 pb-6">
         <div>
@@ -580,8 +590,8 @@
             <!-- Switch Document Stage Tabs -->
             <div class="flex gap-1 p-1 bg-black/40 border border-accent/15 rounded-xl max-w-max self-start md:self-auto shrink-0">
               <button onclick="switchDoc('bia')" id="doc-btn-bia" class="doc-sub-btn active px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-lg transition-all duration-300">Bìa</button>
-              <button onclick="switchDoc('mucluc')" id="doc-btn-mucluc" class="doc-sub-btn px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-lg transition-all duration-300">Mục Lục</button>
-              <button onclick="switchDoc('baibao')" id="doc-btn-baibao" class="doc-sub-btn px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-lg transition-all duration-300">Bài Báo</button>
+              <button onclick="switchDoc('mucluc')" id="doc-btn-mucluc" class="doc-sub-btn px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-lg transition-all duration-300">Mục lục</button>
+              <button onclick="switchDoc('baibao')" id="doc-btn-baibao" class="doc-sub-btn px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-lg transition-all duration-300">Bài báo</button>
             </div>
           </div>
 
@@ -724,6 +734,27 @@
       if (currentDoc === docType) return;
       currentDoc = docType;
       updatePubViewer();
+    }
+
+    function togglePublications() {
+      const section = document.getElementById("publications-section");
+      const icon = document.getElementById("toggle-pub-icon");
+      const btn = document.getElementById("toggle-pub-btn");
+      const isHidden = section.classList.contains("hidden");
+
+      if (isHidden) {
+        section.classList.remove("hidden");
+        icon.classList.add("rotate-180");
+        btn.classList.add("border-accent/60", "bg-accent/10");
+        updatePubViewer();
+        setTimeout(() => {
+          section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 50);
+      } else {
+        section.classList.add("hidden");
+        icon.classList.remove("rotate-180");
+        btn.classList.remove("border-accent/60", "bg-accent/10");
+      }
     }
 
     document.addEventListener("DOMContentLoaded", () => {

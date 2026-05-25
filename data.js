@@ -18,7 +18,7 @@ const danhNhanData = [
     achievements: [
       { title: "Thất trảm sớ", desc: "Tờ sớ đòi chém 7 nịnh thần, thể hiện khí tiết lẫm liệt của người trí thức trước cường quyền." },
       { title: "Trường tư thục Huỳnh Cung", desc: "Mở trường dạy học cho dân thường, không phân biệt giàu nghèo, đặt nền móng cho giáo dục tư nhân." },
-      { title: "Tiều Ẩn Thi Tập", desc: "Để lại những áng thơ thanh cao, phản ánh tâm hồn yêu thiên nhiên và nỗi lòng với dân nước." }
+      { title: "Tiều Ẩn thi tập", desc: "Để lại những áng thơ thanh cao, phản ánh tâm hồn yêu thiên nhiên và nỗi lòng với dân nước." }
     ],
     faqs: [
       "Vì sao ông được gọi là \"Vạn thế sư biểu\"?",
@@ -34,12 +34,12 @@ const danhNhanData = [
       { label: "Thụy", value: "Văn Trinh" },
       { label: "Sinh - Mất", value: "1292 – 1370" },
       { label: "Quê quán", value: "Thanh Đàm (nay thuộc Thanh Trì, Hà Nội)" },
-      { label: "UNESCO", value: "Danh nhân văn hóa thế giới (2019)" }
+      { label: "UNESCO", value: "danh nhân văn hóa thế giới (2019)" }
     ],
     avatar: "https://drive.google.com/thumbnail?id=1axI1iFE8R_iAH10pu34W5PtqOJb7GIxt&sz=w1000",
     headerAvatar: "https://drive.google.com/thumbnail?id=1axI1iFE8R_iAH10pu34W5PtqOJb7GIxt&sz=w1000",
     chatAvatar: "https://drive.google.com/thumbnail?id=1axI1iFE8R_iAH10pu34W5PtqOJb7GIxt&sz=w1000",
-    chatRole: "Chuyên gia lịch sử & văn hóa",
+    chatRole: "chuyên gia lịch sử & văn hóa",
     gemLink: "https://gemini.google.com/gem/1XsVPSGgEq1dx9XuObJ9L53M8REIh1tOQ?usp=sharing",
     initialAIChat: `
       <h3 class="font-headline text-lg text-primary mb-3">Ngôi trường Huỳnh Cung – Nơi khởi nguồn đạo học</h3>
@@ -63,7 +63,7 @@ const danhNhanData = [
     ],
     resources: [
       {
-        categoryTitle: "Khối tư liệu Video",
+        categoryTitle: "Khối tư liệu video",
         categoryDesc: "Dùng cho phần giới thiệu bối cảnh, tiểu sử và nơi thờ tự",
         items: [
           {
@@ -133,7 +133,7 @@ const danhNhanData = [
           },
           {
             title: "Sự kiện UNESCO vinh danh",
-            desc: "Minh họa quá trình vinh danh Chu Văn An là Danh nhân văn hóa thế giới",
+            desc: "Minh họa quá trình vinh danh Chu Văn An là danh nhân văn hóa thế giới",
             link: "https://drive.google.com/file/d/1MtNtGHGjWW--Vmz2_yHXSFPI0AuW0hqt/view?usp=drive_link",
             thumbnail: "https://drive.google.com/thumbnail?id=1MtNtGHGjWW--Vmz2_yHXSFPI0AuW0hqt&sz=w1000",
             type: "image"
@@ -310,7 +310,7 @@ const danhNhanData = [
         id: "s6",
         type: "text_media",
         title: "6. Lịch sử vinh danh",
-        html: "<p>Sau khi Chu Văn An mất, ông được thờ ở Văn Miếu, xem ông ngang hàng với những bực Thánh hiền ngày xưa.</p><p class='mt-3'>Tháng 11/2019, Chu Văn An được Đại hội đồng UNESCO thế giới vinh danh là Danh nhân văn hóa thế giới và ra Nghị quyết cùng Việt Nam kỷ niệm 650 năm ngày mất vào năm 2020 để ghi nhận và tưởng nhớ những đóng góp của ông.</p>",
+        html: "<p>Sau khi Chu Văn An mất, ông được thờ ở Văn Miếu, xem ông ngang hàng với những bực Thánh hiền ngày xưa.</p><p class='mt-3'>Tháng 11/2019, Chu Văn An được Đại hội đồng UNESCO thế giới vinh danh là danh nhân văn hóa thế giới và ra Nghị quyết cùng Việt Nam kỷ niệm 650 năm ngày mất vào năm 2020 để ghi nhận và tưởng nhớ những đóng góp của ông.</p>",
         media: { type: "image", src: "https://drive.google.com/thumbnail?id=1MtNtGHGjWW--Vmz2_yHXSFPI0AuW0hqt&sz=w1000", url: "https://drive.google.com/file/d/1MtNtGHGjWW--Vmz2_yHXSFPI0AuW0hqt/view?usp=drive_link" }
       },
       {
@@ -372,7 +372,7 @@ const danhNhanData = [
       {
         id: "s11",
         type: "quiz",
-        title: "11. Trắc nghiệm ĐÚNG/SAI",
+        title: "11. Trắc nghiệm đúng/sai",
         taskUrl: "https://aseanmotbian.my.canva.site/tracnghiemdungsai",
         questions: [
           { q: "Chu Văn An là một nhà Nho tiêu biểu của tầng lớp sĩ phu Việt Nam hơn 600 năm trước.", a: "Đ", text: "Câu 1 a" },
@@ -387,7 +387,7 @@ const danhNhanData = [
       {
         id: "s12",
         type: "integration",
-        title: "12. Tích hợp Liên môn",
+        title: "12. Tích hợp liên môn",
         subjects: [
           {
             name: "Lịch sử 5 - Triều Trần",
@@ -416,11 +416,11 @@ const danhNhanData = [
     hometown: "Nhị Khê, Thường Tín",
     image: "https://drive.google.com/thumbnail?id=1EEpTa_Y6VGhHyikhF7_3CaDwqLR1_AiX&sz=w1000",
     imageCaptionTitle: "Tầm vóc vĩ đại",
-    imageTitle: "Bình Ngô Đại Cáo",
+    imageTitle: "Bình Ngô đại cáo",
     imageDesc: "Áng thiên cổ hùng văn tuyên bố nền độc lập tự chủ của Đại Việt.",
     achievements: [
       { title: "Bình Ngô Sách", desc: "Dâng kế sách vạch ra chiến lược đánh giặc cứu nước lấy nhân nghĩa làm gốc." },
-      { title: "Bình Ngô Đại Cáo", desc: "Soạn thảo tác phẩm vĩ đại, được xem là bản Tuyên ngôn Độc lập lần thứ 2 của nước ta." },
+      { title: "Bình Ngô đại cáo", desc: "Soạn thảo tác phẩm vĩ đại, được xem là bản Tuyên ngôn Độc lập lần thứ 2 của nước ta." },
       { title: "Di sản văn hóa", desc: "Để lại di sản đồ sộ (Quốc âm thi tập, Ức Trai thi tập). Được UNESCO vinh danh năm 1980." }
     ],
     faqs: [
@@ -437,14 +437,14 @@ const danhNhanData = [
       <div class="space-y-4 text-on-surface/90 text-[15px] leading-relaxed font-body">
         <p>Chào bạn, ta là Nguyễn Trãi, hay còn gọi là Ức Trai. Ta đã chứng kiến cảnh binh đao khói lửa, cả một đời này mong sao cho dân chúng được an cư lạc nghiệp, thái bình thịnh trị.</p>
         <p>Để đánh giặc cường minh, ta chọn 'Mưu phạt tâm công' (đánh vào lòng người) thay vì chỉ dùng đao gươm tương sát. Vạn vật trên đời đều bị khuất phục bởi lòng nhân từ, chứ không phải gươm giáo vô tình.</p>
-        <p>Bạn mong muốn nghe ta kể về áng thiên cổ hùng văn Bình Ngô Đại Cáo hay cảnh sắc thanh bình tựa thiền môn nơi Côn Sơn thanh tịnh?</p>
+        <p>Bạn mong muốn nghe ta kể về áng thiên cổ hùng văn Bình Ngô đại cáo hay cảnh sắc thanh bình tựa thiền môn nơi Côn Sơn thanh tịnh?</p>
       </div>`,
     suggestedQuestions: [
       { icon: "psychology", text: "Tại sao Nguyễn Trãi lại chọn chủ trương 'Mưu phạt tâm công'?", answer: "Ta chọn sách lược này vì đánh thành là hạ sách, đánh vào lòng người mới là thượng sách. Nếu dùng binh đao thì trăm họ lầm than, còn thức tỉnh kẻ thù bằng lý lẽ nhân nghĩa thì địch sẽ tự cởi giáp quy hàng, bớt đổ máu mà vẫn giành được thái bình." },
       { icon: "book", text: "Hoàn cảnh nào khiến ngài viết Bình Ngô đại cáo?", answer: "Sau khi vương triều Minh chấp nhận rút quân cởi giáp, ta phụng mệnh Lê Lợi thảo bản đại cáo này vào đầu năm 1428 để bá cáo với toàn thiên hạ rằng nước Việt ta đã giành lại độc lập, non sông thu về một mối." },
       { icon: "diversity_1", text: "Quan niệm của ông về 'Nhân Nghĩa' là gì?", answer: "Với ta, phàm việc nhân nghĩa trước tiên phải là yên dân. Kẻ làm tướng, làm quan phải lo cho dân được bình an, ấm no; còn việc dấy binh trừng phạt cũng chỉ nhằm mục đích duy nhất là trừ khử bạo tàn, bảo vệ dân chúng ('Việc nhân nghĩa cốt ở yên dân, Quân điếu phạt trước lo trừ bạo')." },
       { icon: "psychology", text: "Chủ trương 'Mưu phạt tâm công' là gì?", answer: "Đó là sách lược đánh giặc bằng mưu trí và thu phục lòng người. Thay vì chỉ dùng binh đao phá thành, ta dùng lý lẽ nhân nghĩa để thuyết phục, khiến địch tự giác quy hàng, tránh cảnh đổ máu cho cả đôi bên." },
-      { icon: "book", text: "Hoàn cảnh viết Bình Ngô Đại Cáo?", answer: "Ta viết bản cáo này vào đầu năm 1428, sau khi khởi nghĩa Lam Sơn toàn thắng, triều Minh rút quân. Đây là bản cáo bá cáo thiên hạ về nền độc lập thái bình của Đại Việt ta." },
+      { icon: "book", text: "Hoàn cảnh viết Bình Ngô đại cáo?", answer: "Ta viết bản cáo này vào đầu năm 1428, sau khi khởi nghĩa Lam Sơn toàn thắng, triều Minh rút quân. Đây là bản cáo bá cáo thiên hạ về nền độc lập thái bình của Đại Việt ta." },
       { icon: "landscape", text: "Đời sống ở Côn Sơn của Ngài thế nào?", answer: "Ở Côn Sơn, ta vui thú điền viên, lấy suối làm đàn, lấy đá làm thảm, sống thanh tịnh cùng tùng cúc, không vướng bận danh lợi chốn quan trường." }
     ],
     resources: [
@@ -502,7 +502,7 @@ const danhNhanData = [
           },
           {
             type: "text_media",
-            title: "Bản Tuyên ngôn Độc lập thứ hai",
+            title: "Bản Tuyên ngôn độc lập thứ hai",
             html: "<p>Biên soạn Bình Ngô đại cáo, án thiên cổ hùng văn ca ngợi tinh thần đại nghĩa thắng hung tàn.</p>"
           },
           {
@@ -524,7 +524,7 @@ const danhNhanData = [
         id: "s6",
         type: "text_media",
         title: "6. Lịch sử vinh danh",
-        html: "<p>Năm 1980, Nguyễn Trãi được UNESCO công nhận là Danh nhân văn hóa thế giới và kỷ niệm 600 năm ngày sinh. Nhiều công trình, trường học lớn mang tên ông ra đời trên khắp cả nước.</p>",
+        html: "<p>Năm 1980, Nguyễn Trãi được UNESCO công nhận là danh nhân văn hóa thế giới và kỷ niệm 600 năm ngày sinh. Nhiều công trình, trường học lớn mang tên ông ra đời trên khắp cả nước.</p>",
         media: { type: "image", src: "https://drive.google.com/thumbnail?id=1v3qDwk42VVBzhk8b8TgIwqlUgLLHD-Gr&sz=w1000", url: "https://drive.google.com/file/d/1v3qDwk42VVBzhk8b8TgIwqlUgLLHD-Gr/view?usp=sharing" }
       },
       {
@@ -553,13 +553,13 @@ const danhNhanData = [
         id: "s8",
         type: "game",
         title: "8. Trò chơi Canva",
-        html: "<p>Trò Chơi Trắc Nghiệm: Khám Phá Di Sản Nguyễn Trãi</p>",
+        html: "<p>Trò chơi trắc nghiệm: Khám Phá Di Sản Nguyễn Trãi</p>",
         taskUrl: "https://aseanmotbian.my.canva.site/timhieudanhnhannguyentrai"
       },
       {
         id: "s9",
         type: "quiz",
-        title: "9. Trắc nghiệm ĐÚNG/SAI",
+        title: "9. Trắc nghiệm đúng/sai",
         taskUrl: "https://aseanmotbian.my.canva.site/tr-ch-i-ng-sai-v-nguy-n-tr-i",
         questions: [
           { q: "Nguyễn Trãi được xem là nhà tư tưởng, nhà chính trị quân sự lỗi lạc thời trung đại.", a: "Đ" },
@@ -599,10 +599,10 @@ const danhNhanData = [
     hometown: "Liêu Xá, Yên Mỹ",
     image: "https://drive.google.com/thumbnail?id=1yW52CNguwAPSL-ls6FhmqefGh0TQYxdP&sz=w1000",
     imageCaptionTitle: "Bách khoa Y học",
-    imageTitle: "Hải Thượng Y Tông Tâm Lĩnh",
+    imageTitle: "Hải Thượng y tông tâm lĩnh",
     imageDesc: "Tác phẩm đông y đồ sộ nhất Việt Nam gồm 28 tập, 66 quyển.",
     achievements: [
-      { title: "Hải Thượng Y Tông Tâm Lĩnh", desc: "Sáng tác bộ bách khoa toàn thư y học cổ truyền có giá trị lịch sử và thực tiễn to lớn." },
+      { title: "Hải Thượng y tông tâm lĩnh", desc: "Sáng tác bộ bách khoa toàn thư y học cổ truyền có giá trị lịch sử và thực tiễn to lớn." },
       { title: "Y huấn cách ngôn", desc: "Đúc kết 9 điều răn về Y đức cho những người hành nghề y, luôn yêu thương người bệnh." },
       { title: "Thượng kinh ký sự", desc: "Viết tập ký sự có giá trị văn học và mổ xẻ hiện trạng xã hội chân thật dưới thời Chúa Trịnh." }
     ],
@@ -628,14 +628,189 @@ const danhNhanData = [
       { icon: "nature", text: "Cảm nghĩ của ông khi chữa bệnh ở phủ Chúa Trịnh?", answer: "Vào phủ Chúa, chứng kiến cảnh phú quý phong lưu bậc nhất thiên hạ nhưng thế tử lại ốm yếu ủ dột vì ăn uống quá sức chịu đựng, quanh năm không thấy khí trời. Trái tim lão phu vô cùng chán ghét vòng danh lợi ấy, chỉ một mực muốn sớm chữa khỏi bệnh để chèo thuyền về quê hương vui thú điền viên." },
       { icon: "favorite", text: "Điều răn y đức quan trọng nhất?", answer: "Quan trọng nhất là đạo 'Y thuật phải đi đôi với Y đức'. Thứ nhất: phải lo cái lo của người, vui cái vui của người bệnh. Không màng danh lợi, không phân biệt giàu nghèo, cốt cứu mạng người làm trọng." },
       { icon: "nature", text: "Kể về chuyến đi Thượng kinh ký sự?", answer: "Năm 1782, lão phu nhận chiếu chỉ ra Thăng Long chữa bệnh cho thế tử Trịnh Cán. Xa nhà, lão phu chứng kiến cảnh xa hoa nơi phủ chúa nhưng lòng chỉ mong mỏi về quê hương tiếp tục hành nghề y." },
-      { icon: "spa", text: "Lời khuyên sức khỏe theo Y học cổ truyền?", answer: "Phải thuận theo âm dương, điều độ ăn uống, giữ tinh thần thanh thản. Mùa đông phải giữ ấm, mùa hè không để mồ hôi đầm đìa, thuận theo tự nhiên thì bách bệnh tiêu tan." }
+      { icon: "spa", text: "Lời khuyên sức khỏe theo y học cổ truyền?", answer: "Phải thuận theo âm dương, điều độ ăn uống, giữ tinh thần thanh thản. Mùa đông phải giữ ấm, mùa hè không để mồ hôi đầm đìa, thuận theo tự nhiên thì bách bệnh tiêu tan." }
+    ],
+    resources: [
+      {
+        categoryTitle: "Hình ảnh tư liệu",
+        items: [
+          {
+            title: "Ảnh chân dung Lê Hữu Trác",
+            link: "https://drive.google.com/file/d/1yW52CNguwAPSL-ls6FhmqefGh0TQYxdP/view?usp=drive_link",
+            thumbnail: "https://drive.google.com/thumbnail?id=1yW52CNguwAPSL-ls6FhmqefGh0TQYxdP&sz=w1000",
+            type: "image"
+          },
+          {
+            title: "Cuốn Hải thượng y tông tâm lĩnh",
+            desc: "Bộ bách khoa toàn thư y học cổ truyền có giá trị lịch sử và thực tiễn to lớn",
+            link: "https://drive.google.com/file/d/1ec51mt_WQ4BO-ZxpAFOQzmZUddsCgt2Z/view?usp=drive_link",
+            thumbnail: "https://drive.google.com/thumbnail?id=1ec51mt_WQ4BO-ZxpAFOQzmZUddsCgt2Z&sz=w1000",
+            type: "image"
+          },
+          {
+            title: "Cuốn Thượng kinh ký sự",
+            desc: "Tác phẩm ghi chép chuyến đi chữa bệnh ở kinh thành của Lê Hữu Trác",
+            link: "https://drive.google.com/file/d/1RExevuG5-0-YyiVMjRfTXTaJwTVERCe-/view?usp=drive_link",
+            thumbnail: "https://drive.google.com/thumbnail?id=1RExevuG5-0-YyiVMjRfTXTaJwTVERCe-&sz=w1000",
+            type: "image"
+          },
+          {
+            title: "Tượng đài Lê Hữu Trác",
+            desc: "Tượng đài vinh danh Hải Thượng Lãn Ông Lê Hữu Trác tại khu di tích",
+            link: "https://drive.google.com/file/d/1h7ttHDG71SDYNyCgF2uYXbbOW3RtAp9f/view?usp=drive_link",
+            thumbnail: "https://drive.google.com/thumbnail?id=1h7ttHDG71SDYNyCgF2uYXbbOW3RtAp9f&sz=w1000",
+            type: "image"
+          },
+          {
+            title: "Lễ hội Hải Thượng Lãn Ông",
+            desc: "Lễ hội truyền thống tưởng nhớ ngày mất của ông tại Hương Sơn",
+            link: "https://drive.google.com/file/d/13gSeK0gCAH91aKNJ0wpCIVvPq3VGoEAX/view?usp=drive_link",
+            thumbnail: "https://drive.google.com/thumbnail?id=13gSeK0gCAH91aKNJ0wpCIVvPq3VGoEAX&sz=w1000",
+            type: "image"
+          }
+        ]
+      }
+    ],
+    learningModules: [
+      {
+        id: "s1",
+        type: "text_media",
+        title: "1. Bối cảnh thời đại",
+        html: "<p>Lê Hữu Trác sống vào thế kỉ XVIII, giai đoạn xã hội phong kiến Việt Nam khủng hoảng trầm trọng dưới triều vua Lê – chúa Trịnh. Đây là thời kì suy tàn của nhà Hậu Lê, quyền lực thực tế nằm trong tay chúa Trịnh, chính sự thối nát, quan lại tham nhũng, kỷ cương lỏng lẻo. Các cuộc khởi nghĩa nông dân diễn ra liên miên để chống lại sự áp bức; nhân dân lâm vào cảnh đói khổ, bệnh tật hoành hành.</p>",
+        media: { type: "video", url: "https://www.youtube.com/results?search_query=X%C3%A3+h%E1%BB%99i+Vi%E1%BB%87t+Nam+th%E1%BA%BF+k%E1%BB%B7+XVIII" }
+      },
+      {
+        id: "s2",
+        type: "text_media",
+        title: "2. Cuộc đời",
+        html: "<p>Lê Hữu Trác hiệu là Hải Thượng Lãn Ông, sinh ra tại thôn Văn Xá, làng Liêu Xá, huyện Đường Hào, phủ Thượng Hồng, tỉnh Hải Dương (nay thuộc xã Hoàng Hữu Nam, huyện Yên Mỹ, tỉnh Hải Dương). Tuy nhiên ông sống nhiều ở quê mẹ xứ Bầu Thượng, xã Tĩnh Diệm, huyện Hương Sơn, tỉnh Hà Tĩnh (nay là xã Sơn Quang, huyện Hương Sơn). Ông là con thứ bảy của Lê Hữu Mưu và bà Bùi Thị Thưởng. Dòng họ của ông có truyền thống khoa bảng, năm Kỷ Mùi (1739) Lê Hữu Trác 20 tuổi thì cha qua đời, ông rời kinh thành về nhà, vừa trông nom gia đình, vừa chăm chỉ đèn sách, thi vào tam trường, sau đó không thi nữa.</p><p class='mt-3'><strong>Hải Thượng Lãn Ông:</strong> Hải Thượng là hai chữ đầu của quê cha (Hải Dương) và quê mẹ (Bầu Thượng); Lãn ông nghĩa là “ông lười” ngụ ý lười biếng với danh lợi.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=1yW52CNguwAPSL-ls6FhmqefGh0TQYxdP&sz=w1000", url: "https://drive.google.com/file/d/1yW52CNguwAPSL-ls6FhmqefGh0TQYxdP/view?usp=drive_link" },
+        task: "Tóm tắt những hoạt động tiêu biểu trong cuộc đời của Lê Hữu Trác đối với nền y học nước nhà.",
+        taskUrl: "https://aseanmotbian.my.canva.site/hoatdongcuocdoilehuutrac"
+      },
+      {
+        id: "s3",
+        type: "text_media",
+        title: "3. Sự nghiệp – hoạt động",
+        html: "<p>Khoảng những năm 1740–1744, ông theo đuổi con đường học tập Nho học để thi cử tiến thân. Tuy nhiên, do hoàn cảnh đất nước và biến cố gia đình, ông không tiếp tục con đường thi cử lâu dài. Năm 1744, ông tham gia quân đội một thời gian và chứng kiến những khó khăn của nhân dân. Sau khi anh trai qua đời vì bệnh tật, ông nhận ra sự hạn chế của y thuật thời bấy giờ và bắt đầu suy nghĩ học nghề y cứu người.</p><p class='mt-3'>Từ 1746, ông rời binh nghiệp về quê mẹ Hương Sơn (Hà Tĩnh) chuyên tâm học thuốc, đọc sách cổ truyền, sưu tầm các phương pháp chữa bệnh dân gian. Trong giai đoạn 1760–1780, ông trở thành thầy thuốc nổi tiếng, bắt đầu biên soạn bộ sách y học đồ sộ Hải Thượng y tông tâm lĩnh.</p><p class='mt-3'>Năm 1782, ông được triệu ra kinh đô Thăng Long chữa bệnh cho thế tử Trịnh Cán và ghi chép lại trong tập Thượng kinh ký sự. Cuối đời, ông trở về Hương Sơn viết sách, hoàn thiện bộ Tâm lĩnh và đào tạo học trò đến khi mất năm 1791.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=1RExevuG5-0-YyiVMjRfTXTaJwTVERCe-&sz=w1000", url: "https://drive.google.com/file/d/1RExevuG5-0-YyiVMjRfTXTaJwTVERCe-/view?usp=drive_link" },
+        task: "Tóm tắt những sự kiện chính liên quan đến cuộc đời danh nhân Lê Hữu Trác thể hiện trên timeline.",
+        taskUrl: "https://aseanmotbian.my.canva.site/timelinelehuutrac"
+      },
+      {
+        id: "s4",
+        type: "complex",
+        title: "4. Đóng góp nổi bật danh nhân",
+        blocks: [
+          {
+            type: "text_media",
+            title: "Bộ sách Hải Thượng y tông tâm lĩnh",
+            html: "<p>Bộ sách đồ sộ gồm 28 tập, 66 quyển bao gồm đủ các mặt y học: y đức, y lý, y thuật, dược, di dưỡng. Đây là kho tàng kinh nghiệm vô giá cho y học cổ truyền nước nhà, chứa đựng các bài học về lý tưởng, tình yêu nghề và y đức trong sáng.</p>",
+            media: { type: "image", src: "https://drive.google.com/thumbnail?id=1ec51mt_WQ4BO-ZxpAFOQzmZUddsCgt2Z&sz=w1000", url: "https://drive.google.com/file/d/1ec51mt_WQ4BO-ZxpAFOQzmZUddsCgt2Z/view?usp=drive_link" }
+          },
+          {
+            type: "text_media",
+            title: "Tác phẩm Thượng kinh ký sự",
+            html: "<p>Viết năm 1783, ghi lại tỉ mỉ chuyến đi ra kinh đô Thăng Long chữa bệnh. Tác phẩm là áng văn học ký sự quý giá, mô tả chân thực đời sống trong phủ chúa và xã hội phong kiến thời Lê - Trịnh.</p>",
+            media: { type: "image", src: "https://drive.google.com/thumbnail?id=1RExevuG5-0-YyiVMjRfTXTaJwTVERCe-&sz=w1000", url: "https://drive.google.com/file/d/1RExevuG5-0-YyiVMjRfTXTaJwTVERCe-/view?usp=drive_link" }
+          },
+          {
+            type: "table_task",
+            task: "Tìm hiểu các tác phẩm nổi tiếng khác của Lê Hữu Trác.",
+            taskUrl: "https://aseanmotbian.my.canva.site/timhieudonggoplehuutrac",
+            headers: ["Tên tác phẩm", "Thể loại", "Nội dung chính"],
+            rows: [
+              ["Lĩnh Nam bản thảo", "Y học / Dược học", "Ghi chép về các loại dược liệu Nam dược"],
+              ["Vệ sinh yếu quyết", "Y học dự phòng", "Các phương pháp phòng bệnh, giữ gìn sức khỏe"],
+              ["Nữ công thắng lãm", "Sách hướng dẫn", "Kiến thức về nữ công gia chánh cho phụ nữ"]
+            ]
+          }
+        ]
+      },
+      {
+        id: "s5",
+        type: "text_media",
+        title: "5. Lịch sử vinh danh",
+        html: "<p>Lê Hữu Trác được tôn vinh là ông tổ của ngành y học cổ truyền Việt Nam. Năm 2023, Đại hội đồng UNESCO lần thứ 42 đã thông qua Nghị quyết kỷ niệm 300 năm ngày sinh của ông. Tối ngày 27/12/2024, lễ kỷ niệm trang trọng được tổ chức tại Hà Tĩnh đón bằng vinh danh của UNESCO và xếp hạng di tích quốc gia đặc biệt.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=1h7ttHDG71SDYNyCgF2uYXbbOW3RtAp9f&sz=w1000", url: "https://drive.google.com/file/d/1h7ttHDG71SDYNyCgF2uYXbbOW3RtAp9f/view?usp=drive_link" }
+      },
+      {
+        id: "s6",
+        type: "complex",
+        title: "6. Đánh giá về danh nhân",
+        blocks: [
+          {
+            type: "text_media",
+            title: "Cố Giáo sư Hồ Đắc Di",
+            html: "<p>\"Hải Thượng Lãn Ông là một bậc thiên tài kiệt xuất của nền y học Việt Nam.\"</p>"
+          },
+          {
+            type: "text_media",
+            title: "PGS. TS. Nguyễn Thế Thịnh",
+            html: "<p>\"Lê Hữu Trác là người đặt nền móng cho y học dự phòng và y tế công cộng tại Việt Nam...\"</p>"
+          },
+          {
+            type: "text_media",
+            title: "Sử gia Phan Huy Chú",
+            html: "<p>\"Ông là người học vấn uyên thâm, đức độ cao dày... thật là bậc ẩn sĩ cao khiết.\"</p>"
+          },
+          {
+            type: "text_media",
+            title: "Đại diện UNESCO",
+            html: "<p>\"Những giá trị về đạo đức nghề nghiệp và tinh thần học tập suốt đời của ông có ý nghĩa lan tỏa trên phạm vi toàn cầu.\"</p>"
+          }
+        ]
+      },
+      {
+        id: "s7",
+        type: "text_media",
+        title: "7. Di sản để lại",
+        html: "<p>Quần thể khu di tích Hải Thượng Lãn Ông tại huyện Hương Sơn, Hà Tĩnh gồm nhà thờ, chùa Tượng Sơn, phần mộ và tượng đài. Lễ hội Hải Thượng Lãn Ông vào ngày rằm tháng Giêng được công nhận là di sản văn hóa phi vật thể cấp quốc gia năm 2015.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=13gSeK0gCAH91aKNJ0wpCIVvPq3VGoEAX&sz=w1000", url: "https://drive.google.com/file/d/13gSeK0gCAH91aKNJ0wpCIVvPq3VGoEAX/view?usp=drive_link" },
+        task: "Đóng vai làm nhà hướng dẫn viên du lịch giới thiệu về những di sản gắn với danh nhân Lê Hữu Trác.",
+        taskUrl: "https://aseanmotbian.my.canva.site/huongdanvienlehuutrac"
+      },
+      {
+        id: "s8",
+        type: "quiz",
+        title: "8. Trắc nghiệm đúng/sai",
+        taskUrl: "https://aseanmotbian.my.canva.site/tracnghiemdungsaiyhoc",
+        questions: [
+          { q: "Lê Hữu Trác chuyển sang nghề y do ảnh hưởng từ biến cố mất mát trong gia đình.", a: "Đ" },
+          { q: "Hoạt động nghiên cứu y học của ông tách rời thực tiễn chữa bệnh cho nhân dân.", a: "S" },
+          { q: "Tư liệu cho thấy mục đích chính của Lê Hữu Trác là làm quan trong triều đình.", a: "S" },
+          { q: "Quan điểm của Lê Hữu Trác luôn nhấn mạnh vai trò cốt lõi của y đức.", a: "Đ" },
+          { q: "Hải Thượng y tông tâm lĩnh chỉ đề cập đến phương pháp bào chế thuốc.", a: "S" },
+          { q: "Tác phẩm Hải Thượng y tông tâm lĩnh có ảnh hưởng đối với nhiều thế hệ thầy thuốc sau này.", a: "Đ" },
+          { q: "Theo tư liệu, đóng góp của Lê Hữu Trác chỉ giới hạn trong thời đại ông sống.", a: "S" },
+          { q: "Tác phẩm Thượng kinh ký sự chỉ tập trung ghi chép các kiến thức y học cổ truyền.", a: "S" },
+          { q: "Tác phẩm Thượng kinh ký sự cung cấp tư liệu quý giá về đời sống xã hội thời bấy giờ.", a: "Đ" }
+        ]
+      },
+      {
+        id: "s9",
+        type: "integration",
+        title: "9. Tích hợp liên môn",
+        subjects: [
+          {
+            name: "Lớp 11 Lịch sử - Chuyên đề 3: Danh nhân trong lịch sử Việt Nam",
+            html: "<p>Học sinh tìm hiểu về thân thế, sự nghiệp và đóng góp của Hải Thượng Lãn Ông Lê Hữu Trác đối với nền y học cổ truyền và văn hóa dân tộc thế kỷ XVIII.</p>",
+            task: "Trình bày những nét chính về thân thế, sự nghiệp của Lê Hữu Trác. Đánh giá vai trò của ông đối với nền y học nước nhà."
+          },
+          {
+            name: "Lớp 8 Sinh học - Chủ đề 7: Cơ thể người",
+            html: "<p>Thông qua bộ sách Hải Thượng y tông tâm lĩnh, tìm hiểu các kiến thức về vệ sinh phòng bệnh, chế độ dinh dưỡng hợp lý để bảo vệ cơ thể và hệ tiêu hóa khỏe mạnh.</p>",
+            task: "Trình bày các phương pháp bảo quản và chế biến thực phẩm gia đình em thường sử dụng. Trong đó, phương pháp nào an toàn và phương pháp nào có thể gây mất an toàn vệ sinh thực phẩm? Vì sao?"
+          }
+        ]
+      }
     ]
   },
   {
     id: "nguyen-du",
     name: "Nguyễn Du",
     sidebarIcon: "menu_book",
-    title: "Đại Thi Hào Dân Tộc",
+    title: "đại thi hào Dân Tộc",
     quote: '"Chữ tâm kia mới bằng ba chữ tài."',
     bioTitle: "Tiểu sử",
     bio: "Nguyễn Du (1765–1820), tự Tố Như, là nhà thơ lớn nhất của văn học trung đại Việt Nam. Sống trong giai đoạn lịch sử đầy biến động, ông thấu hiểu sâu sắc nỗi thống khổ của nhân dân. Qua các tác phẩm của mình, đặc biệt là Truyện Kiều, ông đã đưa ngôn ngữ tiếng Việt (chữ Nôm) lên đỉnh cao nghệ thuật.",
@@ -657,7 +832,7 @@ const danhNhanData = [
     ],
     chatAvatar: "https://drive.google.com/thumbnail?id=19LwP_dwBoL0hDWBninQFfTEJo4wU8mnR&sz=w1000",
     headerAvatar: "https://drive.google.com/thumbnail?id=19LwP_dwBoL0hDWBninQFfTEJo4wU8mnR&sz=w1000",
-    chatRole: "Đại Thi Hào Văn Học",
+    chatRole: "đại thi hào Văn Học",
     gemLink: "https://gemini.google.com/gem/1KvJP34yNqYLU81xnZ7SyxBZ3ACmvn3-q?usp=sharing",
     initialAIChat: `
       <h3 class="font-headline text-lg text-primary mb-3">Tiếng kêu đứt ruột của muôn kiếp người</h3>
@@ -673,16 +848,211 @@ const danhNhanData = [
       { icon: "import_contacts", text: "Thông điệp sau Truyện Kiều là gì?", answer: "Đó là tiếng kêu xé ruột về thân phận con người, đặc biệt là người phụ nữ trong xã hội phong kiến thối nát, đồng thời đề cao chữ 'Tâm': 'Chữ tâm kia mới bằng ba chữ tài'." },
       { icon: "favorite", text: "Tại sao Ngài đề cao chữ Tâm?", answer: "Tài năng có thể mang lại danh vọng, nhưng nếu thiếu thiện tâm, cái tài ấy dễ sinh ra tai họa. Tâm thiện là gốc rễ, giúp con người đứng vững trước sóng gió cuộc đời." },
       { icon: "timeline", text: "Mười năm gió bụi của Ngài ra sao?", answer: "Đó là mười năm phiêu bạt đất Bắc sau khi nhà Lê sụp đổ (1786-1796). Ta sống nay đây mai đó, chịu cảnh nghèo đói túng quẫn, nhưng chính nhờ thế ta mới thấu hiểu sâu sắc nỗi thống khổ của nhân dân." }
+    ],
+    resources: [
+      {
+        categoryTitle: "Hình ảnh tư liệu",
+        items: [
+          {
+            title: "Tác phẩm Truyện Kiều",
+            desc: "Kiệt tác văn học chữ Nôm Đoạn trường tân thanh",
+            link: "https://drive.google.com/file/d/1BY-Oo2ZMlpjW4ugFQJksLkjE-hniV5mI/view?usp=drive_link",
+            thumbnail: "https://drive.google.com/thumbnail?id=1BY-Oo2ZMlpjW4ugFQJksLkjE-hniV5mI&sz=w1000",
+            type: "image"
+          },
+          {
+            title: "Thơ chữ Hán Nguyễn Du",
+            desc: "Tư liệu về các tập thơ chữ Hán của Nguyễn Du",
+            link: "https://drive.google.com/file/d/1SYE8Vx0WhNqINYDESlS-k6S2XEbWOUoK/view?usp=drive_link",
+            thumbnail: "https://drive.google.com/thumbnail?id=1SYE8Vx0WhNqINYDESlS-k6S2XEbWOUoK&sz=w1000",
+            type: "image"
+          },
+          {
+            title: "Khu lưu niệm đại thi hào Nguyễn Du",
+            desc: "di tích quốc gia đặc biệt tại Tiên Điền, Nghi Xuân, Hà Tĩnh",
+            link: "https://drive.google.com/file/d/1ofvRk23s44xwiT0-rq4W28Y8ROXY9fBh/view?usp=sharing",
+            thumbnail: "https://drive.google.com/thumbnail?id=1ofvRk23s44xwiT0-rq4W28Y8ROXY9fBh&sz=w1000",
+            type: "image"
+          },
+          {
+            title: "Lăng mộ đại thi hào",
+            desc: "Nơi yên nghỉ của Nguyễn Du tại quê nhà Hà Tĩnh",
+            link: "https://drive.google.com/file/d/1Tiu7bY0RBUOV7AG3G1-fpvyzMTysTHHy/view?usp=sharing",
+            thumbnail: "https://drive.google.com/thumbnail?id=1Tiu7bY0RBUOV7AG3G1-fpvyzMTysTHHy&sz=w1000",
+            type: "image"
+          },
+          {
+            title: "Mộc bản và bản dập",
+            desc: "Ván khắc in thơ văn Nguyễn Du được lưu giữ",
+            link: "https://drive.google.com/file/d/1WrUKET_JdDGSwDRTJDHiaFU709TFwDjn/view?usp=sharing",
+            thumbnail: "https://drive.google.com/thumbnail?id=1WrUKET_JdDGSwDRTJDHiaFU709TFwDjn&sz=w1000",
+            type: "image"
+          },
+          {
+            title: "Hai bức đại tự",
+            desc: "Hoành phi câu đối vinh danh dòng họ Nguyễn Tiên Điền",
+            link: "https://drive.google.com/file/d/1ZA78sLo_VGqZPWY6R947d1EPwaRm_2Kx/view?usp=sharing",
+            thumbnail: "https://drive.google.com/thumbnail?id=1ZA78sLo_VGqZPWY6R947d1EPwaRm_2Kx&sz=w1000",
+            type: "image"
+          },
+          {
+            title: "Đĩa mai hạc",
+            desc: "Cổ vật đĩa sứ vẽ tích Mai Hạc ghi nhận thơ Nguyễn Du",
+            link: "https://drive.google.com/file/d/1buOxN4hN-E7jpxh7Z3IbVaw7R7NRcezt/view?usp=sharing",
+            thumbnail: "https://drive.google.com/thumbnail?id=1buOxN4hN-E7jpxh7Z3IbVaw7R7NRcezt&sz=w1000",
+            type: "image"
+          },
+          {
+            title: "Nghiên mực cổ",
+            desc: "Nghiên mực cổ của Nguyễn Du được trưng bày tại khu lưu niệm",
+            link: "https://drive.google.com/file/d/1RSixOlAXn0gBBvHRPnpxxIvAvVMQN--U/view?usp=sharing",
+            thumbnail: "https://drive.google.com/thumbnail?id=1RSixOlAXn0gBBvHRPnpxxIvAvVMQN--U&sz=w1000",
+            type: "image"
+          }
+        ]
+      }
+    ],
+    learningModules: [
+      {
+        id: "s1",
+        type: "text_media",
+        title: "1. Bối cảnh thời đại",
+        html: "<p>Cuối thế kỷ XVIII, triều đại Lê - Trịnh ở Đàng Ngoài và chúa Nguyễn ở Đàng Trong khủng hoảng trầm trọng. Phong trào Tây Sơn bùng nổ, đánh đổ các tập đoàn phong kiến Trịnh - Nguyễn và quét sạch quân xâm lược Xiêm, Thanh. Bối cảnh đầy bão táp ấy làm đảo lộn vị thế các dòng họ lớn.</p><p class='mt-3'>Gia đình Nguyễn Du từ đại quý tộc phong kiến bỗng chốc sa sút khi triều Lê sụp đổ. Bản thân ông phải chịu cảnh lưu lạc mười năm trong nghèo khó trước khi ra làm quan cho triều đại Nguyễn mới (1802).</p>",
+        media: { type: "video", url: "https://www.youtube.com/results?search_query=Phong+tr%C3%A0o+T%C3%A2y+S%C6%A1n+v%C3%A0+cu%E1%BB%91i+th%E1%BA%BF+k%E1%BB%B7+XVIII" }
+      },
+      {
+        id: "s2",
+        type: "text_media",
+        title: "2. Cuộc đời",
+        html: "<p>Nguyễn Du (1765-1820), tên chữ là Tố Như, hiệu Thanh Hiên, sinh tại Thăng Long. Cha là Tham tụng (Tể tướng) Nguyễn Nghiễm quê ở làng Tiên Điền, Nghi Xuân, Hà Tĩnh. Dòng họ Nguyễn Tiên Điền có truyền thống khoa bảng vang danh cả nước. Mẹ ông là bà Trần Thị Tần, người Bắc Ninh có tài hát xướng dân ca nổi tiếng.</p><p class='mt-3'>Tài năng thiên bẩm kết hợp cùng cuộc đời chìm nổi, đi nhiều, thấu hiểu cảnh ngộ bá tánh đã trui rèn nên một nhân cách văn hóa vĩ đại của dân tộc. Ông là người yêu nước sắt son và có công đầu trong việc chuẩn hóa, nâng tầm ngôn ngữ tiếng Việt dân tộc.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=19LwP_dwBoL0hDWBninQFfTEJo4wU8mnR&sz=w1000", url: "https://drive.google.com/file/d/19LwP_dwBoL0hDWBninQFfTEJo4wU8mnR/view?usp=drive_link" },
+        task: "Xây dựng thẻ hồ sơ thông tin về cuộc đời danh nhân Nguyễn Du.",
+        taskUrl: "https://aseanmotbian.my.canva.site/hosodanhnhannguyendu"
+      },
+      {
+        id: "s3",
+        type: "text_media",
+        title: "3. Sự nghiệp – hoạt động",
+        html: "<p>Tóm tắt các mốc thời gian lớn:<br/>- 1765-1771: Sinh trưởng tại Thăng Long trong gia đình quyền quý.<br/>- 1783: Đỗ Tam trường, nhận chức quan võ nhỏ ở Thái Nguyên.<br/>- 1788-1797: Sống lưu lạc lánh đời ở quê vợ (Thái Bình) chịu \"mười năm gió bụi\".<br/>- 1798: Trở về Hà Tĩnh với người con trai thứ hai.<br/>- 1802-1804: Làm Tri huyện Phù Dung (Khoái Châu, Hưng Yên) rồi Tri phủ Thường Tín (Hà Tây).<br/>- 1813: Được thăng Cần Chánh điện học sĩ, cử làm Chánh sứ đi sứ Trung Quốc.<br/>- 1814-1820: Thăng Hữu Tham tri bộ Lễ. Mất năm 1820 tại Huế.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=1SYE8Vx0WhNqINYDESlS-k6S2XEbWOUoK&sz=w1000", url: "https://drive.google.com/file/d/1SYE8Vx0WhNqINYDESlS-k6S2XEbWOUoK/view?usp=drive_link" },
+        task: "Tóm tắt những sự kiện chính liên quan đến cuộc đời danh nhân Nguyễn Du thể hiện trên timeline.",
+        taskUrl: "https://aseanmotbian.my.canva.site/timelinenguyendu"
+      },
+      {
+        id: "s4",
+        type: "complex",
+        title: "4. Đóng góp nổi bật danh nhân",
+        blocks: [
+          {
+            type: "text_media",
+            title: "Di sản thơ chữ Hán đồ sộ",
+            html: "<p>Để lại 3 tập thơ gồm 250 bài: Thanh Hiên thi tập (78 bài), Nam trung tạp ngâm (40 bài) và Bắc hành tạp lục (132 bài). Thơ chữ Hán chứa đựng tâm sự u uất, trắc ẩn và những kiến giải sắc bén về cuộc đời.</p>",
+            media: { type: "image", src: "https://drive.google.com/thumbnail?id=1SYE8Vx0WhNqINYDESlS-k6S2XEbWOUoK&sz=w1000", url: "https://drive.google.com/file/d/1SYE8Vx0WhNqINYDESlS-k6S2XEbWOUoK/view?usp=drive_link" }
+          },
+          {
+            type: "text_media",
+            title: "Tuyệt tác Truyện Kiều và thơ chữ Nôm",
+            html: "<p>Truyện Kiều (Đoạn trường tân thanh) gồm 3254 câu lục bát là đỉnh cao chói lọi của văn học dân tộc. Ngoài ra ông còn viết Văn tế thập loại chúng sinh (184 câu song thất lục bát) chan chứa tinh thần nhân đạo sâu sắc, xót thương mọi kiếp người.</p>",
+            media: { type: "image", src: "https://drive.google.com/thumbnail?id=1BY-Oo2ZMlpjW4ugFQJksLkjE-hniV5mI&sz=w1000", url: "https://drive.google.com/file/d/1BY-Oo2ZMlpjW4ugFQJksLkjE-hniV5mI/view?usp=drive_link" }
+          },
+          {
+            type: "table_task",
+            task: "Hãy hoàn thành bảng so sánh hai mảng sáng tác lớn của Nguyễn Du.",
+            taskUrl: "https://aseanmotbian.my.canva.site/timhieutacphamnguyendu",
+            headers: ["Bộ phận sáng tác", "Tác phẩm tiêu biểu", "Giá trị chính"],
+            rows: [
+              ["Thơ chữ Hán", "Thanh Hiên thi tập, Bắc hành tạp lục", "Phản ánh tâm sự cá nhân, chiêm nghiệm triết lý sâu sắc"],
+              ["Thơ chữ Nôm", "Truyện Kiều, Văn tế thập loại chúng sinh", "Tinh thần nhân đạo, đưa tiếng Việt lên tầm cổ điển"]
+            ]
+          }
+        ]
+      },
+      {
+        id: "s5",
+        type: "text_media",
+        title: "5. Lịch sử vinh danh",
+        html: "<p>Năm 1965, Hội đồng Hòa bình thế giới vinh danh kỷ niệm 200 năm sinh Nguyễn Du. Năm 2013, Đại hội đồng UNESCO chính thức vinh danh đại thi hào Nguyễn Du là danh nhân văn hóa thế giới và kỷ niệm 250 năm sinh vào năm 2015. Ông là thi hào Việt Nam đầu tiên đi vào lịch sử văn hóa nhân loại của UNESCO.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=1ofvRk23s44xwiT0-rq4W28Y8ROXY9fBh&sz=w1000", url: "https://drive.google.com/file/d/1ofvRk23s44xwiT0-rq4W28Y8ROXY9fBh/view?usp=sharing" }
+      },
+      {
+        id: "s6",
+        type: "complex",
+        title: "6. Đánh giá về danh nhân",
+        blocks: [
+          {
+            type: "text_media",
+            title: "Nhà thơ Tố Hữu",
+            html: "<p>\"Tiếng thơ ai động đất trời / Nghe như non nước vọng lời ngàn thu / Ngàn năm sau nhớ Nguyễn Du / Tiếng thương như tiếng mẹ ru những ngày\"</p>"
+          },
+          {
+            type: "text_media",
+            title: "Độc giả thế hệ mới",
+            html: "<p>Đọc Truyện Kiều, nhìn về quá khứ, ta thêm trân trọng nền hòa bình dân chủ tự do ngày nay, tự hào vì tiếng Việt có một kiệt tác sánh vai cùng văn hóa thế giới.</p>"
+          },
+          {
+            type: "text_media",
+            title: "Giáo sư Đặng Thanh Lê",
+            html: "<p>\"Truyện Kiều là một thành tựu đạt đến giá trị mẫu mực cổ điển. Kiệt tác văn học đã trở thành sự kiện văn hoá lớn thành một tổng thể giá trị văn hoá cộng đồng...\"</p>"
+          },
+          {
+            type: "text_media",
+            title: "Nhà nghiên cứu Đào Duy Anh",
+            html: "<p>Nguyễn Du đã giữ cốt truyện của Trung Quốc nhưng sắp xếp và nâng tầm ngôn từ Việt thành một tác phẩm có cấu trúc chặt chẽ và gắn kết tinh tế vô song.</p>"
+          }
+        ]
+      },
+      {
+        id: "s7",
+        type: "text_media",
+        title: "7. Di sản để lại",
+        html: "<p>Khu lưu niệm đại thi hào Nguyễn Du tại thị trấn Tiên Điền, Nghi Xuân, Hà Tĩnh được xếp hạng di tích quốc gia đặc biệt năm 2012, diện tích 28.500 m². Nơi đây lưu giữ gần 2000 hiện vật quý hiếm chứng minh cuộc đời kiệt xuất của danh nhân.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=1Tiu7bY0RBUOV7AG3G1-fpvyzMTysTHHy&sz=w1000", url: "https://drive.google.com/file/d/1Tiu7bY0RBUOV7AG3G1-fpvyzMTysTHHy/view?usp=sharing" },
+        task: "Đóng vai làm hướng dẫn viên du lịch giới thiệu về Khu di tích Nguyễn Du.",
+        taskUrl: "https://aseanmotbian.my.canva.site/huongdanviennguyendu"
+      },
+      {
+        id: "s8",
+        type: "quiz",
+        title: "8. Trắc nghiệm đúng/sai",
+        taskUrl: "https://aseanmotbian.my.canva.site/tracnghiemdungsai",
+        questions: [
+          { q: "Nguyễn Du sinh ra và lớn lên tại quê gốc làng Tiên Điền, Hà Tĩnh.", a: "S" },
+          { q: "Gia đình Nguyễn Du thuộc tầng lớp đại quý tộc, có cha từng giữ chức Tham tụng (Tể tướng) dưới triều Lê.", a: "Đ" },
+          { q: "Cụm từ 'mười năm gió bụi' dùng để chỉ quãng thời gian Nguyễn Du được cử đi sứ nhà Thanh.", a: "S" },
+          { q: "Truyện Kiều là tác phẩm chữ Nôm tiêu biểu. Nguyễn Du chỉ sáng tác văn học bằng chữ Nôm, không có tác phẩm chữ Hán.", a: "S" },
+          { q: "Tư tưởng nhân đạo của Nguyễn Du chỉ tập trung trong các tác phẩm viết bằng chữ Nôm.", a: "S" },
+          { q: "Truyện Kiều là bản cáo trạng đanh thép về một xã hội mà đồng tiền và quyền lực chà đạp công lý.", a: "Đ" },
+          { q: "Trong tập Bắc hành tạp lục, Nguyễn Du thể hiện thái độ ca tụng và phục tùng tuyệt đối chế độ phong kiến phương Bắc.", a: "S" },
+          { q: "Một trong những thành tựu nghệ thuật lớn nhất của Nguyễn Du là chuẩn hóa và nâng tầm thể thơ lục bát dân tộc.", a: "Đ" }
+        ]
+      },
+      {
+        id: "s9",
+        type: "integration",
+        title: "9. Tích hợp liên môn",
+        subjects: [
+          {
+            name: "Lớp 9, 11 Ngữ văn - Thơ văn Nguyễn Du",
+            html: "<p>Tìm hiểu các đoạn trích trong Truyện Kiều (như Kim - Kiều gặp gỡ) và bài thơ chữ Hán Đọc Tiểu Thanh kí để nhận định sâu sắc về nghệ thuật sử dụng ngôn từ, xây dựng nhân vật và tấm lòng nhân đạo vĩ đại của nhà thơ.</p>",
+            task: "Nêu nhận xét của em về tấm lòng nhân đạo và nghệ thuật xây dựng nhân vật độc thoại nội tâm của Nguyễn Du."
+          },
+          {
+            name: "Lớp 11 Lịch sử - Chuyên đề 3: Danh nhân trong lịch sử Việt Nam",
+            html: "<p>Tìm hiểu về bối cảnh lịch sử đầy biến động cuối thế kỷ XVIII - đầu thế kỷ XIX ảnh hưởng đến con người, thân thế và sự nghiệp làm quan của Nguyễn Du qua các triều đại Lê - Trịnh, Tây Sơn và nhà Nguyễn.</p>",
+            task: "Trình bày những nét chính về thân thế, sự nghiệp của Nguyễn Du. Đánh giá vai trò của Nguyễn Du đối với nền văn học nước nhà."
+          }
+        ]
+      }
     ]
   },
   {
     id: "ho-xuan-huong",
     name: "Hồ Xuân Hương",
     sidebarIcon: "auto_stories",
-    title: "Bà Chúa Thơ Nôm",
+    title: "Bà chúa thơ Nôm",
     quote: '"Ví đây đổi phận làm trai được / Thì sự anh hùng há bấy nhiêu."',
     bioTitle: "Tiểu sử",
-    bio: "Hồ Xuân Hương (sống vào cuối thế kỷ 18 - đầu thế kỷ 19), được mệnh danh là 'Bà Chúa Thơ Nôm', là một trong những hiện tượng văn học độc đáo và xuất chúng nhất trong lịch sử văn học trung đại Việt Nam. Bằng ngòi bút tài hoa, sắc sảo và mang đậm chất trào phúng dân gian, bà đã mạnh mẽ xé toạc bức màn đạo đức giả của giới nho sĩ phong kiến đương thời. Thơ Hồ Xuân Hương không chỉ là tiếng cười mỉa mai, lên án những lề thói Nho giáo hà khắc mà còn là tiếng khóc xót xa, đồng cảm cho thân phận bọt bèo của người phụ nữ chịu kiếp đa thê lẽ mọn. Vượt lên trên bi kịch cá nhân, các tác phẩm của bà chói lọi tinh thần nhân văn sâu sắc, ngợi ca sức sống phồn thực mãnh liệt và kiên cường đòi hỏi quyền bình đẳng, tự do yêu đương cho phái đẹp. Những cống hiến phi thường ấy đã đưa bà trở thành Danh nhân Văn hóa Thế giới được UNESCO vinh danh.",
+    bio: "Hồ Xuân Hương (sống vào cuối thế kỷ 18 - đầu thế kỷ 19), được mệnh danh là 'Bà chúa thơ Nôm', là một trong những hiện tượng văn học độc đáo và xuất chúng nhất trong lịch sử văn học trung đại Việt Nam. Bằng ngòi bút tài hoa, sắc sảo và mang đậm chất trào phúng dân gian, bà đã mạnh mẽ xé toạc bức màn đạo đức giả của giới nho sĩ phong kiến đương thời. Thơ Hồ Xuân Hương không chỉ là tiếng cười mỉa mai, lên án những lề thói Nho giáo hà khắc mà còn là tiếng khóc xót xa, đồng cảm cho thân phận bọt bèo của người phụ nữ chịu kiếp đa thê lẽ mọn. Vượt lên trên bi kịch cá nhân, các tác phẩm của bà chói lọi tinh thần nhân văn sâu sắc, ngợi ca sức sống phồn thực mãnh liệt và kiên cường đòi hỏi quyền bình đẳng, tự do yêu đương cho phái đẹp. Những cống hiến phi thường ấy đã đưa bà trở thành Danh nhân Văn hóa Thế giới được UNESCO vinh danh.",
     lifespan: "1772 - 1822",
     hometown: "Quỳnh Lưu, Nghệ An",
     image: "https://drive.google.com/thumbnail?id=13kwxchnr5lk37aX7r_qrbgUpY7_QIJ7W&sz=w1000",
@@ -696,7 +1066,7 @@ const danhNhanData = [
     achievements: [
       { title: "Cách tân thơ Đường", desc: "Việt hóa cao độ thể thơ Đường luật bằng ngôn ngữ bình dân, tạo ra lối đi riêng." },
       { title: "Tiếng nói nữ quyền", desc: "Bênh vực người phụ nữ, châm biếm chế độ nam quyền, mạnh mẽ nói lên khát vọng tự do." },
-      { title: "Bà Chúa Thơ Nôm", desc: "Được mệnh danh là 'Bà Chúa Thơ Nôm' và được UNESCO vinh danh Danh nhân Văn hóa Thế giới năm 2021." }
+      { title: "Bà chúa thơ Nôm", desc: "Được mệnh danh là 'Bà chúa thơ Nôm' và được UNESCO vinh danh Danh nhân Văn hóa Thế giới năm 2021." }
     ],
     faqs: [
       "Bà muốn gửi gắm điều gì qua bài thơ 'Bánh trôi nước'?",
@@ -705,12 +1075,12 @@ const danhNhanData = [
     ],
     posterImage: "https://drive.google.com/thumbnail?id=1ZDqOPNUZx0RGzz75gt_38pVVPgWrsh2b&sz=w1000",
     infographicImage: "https://drive.google.com/thumbnail?id=1CGC54spCNe1qCZn06WunPQI_yGsld_0H&sz=w1000",
-    chatRole: "Bà Chúa Thơ Nôm",
+    chatRole: "Bà chúa thơ Nôm",
     gemLink: "https://gemini.google.com/gem/1i7dppJR9xh7TbnzBp-s9BblbrUFl6Hd9?usp=sharing",
     initialAIChat: `
       <h3 class="font-headline text-lg text-primary mb-3">Tiếng Cười Trào Lộng & Khát Vọng Tự Do</h3>
       <div class="space-y-4 text-on-surface/90 text-[15px] leading-relaxed font-body">
-        <p>Chào cưng! Chị là Xuân Hương đây. Đời ưu ái gọi chị là "Bà Chúa Thơ Nôm", âu cũng vì chị dám dùng chính thứ tiếng mẹ đẻ bình dân ấy để nói lên những điều mà bao kẻ ngậm miệng bưng bít không dám thốt ra. Sống trong cái xã hội lắm kẻ phong lưu nhưng mang cái đầu rỗng tuếch, chị đành dùng thơ mắng thẳng mặt chẳng nể nang một ai!</p>
+        <p>Chào cưng! Chị là Xuân Hương đây. Đời ưu ái gọi chị là "Bà chúa thơ Nôm", âu cũng vì chị dám dùng chính thứ tiếng mẹ đẻ bình dân ấy để nói lên những điều mà bao kẻ ngậm miệng bưng bít không dám thốt ra. Sống trong cái xã hội lắm kẻ phong lưu nhưng mang cái đầu rỗng tuếch, chị đành dùng thơ mắng thẳng mặt chẳng nể nang một ai!</p>
         <p>Phụ nữ sinh ra cũng bằng da bằng thịt, cớ chi phải chịu kiếp đa thê lẽ mọn tận cùng cay đắng, thấm thía cảnh 'kẻ đắp chăn bông kẻ lạnh lùng'? Tiếng thơ của chị là tiếng cười của khao khát tự do mãnh liệt, đập tan mọi vỏ bọc đạo mạo giả dối của những bậc đấng nam nhi hẹp hòi. Đừng thấy chị hay viết bằng thơ đố thanh giảng tục mà vội chê khen, bởi ẩn dưới lớp từ ngữ xù xì ấy là tâm hồn người phụ nữ rắn rỏi vươn lên như tảng đá chênh vênh, chảy tràn sức sống như dòng suối trong vắt.</p>
         <p>Thơ chị vịn lấy cái tục để thanh cao hóa con người. Cưng muốn nghe chị giãi bày tâm sự hay giở bài thơ nào ra để đàm đạo không?</p>
       </div>`,
@@ -718,8 +1088,8 @@ const danhNhanData = [
       { icon: "spa", text: "Bà muốn gửi gắm điều gì qua bài thơ 'Bánh trôi nước'?", answer: "Mượn hình ảnh chiếc bánh trôi nước bình dị, chị muốn nói lên thân phận bọt bèo, 'ba chìm bảy nổi' của người phụ nữ trong xã hội phong kiến xưa. Số phận của họ bị lệ thuộc, bị định đoạt bởi những luật lệ hà khắc, 'rắn nát mặc dầu tay kẻ nặn'. Nhưng vượt lên trên tất thảy những bất công và oan trái ấy, người phụ nữ vẫn giữ trọn vẹn vẻ đẹp tâm hồn, sự thủy chung và tấm lòng son sắt vô giá ('mà em vẫn giữ tấm lòng son'). Bài thơ không chỉ là tiếng than thân trách phận mà còn là khúc ca đầy kiêu hãnh tự hào về phẩm giá của phái đẹp." },
       { icon: "female", text: "Bà phản kháng thế nào trước thói trọng nam khinh nữ?", answer: "Trong một xã hội mang nặng tư tưởng Nho giáo khắc nghiệt, coi khinh nữ giới, chị không chọn cách im lặng cam chịu. Bằng ngòi bút trào phúng sắc như dao, chị vạch trần thói đạo mạo giả tạo của những kẻ tự xưng là nam nhi đại trượng phu nhưng thực chất lại nhỏ nhen, hủ lậu. Chị từng dõng dạc thốt lên 'Ví đây đổi phận làm trai được', mượn lời để giáng đòn mạnh mẽ vào tư tưởng cậy quyền làm đàn ông. Chị kịch liệt lên án kiếp lẽ mọn tăm tối đẫm nước mắt, đòi lại quyền cất tiếng nói, đòi sự công bằng và khẳng định đanh thép rằng trí tuệ, bản lĩnh của nữ giới chẳng hề thua kém bất kỳ đấng mày râu nào." },
       { icon: "chat", text: "Tại sao thơ bà vừa tục lại vừa trong sáng?", answer: "Nhiều người lúc mới đọc thơ chị lướt qua thì thấy 'tục', nhưng cái tục ấy chẳng phải là sự thô thiển bậy bạ. Đó là một 'vũ khí nghệ thuật' để lột bỏ bức màn che đậy sự đạo đức giả của giới Nho sĩ đồi bại đương thời. Xóa đi lớp vỏ ngôn từ xù xì kiểu 'đố thanh giảng tục', người ta sẽ lập tức thấy một tiếng cười trào lộng cay độc, mỉa mai bọn quan lại hư hỏng đội lốt thanh cao. Đồng thời, mượn cái ranh giới mỏng manh ấy, chị khéo léo bộc lộ trọn vẹn niềm khát vọng sống không ngừng nghỉ, ngợi ca vẻ đẹp phồn thực và sức sống trần tục rực rỡ của con người thoát khỏi những rào cản luân lý trói buộc nghẹt thở." },
-      { icon: "favorite", text: "Niềm khao khát hạnh phúc tình yêu trong thơ bà được thể hiện ra sao?", answer: "Được người đời uyển xưng là 'Bà Chúa Thơ Nôm', tài sắc vĩ đại là thế, nhưng cuộc đời tư của chị lại chịu vô kể đắng cay đứt ruột, cả hai lần lên xe hoa đều cắn răng chịu kiếp sống bề lẽ, nhặt nhạnh tình cảm thừa thãi. Chùm thơ 'Tự tình' (I, II, III) chính là những giọt nước mắt vỡ òa nhức nhối chị gạt thầm trong đêm thanh vắng. Sự khao khát tình yêu đôi lứa rực cháy ấy không ngừng bị trêu đùa bởi tạo hóa, khiến ta cô đơn tột cùng rợn ngợp giữa không gian rộng lớn. Dù tuyệt vọng, nhưng thẳm sâu từng nét bút, tiếng lòng của chị mãi khát khao về một tình yêu chân thủy trọn vẹn, trọn đời." },
-      { icon: "history_edu", text: "Vì sao hậu thế suy tôn bà là 'Bà Chúa Thơ Nôm'?", answer: "Danh xưng tráng lệ uy nghi mà người đời ưu ái ban tặng bao đời qua chẳng có gì khác ngoài khả năng chèo lái, tinh thông thứ ngôn ngữ tiếng Việt (chữ Nôm) đạt đến sự tinh diệu ngút trời chưa ai sánh kịp. Chị đã nhào nặn vô số phương ngữ, ca dao tục ngữ dân gian hòa cùng thể thơ Đường luật bác học gọt giũa và nắn nót tột đỉnh thành những vần điệu súc tích kiêu kì mà vẫn rạo rực ngồn ngộn hơi thở muôn đời. Bằng những nhịp điệu sinh động và hình ảnh lả lướt, chị đẩy lùi lối thơ rập khuôn, đài các ngâm vịnh. Chị đã tạc nên một hiện tượng thi ca Nôm truyền kỳ bất diệt." },
+      { icon: "favorite", text: "Niềm khao khát hạnh phúc tình yêu trong thơ bà được thể hiện ra sao?", answer: "Được người đời uyển xưng là 'Bà chúa thơ Nôm', tài sắc vĩ đại là thế, nhưng cuộc đời tư của chị lại chịu vô kể đắng cay đứt ruột, cả hai lần lên xe hoa đều cắn răng chịu kiếp sống bề lẽ, nhặt nhạnh tình cảm thừa thãi. Chùm thơ 'Tự tình' (I, II, III) chính là những giọt nước mắt vỡ òa nhức nhối chị gạt thầm trong đêm thanh vắng. Sự khao khát tình yêu đôi lứa rực cháy ấy không ngừng bị trêu đùa bởi tạo hóa, khiến ta cô đơn tột cùng rợn ngợp giữa không gian rộng lớn. Dù tuyệt vọng, nhưng thẳm sâu từng nét bút, tiếng lòng của chị mãi khát khao về một tình yêu chân thủy trọn vẹn, trọn đời." },
+      { icon: "history_edu", text: "Vì sao hậu thế suy tôn bà là 'Bà chúa thơ Nôm'?", answer: "Danh xưng tráng lệ uy nghi mà người đời ưu ái ban tặng bao đời qua chẳng có gì khác ngoài khả năng chèo lái, tinh thông thứ ngôn ngữ tiếng Việt (chữ Nôm) đạt đến sự tinh diệu ngút trời chưa ai sánh kịp. Chị đã nhào nặn vô số phương ngữ, ca dao tục ngữ dân gian hòa cùng thể thơ Đường luật bác học gọt giũa và nắn nót tột đỉnh thành những vần điệu súc tích kiêu kì mà vẫn rạo rực ngồn ngộn hơi thở muôn đời. Bằng những nhịp điệu sinh động và hình ảnh lả lướt, chị đẩy lùi lối thơ rập khuôn, đài các ngâm vịnh. Chị đã tạc nên một hiện tượng thi ca Nôm truyền kỳ bất diệt." },
       { icon: "auto_stories", text: "Thông điệp lớn nhất mà bà gửi lại thế hệ mai sau?", answer: "Xuyên suốt gia tài hàng chục thi phẩm hiếm hoi không bị tàn lấp theo thời gian, thông điệp lấp lánh chói lọi nhất mà chị truyền đạt lại cho rường cột mai sau, không gì khác, là sức vươn lên kiêu kỳ của tự do, của ý chí trào phúng phản kháng khốc liệt mà sảng khoái với những bạo tàn, bất công của lễ giáo cường quyền. Chị tha thiết muốn muôn lớp phụ nữ sau nầy luôn bảo vệ tư thế ngẩng cao đầu hãnh diện về trọn vẹn bản thể cốt cách của chính mình, dám dấn thân yêu đương, dám khát vọng, và dũng cảm đè nát mọi rào cấm tối tăm phong kiến. Đấy là áng đạo ca sáng ngời đòi lại trọn vẹn quyền làm Người mạnh mẽ nhất." }
     ],
     resources: [
@@ -786,7 +1156,7 @@ const danhNhanData = [
         id: "s4",
         type: "text_media",
         title: "4. Sự nghiệp – hoạt động",
-        html: "<p><strong>Mở quán Cổ Nguyệt Đường:</strong> Sinh thời, bà từng dựng một ngôi nhà nhỏ ven Hồ Tây lấy tên Cổ Nguyệt Đường làm nơi dạy học và đàm đạo văn chương. Nơi đây nhanh chóng trở thành chốn hội tụ thi phú của nhiều văn nhân, tài tử đương thời (viết chữ Cổ và Nguyệt ghép lại thành chữ Hồ - họ của bà).</p><p class='mt-3'><strong>Giao du và xướng họa:</strong> Với tâm hồn phóng khoáng, bà đi du ngoạn rất nhiều danh lam thắng cảnh miền Bắc (Đèo Ba Dội, Động Hương Tích, Kẽm Trống...). Bà từng giao du, xướng họa thi ca với hàng loạt danh sĩ nổi tiếng như Đại thi hào Nguyễn Du hay Chiêu Hổ.</p><p class='mt-3'><strong>Khẳng định dấu ấn cá nhân:</strong> Toàn bộ sự nghiệp của bà, từ những vần thơ đố thanh giảng tục đến những tác phẩm trong Lưu Hương Ký, không chỉ làm phong phú kho tàng chữ Nôm dân tộc mà còn là những bản án đanh thép, dùng sức mạnh của ngòi bút để tố cáo sự đạo đức giả của Nho giáo phong kiến.</p>",
+        html: "<p><strong>Mở quán Cổ Nguyệt Đường:</strong> Sinh thời, bà từng dựng một ngôi nhà nhỏ ven Hồ Tây lấy tên Cổ Nguyệt Đường làm nơi dạy học và đàm đạo văn chương. Nơi đây nhanh chóng trở thành chốn hội tụ thi phú của nhiều văn nhân, tài tử đương thời (viết chữ Cổ và Nguyệt ghép lại thành chữ Hồ - họ của bà).</p><p class='mt-3'><strong>Giao du và xướng họa:</strong> Với tâm hồn phóng khoáng, bà đi du ngoạn rất nhiều danh lam thắng cảnh miền Bắc (Đèo Ba Dội, Động Hương Tích, Kẽm Trống...). Bà từng giao du, xướng họa thi ca với hàng loạt danh sĩ nổi tiếng như đại thi hào Nguyễn Du hay Chiêu Hổ.</p><p class='mt-3'><strong>Khẳng định dấu ấn cá nhân:</strong> Toàn bộ sự nghiệp của bà, từ những vần thơ đố thanh giảng tục đến những tác phẩm trong Lưu Hương Ký, không chỉ làm phong phú kho tàng chữ Nôm dân tộc mà còn là những bản án đanh thép, dùng sức mạnh của ngòi bút để tố cáo sự đạo đức giả của Nho giáo phong kiến.</p>",
         media: { type: "image", src: "https://drive.google.com/thumbnail?id=1CGC54spCNe1qCZn06WunPQI_yGsld_0H&sz=w1000", url: "https://drive.google.com/file/d/1CGC54spCNe1qCZn06WunPQI_yGsld_0H/view?usp=drive_link" },
         task: "Tham gia thực hành và tìm hiểu trên Canva.",
         taskUrl: "https://aseanmotbian.my.canva.site/timhieucuocdoihoxuanhuong"
@@ -873,7 +1243,7 @@ const danhNhanData = [
       {
         id: "s11",
         type: "quiz",
-        title: "11. Trắc nghiệm ĐÚNG/SAI",
+        title: "11. Trắc nghiệm đúng/sai",
         taskUrl: "https://aseanmotbian.my.canva.site/tr-c-nghi-m-ng-sai-th-h-xu-n-h-ng",
         questions: [
           { q: "Bài thơ 'Thân em vừa trắng lại vừa tròn...' là bài Tự Tình do Hồ Xuân Hương sáng tác.", a: "S" },
@@ -892,7 +1262,7 @@ const danhNhanData = [
     id: "nguyen-dinh-chieu",
     name: "Nguyễn Đình Chiểu",
     sidebarIcon: "visibility",
-    title: "Ngòi Bút Thép",
+    title: "Ngòi bút thép",
     quote: '"Chở bao nhiêu đạo thuyền không khẳm / Đâm mấy thằng gian bút chẳng tà."',
     bioTitle: "Tiểu sử",
     bio: "Nguyễn Đình Chiểu (1822–1888), hay Đồ Chiểu, là tấm gương sáng ngời về nghị lực phi thường và lòng yêu nước sắt son. Dù bị mù lòa ở tuổi 27, ông vẫn mở trường dạy học, bốc thuốc chữa bệnh cho dân. Khi Pháp xâm lược, ông dùng ngòi bút làm vũ khí sắc bén cổ vũ sĩ khí Nam Bộ.",
@@ -904,7 +1274,7 @@ const danhNhanData = [
     imageDesc: "Truyện thơ cổ vũ tinh thần trượng nghĩa, bảo vệ cương thường.",
     achievements: [
       { title: "Lục Vân Tiên", desc: "Sáng tác truyện thơ Lục Vân Tiên đề cao đạo lý làm người - thấm đẫm phong cách Nam Bộ." },
-      { title: "Văn Tế Nghĩa Sĩ Cần Giuộc", desc: "Dựng bức tượng đài bi tráng đầu tiên trong lịch sử văn học về người nông dân." },
+      { title: "Văn tế nghĩa sĩ Cần Giuộc", desc: "Dựng bức tượng đài bi tráng đầu tiên trong lịch sử văn học về người nông dân." },
       { title: "Bất hơp tác với Pháp", desc: "Thà chịu mù lòa trong nghèo khó chứ kiên quyết từ chối bổng lộc của thực dân Pháp đến hơi thở cuối." }
     ],
     faqs: [
@@ -914,7 +1284,7 @@ const danhNhanData = [
     ],
     chatAvatar: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ch%C3%A2n_dung_Nguy%E1%BB%85n_%C4%90%C3%ACnh_Chi%E1%BB%83u.jpg",
     headerAvatar: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ch%C3%A2n_dung_Nguy%E1%BB%85n_%C4%90%C3%ACnh_Chi%E1%BB%83u.jpg",
-    chatRole: "Sĩ Phu Yêu Nước Nam Bộ",
+    chatRole: "sĩ phu yêu nước Nam Bộ",
     gemLink: "https://gemini.google.com/gem/19jR9Wt_QEhXDsPczZnvNMxd9a_ki_x5_?usp=sharing",
     initialAIChat: `
       <h3 class="font-headline text-lg text-primary mb-3">Vũ Khí Bằng Ngòi Bút</h3>
@@ -929,14 +1299,137 @@ const danhNhanData = [
       { icon: "group", text: "Hình tượng người nông dân nghĩa sĩ được ông phác hoạ như thế nào?", answer: "Họ vốn là những nông dân nghèo cày cuốc, chưa từng tập việc đao cung, nhưng khi nước nhà nguy biến đã tự nguyện đứng lên chống Pháp. Chẳng cần gươm giáo sáng lòa, chỉ bằng 'một ngọn tầm vông', 'hỏa mai đánh bằng rơm con cúi', họ đã tạo nên khí phách ngút trời, trở thành tượng đài bi tráng nhất trong văn học nước nhà." },
       { icon: "swords", text: "Tại sao dùng bút thay đao gươm?", answer: "Vì mắt lão đã mù lòa, thân thể già yếu không xông pha trận mạc được. Nhưng lòng yêu nước không giới hạn ở sức vóc. Ngòi bút của lão có thể châm biếm, làm thức tỉnh lòng tự tôn dân tộc." },
       { icon: "menu_book", text: "Bài học từ Lục Vân Tiên?", answer: "Đó là lòng trung hiếu, tiết nghĩa, tinh thần trọng nghĩa khinh tài 'Kiến ngãi bất vi vô dõng dã'. Người tốt trải qua bao hoạn nạn cuối cùng sẽ được đền đáp." },
-      { icon: "group", text: "Hình tượng Nghĩa sĩ Cần Giuộc?", answer: "Họ vốn là những nông dân nghèo cày cuốc, chưa từng tập việc đao cung, nhưng khi nước nhà nguy biến đã tự nguyện đứng lên chống Pháp, lấy gậy tầm vông đánh đuổi súng đạn, khí phách ngút trời." }
+      { icon: "group", text: "Hình tượng nghĩa sĩ Cần Giuộc?", answer: "Họ vốn là những nông dân nghèo cày cuốc, chưa từng tập việc đao cung, nhưng khi nước nhà nguy biến đã tự nguyện đứng lên chống Pháp, lấy gậy tầm vông đánh đuổi súng đạn, khí phách ngút trời." }
+    ],
+    resources: [
+      {
+        categoryTitle: "Hình ảnh tư liệu",
+        items: [
+          {
+            title: "Chân dung Nguyễn Đình Chiểu",
+            link: "https://drive.google.com/file/d/10x1eprJQKcpfVPfZAX8mYuPjhbSR41sp/view?usp=drive_link",
+            thumbnail: "https://drive.google.com/thumbnail?id=10x1eprJQKcpfVPfZAX8mYuPjhbSR41sp&sz=w1000",
+            type: "image"
+          }
+        ]
+      }
+    ],
+    learningModules: [
+      {
+        id: "s1",
+        type: "text_media",
+        title: "1. Bối cảnh thời đại",
+        html: "<p>Nguyễn Đình Chiểu sống trong giai đoạn lịch sử đầy biến động và đau thương thế kỷ XIX. Đất nước dưới sự trị vì của triều Nguyễn suy yếu và đứng trước họa xâm lăng của Pháp. Thực dân Pháp nổ súng đánh chiếm Đà Nẵng (1858), Gia Định và ba tỉnh miền Đông Nam Kỳ. Triều đình nhu nhược cắt đất cầu hòa, trong khi sĩ phu và nhân dân Nam Bộ dũng cảm đứng lên kháng chiến chống giặc Pháp.</p>",
+        media: { type: "video", url: "https://www.youtube.com/results?search_query=Th%E1%BB%B1c+d%C3%A2n+Ph%C3%A1p+x%C3%A2m+l%C6%B0%E1%BB%A3c+Nam+K%E1%BB%B3" }
+      },
+      {
+        id: "s2",
+        type: "text_media",
+        title: "2. Cuộc đời",
+        html: "<p>Nguyễn Đình Chiểu (1822 – 1888), tự Mạnh Trạch, hiệu Hối Trai, sinh tại Gia Định. Năm 1843 ông đỗ Tú tài. Khi đang chuẩn bị thi Hội năm 1849 ở Huế, ông nghe tin mẹ mất, liền quay về chịu tang. Vì khóc mẹ quá thương tâm cùng với vất vả đường sá, ông bị mù mắt.</p><p class='mt-3'>Vượt qua bi kịch lớn lao, ông về Gia Định mở trường dạy học, bốc thuốc và làm thơ. Khi Pháp chiếm Gia Định, ông xuôi về Ba Tri (Bến Tre), giữ vững khí tiết bất hợp tác với giặc Pháp đến hơi thở cuối cùng.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=10x1eprJQKcpfVPfZAX8mYuPjhbSR41sp&sz=w1000", url: "https://drive.google.com/file/d/10x1eprJQKcpfVPfZAX8mYuPjhbSR41sp/view?usp=drive_link" },
+        task: "Khai thác tư liệu và vẽ sơ đồ tư duy tóm tắt về cuộc đời Nguyễn Đình Chiểu.",
+        taskUrl: "https://aseanmotbian.my.canva.site/sodotuduynguyendinhchieu"
+      },
+      {
+        id: "s3",
+        type: "text_media",
+        title: "3. Sự nghiệp – hoạt động",
+        html: "<p>Tóm tắt tiến trình hoạt động:<br/>- 1843: Thi đỗ Tú tài tại trường thi Gia Định.<br/>- 1851: Mở trường dạy học tại Bình Vi (Gia Định), làm nghề bốc thuốc và sáng tác truyện Dương Tử - Hà Mậu.<br/>- 1859: Pháp đánh Gia Định, ông chạy về quê vợ viết Lục Vân Tiên cổ vũ tinh thần hiệp nghĩa.<br/>- 1861: Sáng tác bài Văn tế nghĩa sĩ Cần Giuộc - án văn yêu nước bất hủ.<br/>- 1862: Viết Ngự Tiều y thuật vấn đáp kết hợp y học và lòng yêu nước.<br/>- 1864, 1868: Viết các bài văn tế, thơ điếu khóc các vị anh hùng Trương Định, Phan Tòng.<br/>- 1884-1888: Từ chối bổng lộc dụ dỗ của Pháp, giữ trọn khí tiết đến khi mất ngày 3/7/1888 tại Ba Tri.</p>",
+        media: { type: "video", url: "https://www.youtube.com/results?search_query=Phim+t%C3%A0i+li%E1%BB%87u+Nguy%E1%BB%85n+%C4%90%C3%ACnh+Chi%E1%BB%83u" },
+        task: "Hãy tóm tắt những sự kiện chính liên quan đến cuộc đời danh nhân Nguyễn Đình Chiểu trên timeline.",
+        taskUrl: "https://aseanmotbian.my.canva.site/timelinenguyendinhchieu"
+      },
+      {
+        id: "s4",
+        type: "complex",
+        title: "4. Đóng góp nổi bật danh nhân",
+        blocks: [
+          {
+            type: "text_media",
+            title: "Ngọn cờ đầu văn học yêu nước cận đại",
+            html: "<p>Bằng ngòi bút, ông phản ánh hiện thực Nam Bộ nửa cuối thế kỷ XIX với tinh thần chiến đấu sắc bén. Lục Vân Tiên đề cao đạo lý trung nghĩa, Văn tế nghĩa sĩ Cần Giuộc dựng lên bức tượng đài bi tráng về người nông dân nghĩa sĩ.</p>"
+          },
+          {
+            type: "text_media",
+            title: "Tấm gương Sư đạo và Y đức ngời sáng",
+            html: "<p>Dạy học tận tụy (được gọi kính cẩn là cụ Đồ Chiểu) và bốc thuốc chữa bệnh cứu người vô điều kiện. Viết Ngự Tiều y thuật vấn đáp truyền đạt đạo làm thuốc và tấm lòng nhân nghĩa.</p>"
+          },
+          {
+            type: "table_task",
+            task: "Tìm hiểu ý nghĩa các tác phẩm nổi bật của Nguyễn Đình Chiểu.",
+            taskUrl: "https://aseanmotbian.my.canva.site/thuyettrinhnguyendinhchieu",
+            headers: ["Tác phẩm", "Thể loại", "Nội dung giáo dục"],
+            rows: [
+              ["Lục Vân Tiên", "Truyện thơ Nôm", "Đề cao tinh thần hiệp nghĩa, trung hiếu, trừng trị kẻ gian ác"],
+              ["Văn tế nghĩa sĩ Cần Giuộc", "Văn tế", "Biểu dương tinh thần yêu nước, quả cảm chống giặc của người nông dân"],
+              ["Ngự Tiều y thuật vấn đáp", "Truyện y học Nôm", "Truyền dạy y lý, y đức đạo làm thuốc gắn liền với yêu nước"]
+            ]
+          }
+        ]
+      },
+      {
+        id: "s5",
+        type: "text_media",
+        title: "5. Lịch sử vinh danh",
+        html: "<p>Cụ Đồ Chiểu được nhân dân Nam Bộ vô cùng yêu kính. Đền thờ và lăng mộ ông tại xã An Đức, huyện Ba Tri được xếp hạng di tích quốc gia đặc biệt năm 2016. Nhiều trường học và con đường cả nước mang tên ông. Năm 2021, UNESCO chính thức ra nghị quyết vinh danh và cùng kỷ niệm 200 năm ngày sinh của ông vào năm 2022.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=10x1eprJQKcpfVPfZAX8mYuPjhbSR41sp&sz=w1000", url: "https://drive.google.com/file/d/10x1eprJQKcpfVPfZAX8mYuPjhbSR41sp/view?usp=drive_link" }
+      },
+      {
+        id: "s6",
+        type: "complex",
+        title: "6. Đánh giá về danh nhân",
+        blocks: [
+          {
+            type: "text_media",
+            title: "Thủ tướng Phạm Văn Đồng",
+            html: "<p>\"Trên trời có những vì sao có ánh sáng khác thường, nhưng con mắt của chúng ta phải chăm chú nhìn thì mới thấy, và càng nhìn thì càng thấy sáng. Văn chương của Nguyễn Đình Chiểu cũng vậy.\"</p>"
+          },
+          {
+            type: "text_media",
+            title: "Giáo sư Trần Văn Giàu",
+            html: "<p>Đánh giá Nguyễn Đình Chiểu là người mở đầu cho dòng văn học yêu nước chống Pháp ở Việt Nam nửa cuối thế kỷ XIX. Văn tế nghĩa sĩ Cần Giuộc là tượng đài nghệ thuật bất hủ về người nông dân.</p>"
+          },
+          {
+            type: "text_media",
+            title: "Nhân dân Nam Bộ",
+            html: "<p>Tôn vinh cụ là ngôi sao sáng trên bầu trời văn nghệ miền Nam, học thuộc lòng Lục Vân Tiên như chuẩn mực sống trọng nghĩa khinh tài, thà mù mà giữ sạch lòng son.</p>"
+          }
+        ]
+      },
+      {
+        id: "s7",
+        type: "text_media",
+        title: "7. Di sản để lại",
+        html: "<p>Bao gồm: di tích quốc gia đặc biệt đền thờ lăng mộ Ba Tri (nơi yên nghỉ của ông cùng vợ và con gái Sương Nguyệt Anh); Di sản văn hóa phi vật thể Lễ hội truyền thống ngày 1/7 hàng năm với nói thơ Vân Tiên xướng họa; và di sản văn học, y học, giáo dục để lại triết lý làm người sâu sắc.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=10x1eprJQKcpfVPfZAX8mYuPjhbSR41sp&sz=w1000", url: "https://drive.google.com/file/d/10x1eprJQKcpfVPfZAX8mYuPjhbSR41sp/view?usp=drive_link" },
+        task: "Xây dựng bài thuyết trình giới thiệu di sản của danh nhân Nguyễn Đình Chiểu.",
+        taskUrl: "https://aseanmotbian.my.canva.site/disannguyendinhchieu"
+      },
+      {
+        id: "s8",
+        type: "quiz",
+        title: "8. Trắc nghiệm đúng/sai",
+        taskUrl: "https://aseanmotbian.my.canva.site/tracnghiemdungsaiungdung",
+        questions: [
+          { q: "Nguyễn Đình Chiểu là nhà thơ tiêu biểu cho phong trào kháng Pháp ở Nam Kỳ.", a: "Đ" },
+          { q: "Ông chủ trương dùng bạo lực vũ trang trực tiếp để chống giặc và từ bỏ hoàn toàn nghiệp cầm bút.", a: "S" },
+          { q: "Tư tưởng chủ đạo trong sáng tác của ông là sự kết hợp sâu sắc giữa đạo lý truyền thống và lòng yêu nước.", a: "Đ" },
+          { q: "Các tác phẩm của ông chỉ tập trung vào việc truyền bá các học thuyết Nho gia giáo điều thuần túy.", a: "S" },
+          { q: "Bài Văn tế nghĩa sĩ Cần Giuộc khắc họa thành công hình tượng người anh hùng nông dân chống ngoại xâm.", a: "Đ" },
+          { q: "Trước khi đứng lên đánh giặc, các nghĩa sĩ trong bài văn tế vốn là những binh lính chính quy của triều đình.", a: "S" },
+          { q: "Văn tế nghĩa sĩ Cần Giuộc khẳng định sức mạnh tự nguyện và lòng căm thù giặc của nhân dân Nam Bộ.", a: "Đ" },
+          { q: "Cuộc đời Nguyễn Đình Chiểu là tấm gương sáng ngời về nghị lực sống phi thường và lòng trung kiên với Tổ quốc.", a: "Đ" },
+          { q: "Khi bị mù lòa, ông đã chấm dứt hoàn toàn các hoạt động y học, giáo dục để tập trung nghỉ ngơi.", a: "S" }
+        ]
+      }
     ]
   },
   {
     id: "ho-chi-minh",
     name: "Hồ Chí Minh",
     sidebarIcon: "star",
-    title: "Vị Cha Già Dân Tộc",
+    title: "Vị cha già dân tộc",
     quote: '"Không có gì quý hơn độc lập, tự do."',
     bioTitle: "Tiểu sử",
     bio: "Chủ tịch Hồ Chí Minh (1890–1969), người sáng lập Đảng Cộng sản Việt Nam, là vị lãnh tụ thiên tài của giai cấp công nhân và nhân dân Việt Nam. Người đã cống hiến trọn đời cho sự nghiệp giải phóng dân tộc, đấu tranh cho hòa bình và tiến bộ nhân loại. Tư tưởng, đạo đức của Người là tài sản tinh thần vô giá.",
@@ -944,12 +1437,12 @@ const danhNhanData = [
     hometown: "Kim Liên, Nam Đàn",
     image: "https://drive.google.com/thumbnail?id=1D65uysbClBc4-Vxdte22RJczbw59T22O&sz=w1000",
     imageCaptionTitle: "Độc lập Tự do",
-    imageTitle: "Bản Tuyên Ngôn Độc Lập",
+    imageTitle: "Bản Tuyên ngôn độc lập",
     imageDesc: "Áng văn thấm đẫm ý chí dân tộc, khai sinh nước Việt Nam mới.",
     achievements: [
       { title: "Tìm Ra Con Đường Cứu Nước", desc: "Xuất dương tìm đường, sáng lập Đảng Cộng sản Việt Nam (1930) mang ánh sáng cho cách mạng." },
       { title: "Khai Sinh Việt Nam Dân Chủ Cộng Hoà", desc: "Đọc Tuyên ngôn Độc lập tại quảng trường Ba Đình ngày 2/9/1945." },
-      { title: "Danh Nhân Văn Hoá Thế Giới", desc: "Lãnh đạo nhân dân kháng chiến. Được UNESCO vinh danh Anh hùng dân tộc, Danh nhân văn hóa (1990)." }
+      { title: "Danh Nhân Văn Hoá Thế Giới", desc: "Lãnh đạo nhân dân kháng chiến. Được UNESCO vinh danh Anh hùng dân tộc, danh nhân văn hóa (1990)." }
     ],
     faqs: [
       "Tại sao Bác quyết định sang phương Tây năm 1911?",
@@ -958,7 +1451,7 @@ const danhNhanData = [
     ],
     chatAvatar: "https://drive.google.com/thumbnail?id=1D65uysbClBc4-Vxdte22RJczbw59T22O&sz=w1000",
     headerAvatar: "https://drive.google.com/thumbnail?id=1D65uysbClBc4-Vxdte22RJczbw59T22O&sz=w1000",
-    chatRole: "Anh Hùng Giải Phóng Dân Tộc",
+    chatRole: "Anh hùng giải phóng dân tộc",
     gemLink: "https://gemini.google.com/gem/1MbwVXEdUHAlPIxBn_vx2t8fVII67NviY?usp=sharing",
     initialAIChat: `
       <h3 class="font-headline text-lg text-primary mb-3">Con Đường Của Đồng Bào</h3>
@@ -974,13 +1467,159 @@ const danhNhanData = [
       { icon: "directions_boat", text: "Tại sao Bác ra đi tìm đường cứu nước?", answer: "Vì Bác chứng kiến cảnh nước mất nhà tan, nhân dân lầm than nô lệ. Các phong trào yêu nước thời đó đều thất bại. Bác quyết tâm sang phương Tây xem họ làm thế nào, rồi trở về giúp đồng bào ta." },
       { icon: "flag", text: "Cảm xúc của Bác ngày Độc Lập?", answer: "Đó là một niềm hạnh phúc tột độ. Đứng tại Quảng trường Ba Đình ngày 2/9/1945, Bác đọc bản Tuyên ngôn Độc lập, chính thức khai sinh ra nước Việt Nam Dân chủ Cộng hòa, chấm dứt ngàn năm phong kiến và trăm năm đô hộ." },
       { icon: "wc", text: "Lời khuyên của Bác với thế hệ mai sau?", answer: "Bác luôn căn dặn thanh niên phải 'vừa hồng vừa chuyên'. Có đức mà không có tài thì làm việc gì cũng khó, có tài mà không có đức là người vô dụng. Hãy ra sức học tập để kiến thiết nước nhà." }
+    ],
+    resources: [
+      {
+        categoryTitle: "Hình ảnh tư liệu",
+        items: [
+          {
+            title: "Chân dung Chủ tịch Hồ Chí Minh",
+            link: "https://drive.google.com/file/d/1D65uysbClBc4-Vxdte22RJczbw59T22O/view?usp=drive_link",
+            thumbnail: "https://drive.google.com/thumbnail?id=1D65uysbClBc4-Vxdte22RJczbw59T22O&sz=w1000",
+            type: "image"
+          }
+        ]
+      }
+    ],
+    learningModules: [
+      {
+        id: "s1",
+        type: "text_media",
+        title: "1. Bối cảnh thời đại",
+        html: "<p>Hồ Chí Minh sống trong thời đại lịch sử có những biến động dữ dội. Dưới ách đô hộ của thực dân Pháp, nhân dân Việt Nam chịu ách bóc lột nặng nề, khát khao độc lập cháy bỏng. Các phong trào yêu nước chống Pháp cuối thế kỷ XIX, đầu thế kỷ XX theo khuynh hướng phong kiến hay dân chủ tư sản đều thất bại, đưa cách mạng rơi vào khủng hoảng đường lối cứu nước cứu dân sâu sắc.</p><p class='mt-3'>Trên thế giới, chủ nghĩa tư bản chuyển sang giai đoạn đế quốc, ráo riết xâm chiếm thuộc địa. Phong trào đấu tranh của nhân dân thuộc địa dấy lên mạnh mẽ, tạo nguồn cảm hứng và cơ sở để Người đi tìm con đường cách mạng mới.</p>",
+        media: { type: "video", url: "https://www.youtube.com/results?search_query=C%C3%A1ch+m%E1%BA%A1ng+Vi%E1%BB%87t+Nam+cu%E1%BB%91i+th%E1%BA%BF+k%E1%BB%B7+XIX+đầu+th%E1%BA%BF+k%E1%BB%B7+XX" }
+      },
+      {
+        id: "s2",
+        type: "text_media",
+        title: "2. Cuộc đời",
+        html: "<p>Chủ tịch Hồ Chí Minh (Nguyễn Sinh Cung, Nguyễn Tất Thành, Nguyễn Ái Quốc) sinh ngày 19/5/1890 trong gia đình nhà nho yêu nước tại Nghệ An. Quê nội ở làng Sen, quê ngoại ở làng Chùa. Người học tập tại Huế và trường Quốc học Huế.</p><p class='mt-3'>Năm 1911, Người rời cảng Nhà Rồng ra đi tìm con đường giải thoát dân tộc. Trải qua 30 năm bôn ba khắp thế giới, vượt qua muôn vàn gian khổ, Người tìm ra ánh sáng cách mạng vô sản, trở về trực tiếp lãnh đạo cách mạng Việt Nam đi từ thắng lợi này đến thắng lợi khác. Người được UNESCO vinh danh Anh hùng giải phóng dân tộc và nhà văn hóa kiệt xuất năm 1990.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=1D65uysbClBc4-Vxdte22RJczbw59T22O&sz=w1000", url: "https://drive.google.com/file/d/1D65uysbClBc4-Vxdte22RJczbw59T22O/view?usp=drive_link" },
+        task: "Xây dựng sơ đồ tư duy tóm tắt về cuộc đời và sự nghiệp tìm đường cứu nước của Bác Hồ.",
+        taskUrl: "https://aseanmotbian.my.canva.site/sodotuduyhochiminh"
+      },
+      {
+        id: "s3",
+        type: "text_media",
+        title: "3. Sự nghiệp – hoạt động",
+        html: "<p>Các dấu mốc quan trọng:<br/>- 1911: Rời Tổ quốc tìm đường cứu nước.<br/>- 1920: Tham gia sáng lập Đảng Cộng sản Pháp, tìm ra con đường cách mạng vô sản.<br/>- 1925: Sáng lập Hội Việt Nam Cách mạng Thanh niên tại Quảng Châu.<br/>- 1930: Sáng lập Đảng Cộng sản Việt Nam.<br/>- 1941: Trở về nước sau 30 năm bôn ba, xây dựng căn cứ địa Pác Bó.<br/>- 1945: Lãnh đạo Tổng khởi nghĩa tháng Tám và đọc Tuyên ngôn độc lập ngày 2/9.<br/>- 1946-1954: Lãnh đạo cuộc kháng chiến chống Pháp, kết thúc với chiến thắng Điện Biên Phủ.<br/>- 1954-1969: Lãnh đạo cách mạng xây dựng miền Bắc và đấu tranh giải phóng miền Nam thống nhất đất nước. Qua đời ngày 2/9/1969.</p>",
+        media: { type: "video", url: "https://www.youtube.com/results?search_query=H%C3%A0nh+tr%C3%ACnh+theo+ch%C3%A2n+B%C3%A1c" },
+        task: "Tóm tắt những sự kiện chính liên quan đến cuộc đời danh nhân Hồ Chí Minh trên timeline.",
+        taskUrl: "https://aseanmotbian.my.canva.site/timelinehochiminh"
+      },
+      {
+        id: "s4",
+        type: "complex",
+        title: "4. Đóng góp nổi bật danh nhân",
+        blocks: [
+          {
+            type: "text_media",
+            title: "Chính trị - tư tưởng",
+            html: "<p>Tìm ra con đường cứu nước đúng đắn cho dân tộc, sáng lập Đảng Cộng sản Việt Nam (1930), lãnh đạo cách mạng giải phóng dân tộc thành công, khai sinh nước Việt Nam Dân chủ Cộng hòa (1945), xây dựng hệ thống lý luận cách mạng sâu sắc.</p>"
+          },
+          {
+            type: "text_media",
+            title: "Văn học - nghệ thuật & báo chí",
+            html: "<p>đại thi hào sáng tác Nhật ký trong tù (133 bài thơ chữ Hán), Tuyên ngôn độc lập... Đồng thời là người đặt nền móng cho báo chí cách mạng Việt Nam, sáng lập báo Le Paria (1922), báo Thanh niên (1925).</p>"
+          },
+          {
+            type: "text_media",
+            title: "Giáo dục & đạo đức",
+            html: "<p>Sáng lập phong trào Bình dân học vụ (Sắc lệnh 19 và 20 năm 1945) giúp hàng triệu người dân thoát mù chữ; xây dựng triết lý học đi đôi với hành; để lại hệ chuẩn mực đạo đức cách mạng: Cần, Kiệm, Liêm, Chính, Chí công vô tư.</p>"
+          },
+          {
+            type: "table_task",
+            task: "Tìm hiểu và lập bảng các tác phẩm chính luận, nghệ thuật tiêu biểu của Bác Hồ.",
+            taskUrl: "https://aseanmotbian.my.canva.site/thuyettrinhhochiminh",
+            headers: ["Tác phẩm", "Thể loại", "Giá trị đóng góp"],
+            rows: [
+              ["Đường Kách mệnh (1927)", "Lý luận chính trị", "Chuẩn bị tư tưởng, chính trị cho việc thành lập Đảng"],
+              ["Tuyên ngôn độc lập (1945)", "Văn chính luận", "Khai sinh nước Việt Nam mới, khẳng định quyền tự do"],
+              ["Nhật ký trong tù (1942-1943)", "Thơ ca chữ Hán", "Thể hiện ý chí thép, tâm hồn cao đẹp chốn lao tù"]
+            ]
+          }
+        ]
+      },
+      {
+        id: "s5",
+        type: "text_media",
+        title: "5. Lịch sử vinh danh",
+        html: "<p>Được nhân dân tri tôn kính trọng là \"Cha già dân tộc\". Năm 1987, UNESCO thông qua Nghị quyết vinh danh Chủ tịch Hồ Chí Minh là \"Anh hùng giải phóng dân tộc và nhà văn hóa kiệt xuất của Việt Nam\" nhân dịp kỷ niệm 100 năm ngày sinh của Người (1890-1990).</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=1D65uysbClBc4-Vxdte22RJczbw59T22O&sz=w1000", url: "https://drive.google.com/file/d/1D65uysbClBc4-Vxdte22RJczbw59T22O/view?usp=drive_link" }
+      },
+      {
+        id: "s6",
+        type: "complex",
+        title: "6. Đánh giá về danh nhân",
+        blocks: [
+          {
+            type: "text_media",
+            title: "Chủ tịch Cuba Fidel Castro",
+            html: "<p>\"Cuộc đời của đồng chí là một tấm gương sáng ngời những phẩm chất cách mạng và nhân đạo cao cả nhất... Hồ Chí Minh là nguồn cảm hứng đời đời bất diệt.\"</p>"
+          },
+          {
+            type: "text_media",
+            title: "Thủ tướng Ấn Độ Nehru",
+            html: "<p>\"Một lãnh tụ có sự kết hợp hiếm có giữa lòng khoan dung tột độ và ý chí kiên quyết nhất... Người là nhân vật nổi bật nhất trong thời đại của chúng ta.\"</p>"
+          },
+          {
+            type: "text_media",
+            title: "Tổng thống Liên bang Nga V.Putin",
+            html: "<p>\"Giá trị tư tưởng, đạo đức của Hồ Chí Minh vẫn là ngọn đuốc, là biểu tượng cho một nền văn hóa tương lai... Lịch sử mãi mãi nhắc tới Người như một bậc thánh nhân.\"</p>"
+          },
+          {
+            type: "text_media",
+            title: "Giám đốc UNESCO châu Á - Thái Bình Dương",
+            html: "<p>\"Chỉ có ít nhân vật trong lịch sử trở thành một phần của huyền thoại ngay từ khi còn sống. Chủ tịch Hồ Chí Minh là một trong số đó.\"</p>"
+          }
+        ]
+      },
+      {
+        id: "s7",
+        type: "quiz",
+        title: "7. Trắc nghiệm đúng/sai",
+        taskUrl: "https://aseanmotbian.my.canva.site/tracnghiemdungsaihochiminh",
+        questions: [
+          { q: "Nghị quyết vinh danh Hồ Chí Minh được UNESCO thông qua tại kỳ họp thứ 24 ở Paris (Pháp).", a: "Đ" },
+          { q: "UNESCO vinh danh Bác vì những cống hiến cho sự nghiệp giải phóng dân tộc Việt Nam và sự tiến bộ xã hội nhân loại.", a: "Đ" },
+          { q: "Hồ Chí Minh chỉ thông thạo tiếng Việt và tiếng Hán, không học các ngoại ngữ phương Tây khác.", a: "S" },
+          { q: "Tác phẩm Bản án chế độ thực dân Pháp được xuất bản lần đầu tiên tại Paris năm 1925 bằng tiếng Pháp.", a: "Đ" },
+          { q: "Nhật ký trong tù là tập thơ được viết bằng chữ Quốc ngữ trong thời gian Bác ở chiến khu Việt Bắc.", a: "S" },
+          { q: "Tập thơ Nhật ký trong tù đã được Thủ tướng Chính phủ công nhận là bảo vật quốc gia năm 2012.", a: "Đ" },
+          { q: "Câu nói nổi tiếng 'Văn hóa soi đường cho quốc dân đi' được Bác phát biểu tại Hội nghị văn hóa toàn quốc năm 1946.", a: "Đ" },
+          { q: "Hồ Chí Minh cho rằng trong kiến thiết nước nhà, văn hóa là phụ thuộc và đi sau kinh tế, chính trị.", a: "S" },
+          { q: "Bản Tuyên ngôn độc lập đọc ngày 2/9/1945 đã trích dẫn những quyền tự do, bình đẳng thiêng liêng từ Tuyên ngôn của Mỹ và Pháp.", a: "Đ" }
+        ]
+      },
+      {
+        id: "s8",
+        type: "integration",
+        title: "8. Tích hợp liên môn",
+        subjects: [
+          {
+            name: "Lớp 12 Ngữ văn - Thơ văn Hồ Chí Minh",
+            html: "<p>Tìm hiểu phong cách nghệ thuật độc đáo của Hồ Chí Minh qua tập thơ Nhật ký trong tù và tác phẩm tiêu biểu Ngắm trăng (Vọng nguyệt), phản chiếu tinh thần lạc quan, thép gang trong lao tù.</p>",
+            task: "Phân tích vẻ đẹp nội dung và hình thức của hai dòng thơ cuối bài Ngắm trăng."
+          },
+          {
+            name: "Lớp 12 Lịch sử - Dấu ấn Hồ Chí Minh",
+            html: "<p>Tìm hiểu về tầm ảnh hưởng sâu rộng của Chủ tịch Hồ Chí Minh đối với nhân dân Việt Nam và bạn bè quốc tế, được tri ân qua các công trình, quảng trường, tượng đài trên khắp thế giới.</p>",
+            task: "Lập bảng thống kê những công trình tiêu biểu trên thế giới mang tên Hồ Chí Minh. Viết đoạn văn nêu ý nghĩa của việc học tập tấm gương đạo đức của Bác."
+          },
+          {
+            name: "Lớp 10 GD Kinh tế & Pháp luật - Hiến pháp Việt Nam",
+            html: "<p>Sau khi đọc Tuyên ngôn độc lập, Bác Hồ đã trực tiếp làm Trưởng ban soạn thảo Hiến pháp đầu tiên năm 1946, đặt nền móng cho nền pháp chế Việt Nam tự do dân chủ.</p>",
+            task: "Viết một bài văn ngắn giới thiệu về tầm quan trọng của Hiến pháp 1946 do Bác Hồ chỉ đạo biên soạn."
+          }
+        ]
+      }
     ]
   },
   {
     id: "le-quy-don",
     name: "Lê Quý Đôn",
     sidebarIcon: "local_library",
-    title: "Nhà Bác Học Trứ Danh",
+    title: "nhà bác học Trứ Danh",
     quote: '"Phi nông bất ổn, phi công bất phú, phi thương bất hoạt, phi trí bất hưng."',
     bioTitle: "Tiểu sử",
     bio: "Lê Quý Đôn (1726–1784), tên thật là Lê Danh Phương, tự Doãn Hậu, hiệu Quế Đường, là vị quan thời Lê Trung Hưng và là nhà bác học lớn nhất của Việt Nam thời phong kiến. Với trí tuệ uyên bác và tinh thần cần mẫn, ông để lại hàng trăm bộ sách đồ sộ bao trùm mọi lĩnh vực: triết học, lịch sử, địa lý và văn học.",
@@ -989,12 +1628,12 @@ const danhNhanData = [
     image: "https://drive.google.com/thumbnail?id=1iRU7wBnj8Va6hqayhWcy6zT81K4cWJFn&sz=w1000",
     imagePosition: "object-top",
     imageCaptionTitle: "Kho Tàng Tri Thức",
-    imageTitle: "Phủ Biên Tạp Lục",
+    imageTitle: "Phủ biên tạp lục",
     imageDesc: "Tác phẩm bách khoa về kinh tế, xã hội, lịch sử, địa lý xứ Đàng Trong.",
     achievements: [
-      { title: "Vân Đài Loại Ngữ", desc: "Soạn thảo tác phẩm bách khoa toàn thư đầu tiên của Việt Nam, bao quát triết học, địa lý, thiên văn." },
-      { title: "Phủ Biên Tạp Lục", desc: "Ghi chép cực kỳ chi tiết về địa lý, xã hội, kinh tế, phong tục của xứ Đàng Trong." },
-      { title: "Đại Việt Thông Sử", desc: "Bộ sử đồ sộ chép lại toàn bộ thời kỳ triều Lê Sơ từ Lê Thái Tổ đến Lê Cung Hoàng." }
+      { title: "Vân đài loại ngữ", desc: "Soạn thảo tác phẩm bách khoa toàn thư đầu tiên của Việt Nam, bao quát triết học, địa lý, thiên văn." },
+      { title: "Phủ biên tạp lục", desc: "Ghi chép cực kỳ chi tiết về địa lý, xã hội, kinh tế, phong tục của xứ Đàng Trong." },
+      { title: "Đại Việt thông sử", desc: "Bộ sử đồ sộ chép lại toàn bộ thời kỳ triều Lê Sơ từ Lê Thái Tổ đến Lê Cung Hoàng." }
     ],
     faqs: [
       "Đóng góp lớn nhất của ngài cho văn hóa nước nhà là gì?",
@@ -1003,7 +1642,7 @@ const danhNhanData = [
     ],
     chatAvatar: "https://drive.google.com/thumbnail?id=1iRU7wBnj8Va6hqayhWcy6zT81K4cWJFn&sz=w1000",
     headerAvatar: "https://drive.google.com/thumbnail?id=1iRU7wBnj8Va6hqayhWcy6zT81K4cWJFn&sz=w1000",
-    chatRole: "Nhà Bác Học Uyên Thâm",
+    chatRole: "nhà bác học Uyên Thâm",
     gemLink: "https://gemini.google.com/gem/1Ly-XNihjk21yNzTso9OAP87SMCcQhfdw?usp=sharing",
     initialAIChat: `
       <h3 class="font-headline text-lg text-primary mb-3">Tri thức là sức mạnh của non sông</h3>
@@ -1016,7 +1655,7 @@ const danhNhanData = [
       { icon: "import_contacts", text: "Đóng góp lớn nhất của ngài cho văn hóa nước nhà là gì?", answer: "Đó là tinh thần nghiên cứu mang tính bách khoa. Lão phu đã để lại nhiều bộ sách đồ sộ như Vân đài loại ngữ, Phủ biên tạp lục, Đại Việt thông sử... hệ thống hóa lại toàn diện tri thức của dân tộc ta trên nhiều lĩnh vực tư tưởng và khoa học." },
       { icon: "landscape", text: "Cuốn Phủ biên tạp lục được viết trong hoàn cảnh nào?", answer: "Năm 1776, triều đình phái lão phu vào làm Hiệp trấn Thuận Hóa (xứ Đàng Trong). Tranh thủ thời gian này, lão phu đã vi hành khảo sát thực tế gần nửa năm và ghi chép lại toàn bộ tình hình kinh tế, chính trị, xã hội, cương vực của Đàng Trong." },
       { icon: "balance", text: "Quan điểm 'Phi nông bất ổn...' có ý nghĩa như thế nào?", answer: "Đó là triết lý nhìn nhận thời cuộc của lão phu: Không có nông nghiệp thì xã hội không vững (bất ổn); không có thủ công nghiệp thì không làm giàu được (bất phú); không có thương nghiệp thì kinh tế trì trệ (bất hoạt); và không có trí thức thì nước nhà không thể hưng thịnh (bất hưng)." },
-      { icon: "menu_book", text: "Xin ngài cho biết về bộ sách Đại Việt Thông Sử?", answer: "Đại Việt Thông Sử, hay còn gọi là Lê Triều Thông Sử, là bộ kỳ thư lão phu dụng tâm biên soạn, chép lại toàn diện về triều đại nhà Lê Sơ. Lão phu đi sâu vào việc phân tích kinh tế, chế độ, luật pháp và sự nghiệp của các bậc khai quốc công thần, để vãn bối đời sau có được bức tranh tường tận về cội rễ làm nên sự hưng thịnh của dân tộc." },
+      { icon: "menu_book", text: "Xin ngài cho biết về bộ sách Đại Việt thông sử?", answer: "Đại Việt thông sử, hay còn gọi là Lê Triều Thông Sử, là bộ kỳ thư lão phu dụng tâm biên soạn, chép lại toàn diện về triều đại nhà Lê Sơ. Lão phu đi sâu vào việc phân tích kinh tế, chế độ, luật pháp và sự nghiệp của các bậc khai quốc công thần, để vãn bối đời sau có được bức tranh tường tận về cội rễ làm nên sự hưng thịnh của dân tộc." },
       { icon: "psychology", text: "Ngài có lời khuyên nào cho thế hệ trẻ trong việc học hành?", answer: "Lão phu thường đúc kết rằng 'Dẫu có bạc vàng trăm vạn lạng cũng chẳng bằng một quyển sách hay'. Vãn bối ngày nay chớ nên bằng lòng với những điều sẵn có bề nổi. Phải chịu khó đi học trực tiếp, miệt mài khảo cứu, tai nghe, mắt thấy, tay ghi chép lại tường tận. Học mà không đi đôi với khảo cứu thực tế thì chỉ là thứ học suông, làm sao có thể giúp ích cho non sông." },
       { icon: "star", text: "Tại sao ngài được suy tôn là nhà bác học lớn nhất thời phong kiến?", answer: "Sở dĩ hậu thế ưu ái gọi lão phu như vậy, âu cũng bởi thói quen ghi chép mọi nơi mọi lúc và tâm hồn luôn khao khát được thấu tỏ bể học vô tận. Cuối đời, lão phu để lại mấy chục bộ sách, bao trùm sử học, địa lý, cho đến y học, thiên văn, triết lý. Sự am tường ấy một phần thiên bẩm, nhưng phần hơn là ở chữ 'cần cù' rèn mài miệt mài." }
     ],
@@ -1051,6 +1690,20 @@ const danhNhanData = [
         media: { type: "video", url: "https://www.youtube.com/results?search_query=Th%E1%BA%A7n+%C4%90%E1%BB%93ng+H%E1%BB%8D+L%C3%AA+-+Phim+C%E1%BB%95+T%C3%ADch+Vi%E1%BB%87t+Nam+Hay+Nh%E1%BA%A5t" },
         task: "Hoạt động: Thiết kế thẻ danh nhân Lê Quý Đôn.",
         taskUrl: "https://aseanmotbian.my.canva.site/thietkethedanhnhanh"
+      },
+      {
+        id: "s2_1",
+        type: "text_media",
+        title: "2.1. Con đường quan trường",
+        html: "<p>Sau khi đã đỗ đạt, Lê Quý Đôn được bổ làm quan và từng giữ nhiều chức vụ quan trọng của triều Lê - Trịnh, như: Hàn lâm thừa chỉ sung Toản tu quốc sử quán (1754); Hàn lâm viện thị giảng (1757); Đốc đồng xứ Kinh Bắc (1764); Thị thư kiêm Tư nghiệp Quốc tử Giám (1767); Tán lý quân vụ (1768); Thị phó đô ngự sử, Công bộ hữu thị lang (1769); Bồi tụng (1773); Lại bộ tả thị lang kiêm Tổng tài quốc sử quán (1775), Hiệp trấn tham tán quân cơ Trấn phủ Thuận Hóa (1776); Hiệp trấn Nghệ An (1783); Công bộ thượng thư (1784)... Sinh thời ông từng được phong tước Dĩnh Thành bá, Nghĩa Phái hầu, Dĩnh Thành hầu, đến sau khi mất còn được gia tặng Dĩnh Quận công.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=13T3xeKB3ZOfmoKGZRKb53Bsvfdkzdcwd&sz=w1000", url: "https://drive.google.com/file/d/13T3xeKB3ZOfmoKGZRKb53Bsvfdkzdcwd/view?usp=drive_link" }
+      },
+      {
+        id: "s2_2",
+        type: "text_media",
+        title: "2.2. Đi sứ Trung Quốc",
+        html: "<p>Trong thời gian đi sứ Trung Quốc (1760-1762), Lê Quý Đôn làm Giáp phó sứ đi sứ Trung Quốc. Trong quá trình đi sứ, ông gặp gỡ các sứ thần, tiếp xúc với nhiều trí thức nổi tiếng, bàn luận với họ những vấn đề sử học, triết học... Học vấn sâu rộng của ông đã được các học giả rất khâm phục. Ông có dịp đọc nhiều sách, trong đó có sách của phương Tây nói về địa lý thế giới, về ngôn ngữ học, thủy văn học... Ông đã soạn Bắc sứ thông lục gồm 4 quyển chép hết sức tường tận mọi sự việc, văn từ và hành trình đi sứ.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=1_iiRc-tIyZBLQQe7XV1_v_FlG3U4giBR&sz=w1000", url: "https://drive.google.com/file/d/1_iiRc-tIyZBLQQe7XV1_v_FlG3U4giBR/view?usp=drive_link" }
       },
       {
         id: "s3",
@@ -1100,7 +1753,7 @@ const danhNhanData = [
       {
         id: "s7",
         type: "quiz",
-        title: "7. Trắc nghiệm ĐÚNG/SAI",
+        title: "7. Trắc nghiệm đúng/sai",
         taskUrl: "https://aseanmotbian.my.canva.site/tracnghiemdungsailequydon",
         questions: [
           { q: "Suốt cuộc đời, Lê Quý Đôn có hai hoài bão lớn là thực thi cải cách chính trị và đọc viết sách.", a: "Đ" },
