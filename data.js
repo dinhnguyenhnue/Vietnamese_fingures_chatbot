@@ -11,7 +11,7 @@ const danhNhanData = [
     bio: "Chu Văn An (1292 – 1370), tên thật là Chu An, tự là Linh Triệt, hiệu là Tiều Ẩn. Ông là một nhà giáo, thầy thuốc, đại quan dưới triều Trần. Được tôn vinh là \"Vạn thế sư biểu\" (Người thầy mẫu mực của muôn đời), ông nổi tiếng với sự cương trực, thanh liêm và học vấn uyên thâm.",
     lifespan: "1292 - 1370",
     hometown: "Thanh Trì, Thăng Long",
-    image: "https://drive.google.com/thumbnail?id=1axI1iFE8R_iAH10pu34W5PtqOJb7GIxt&sz=w1000",
+    image: "https://drive.google.com/thumbnail?id=1CHzhdWa3oHDaZcJ51InUXWL20f1KRz5e&sz=w1000",
     imageCaptionTitle: "Chân dung",
     imageTitle: "Vạn Thế Sư Biểu",
     imageDesc: "Ảnh chân dung danh nhân Chu Văn An.",
@@ -36,9 +36,9 @@ const danhNhanData = [
       { label: "Quê quán", value: "Thanh Đàm (nay thuộc Thanh Trì, Hà Nội)" },
       { label: "UNESCO", value: "danh nhân văn hóa thế giới (2019)" }
     ],
-    avatar: "https://drive.google.com/thumbnail?id=1axI1iFE8R_iAH10pu34W5PtqOJb7GIxt&sz=w1000",
-    headerAvatar: "https://drive.google.com/thumbnail?id=1axI1iFE8R_iAH10pu34W5PtqOJb7GIxt&sz=w1000",
-    chatAvatar: "https://drive.google.com/thumbnail?id=1axI1iFE8R_iAH10pu34W5PtqOJb7GIxt&sz=w1000",
+    avatar: "https://drive.google.com/thumbnail?id=1CHzhdWa3oHDaZcJ51InUXWL20f1KRz5e&sz=w1000",
+    headerAvatar: "https://drive.google.com/thumbnail?id=1CHzhdWa3oHDaZcJ51InUXWL20f1KRz5e&sz=w1000",
+    chatAvatar: "https://drive.google.com/thumbnail?id=1CHzhdWa3oHDaZcJ51InUXWL20f1KRz5e&sz=w1000",
     chatRole: "chuyên gia lịch sử & văn hóa",
     gemLink: "https://gemini.google.com/gem/1XsVPSGgEq1dx9XuObJ9L53M8REIh1tOQ?usp=sharing",
     initialAIChat: `
@@ -1055,10 +1055,10 @@ const danhNhanData = [
     bio: "Hồ Xuân Hương (sống vào cuối thế kỷ 18 - đầu thế kỷ 19), được mệnh danh là 'Bà chúa thơ Nôm', là một trong những hiện tượng văn học độc đáo và xuất chúng nhất trong lịch sử văn học trung đại Việt Nam. Bằng ngòi bút tài hoa, sắc sảo và mang đậm chất trào phúng dân gian, bà đã mạnh mẽ xé toạc bức màn đạo đức giả của giới nho sĩ phong kiến đương thời. Thơ Hồ Xuân Hương không chỉ là tiếng cười mỉa mai, lên án những lề thói Nho giáo hà khắc mà còn là tiếng khóc xót xa, đồng cảm cho thân phận bọt bèo của người phụ nữ chịu kiếp đa thê lẽ mọn. Vượt lên trên bi kịch cá nhân, các tác phẩm của bà chói lọi tinh thần nhân văn sâu sắc, ngợi ca sức sống phồn thực mãnh liệt và kiên cường đòi hỏi quyền bình đẳng, tự do yêu đương cho phái đẹp. Những cống hiến phi thường ấy đã đưa bà trở thành Danh nhân Văn hóa Thế giới được UNESCO vinh danh.",
     lifespan: "1772 - 1822",
     hometown: "Quỳnh Lưu, Nghệ An",
-    image: "https://drive.google.com/thumbnail?id=13kwxchnr5lk37aX7r_qrbgUpY7_QIJ7W&sz=w1000",
-    avatar: "https://drive.google.com/thumbnail?id=13kwxchnr5lk37aX7r_qrbgUpY7_QIJ7W&sz=w1000",
-    headerAvatar: "https://drive.google.com/thumbnail?id=13kwxchnr5lk37aX7r_qrbgUpY7_QIJ7W&sz=w1000",
-    chatAvatar: "https://drive.google.com/thumbnail?id=13kwxchnr5lk37aX7r_qrbgUpY7_QIJ7W&sz=w1000",
+    image: "https://drive.google.com/thumbnail?id=1AzvhHjcTsxkEDlMojYSiUV8IF4cWhG9Z&sz=w1000",
+    avatar: "https://drive.google.com/thumbnail?id=1AzvhHjcTsxkEDlMojYSiUV8IF4cWhG9Z&sz=w1000",
+    headerAvatar: "https://drive.google.com/thumbnail?id=1AzvhHjcTsxkEDlMojYSiUV8IF4cWhG9Z&sz=w1000",
+    chatAvatar: "https://drive.google.com/thumbnail?id=1AzvhHjcTsxkEDlMojYSiUV8IF4cWhG9Z&sz=w1000",
     imagePosition: "object-top",
     imageCaptionTitle: "Đấu tranh vì phụ nữ",
     imageTitle: "Thơ Nôm Hồ Xuân Hương",
@@ -1104,9 +1104,9 @@ const danhNhanData = [
           },
           {
             title: "Chân dung",
-            link: "https://drive.google.com/file/d/13kwxchnr5lk37aX7r_qrbgUpY7_QIJ7W/view?usp=drive_link",
+            link: "https://drive.google.com/file/d/1AzvhHjcTsxkEDlMojYSiUV8IF4cWhG9Z/view?usp=drive_link",
             type: "image",
-            thumbnail: "https://drive.google.com/thumbnail?id=13kwxchnr5lk37aX7r_qrbgUpY7_QIJ7W&sz=w1000"
+            thumbnail: "https://drive.google.com/thumbnail?id=1AzvhHjcTsxkEDlMojYSiUV8IF4cWhG9Z&sz=w1000"
           }
         ]
       }
