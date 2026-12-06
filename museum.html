@@ -194,30 +194,77 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content
   left: 50%;
   transform: translateX(-50%);
   display: flex;
-  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
 }
-#btn-detail-link {
-  padding: 14px 30px;
-  background: rgba(22, 4, 6, 0.8);
-  border: 1px solid rgba(212, 175, 55, 0.4);
+#btn-detail-link, .focus-action-btn {
+  padding: 13px 24px;
+  background: rgba(22, 4, 6, 0.85);
+  border: 1px solid rgba(212, 175, 55, 0.45);
   color: #d4af37;
   text-decoration: none;
-  font-size: 14px;
+  font-size: 12px;
   font-weight: 700;
-  letter-spacing: 2.5px;
+  letter-spacing: 2px;
   text-transform: uppercase;
   border-radius: 8px;
+  cursor: pointer;
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
 }
-#btn-detail-link:hover {
+#btn-detail-link:hover, .focus-action-btn:hover, .focus-action-btn.active {
   background: linear-gradient(135deg, #d4af37 0%, #b89324 100%);
   color: #0a0102;
   border-color: #d4af37;
   box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
   transform: translateY(-2px);
+}
+
+/* Lightbox Modal for Full-Resolution Infographic */
+#infographic-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 950;
+  background: rgba(10, 1, 2, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+#infographic-modal.open {
+  display: flex;
+}
+#infographic-modal img {
+  max-width: 92vw;
+  max-height: 88vh;
+  object-fit: contain;
+  border-radius: 16px;
+  border: 2px solid rgba(212, 175, 55, 0.5);
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.95);
+}
+#btn-close-modal {
+  position: absolute;
+  top: 24px;
+  right: 32px;
+  padding: 10px 22px;
+  border-radius: 40px;
+  background: rgba(105, 0, 8, 0.7);
+  border: 1px solid #d4af37;
+  color: #ffd978;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
 }
 
 /* 3D Panel styles for In-Scene */
@@ -258,16 +305,36 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content
 .f-ach-text p { font-size: 17px; color: rgba(252, 249, 240, 0.65); line-height: 1.65; }
 
 .f-panel-infographic {
-  width: 550px;
-  background: rgba(18, 2, 4, 0.75);
+  width: 500px;
+  background: rgba(18, 2, 4, 0.86);
   backdrop-filter: blur(25px);
   -webkit-backdrop-filter: blur(25px);
-  border: 2px solid rgba(212, 175, 55, 0.45);
+  border: 2px solid rgba(212, 175, 55, 0.5);
   border-radius: 28px;
-  padding: 24px;
+  padding: 22px 24px;
   color: #fcf9f0;
-  box-shadow: 0 40px 80px rgba(0,0,0,0.85);
+  box-shadow: 0 40px 80px rgba(0,0,0,0.85), inset 0 0 30px rgba(212, 175, 55, 0.06);
   position: relative;
+}
+.f-panel-infographic .info-img-wrap {
+  width: 100%;
+  height: 620px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 14px;
+  background: rgba(8, 1, 2, 0.65);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+}
+.f-panel-infographic .info-img-wrap img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
 }
 .f-panel-infographic::before {
   content: '';
@@ -349,8 +416,21 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content
 <div id="focus-ui">
   <div id="btn-close-focus">✕ Đóng chế độ xem</div>
   <div id="focus-nav">
-    <a id="btn-detail-link" href="#" target="_blank">Xem hồ sơ đầy đủ</a>
+    <button type="button" id="btn-spin-statue" class="focus-action-btn">
+      <span class="material-symbols-outlined" style="font-size:16px;">3d_rotation</span> Xoay tượng 360°
+    </button>
+    <button type="button" id="btn-zoom-infographic" class="focus-action-btn" style="display:none;">
+      <span class="material-symbols-outlined" style="font-size:16px;">zoom_in</span> Phóng to Infographic
+    </button>
+    <a id="btn-detail-link" href="detail.html">
+      <span class="material-symbols-outlined" style="font-size:16px;">menu_book</span> Xem hồ sơ đầy đủ
+    </a>
   </div>
+</div>
+
+<div id="infographic-modal">
+  <button type="button" id="btn-close-modal">✕ Đóng</button>
+  <img id="infographic-modal-img" src="" alt="Infographic Danh nhân"/>
 </div>
 
 
@@ -361,6 +441,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { CSS3DRenderer, CSS3DObject } from 'three/addons/renderers/CSS3DRenderer.js';
+import { createDanhNhanStatue, getStatueEnvMap } from './statue3d.js';
 
 // ─── DATA ─────────────────────────────────────────────────────────────
 const COLS = [
@@ -396,7 +477,9 @@ document.getElementById('css-layer').appendChild(cssRenderer.domElement);
 
 // ─── SCENES & CAMERA ──────────────────────────────────────────────────
 const scene = new THREE.Scene();
-scene.fog = new THREE.FogExp2(0x2a0505, 0.025);
+scene.fog = new THREE.FogExp2(0x2a0505, 0.022);
+const statueEnvMap = getStatueEnvMap(THREE, renderer);
+if (statueEnvMap) scene.environment = statueEnvMap;
 
 const cssScene = new THREE.Scene();
 
@@ -467,6 +550,11 @@ figures.forEach((person, i) => {
     metalness: 0.9, roughness: 0.12
   });
 
+  // ── Frame sub-group (hidden when 3D Statue rises in Focus Mode) ───
+  const frameHolder = new THREE.Group();
+  g.add(frameHolder);
+  g.userData.frameHolder = frameHolder;
+
   // Pedestal
   const ped = new THREE.Mesh(
     new THREE.CylinderGeometry(1.3,1.5,0.25,6),
@@ -474,7 +562,7 @@ figures.forEach((person, i) => {
   );
   ped.position.y = 0.125;
   ped.castShadow = true;
-  g.add(ped);
+  frameHolder.add(ped);
 
   // Pedestal ring
   const ring = new THREE.Mesh(
@@ -483,7 +571,7 @@ figures.forEach((person, i) => {
   );
   ring.rotation.x = Math.PI/2;
   ring.position.y = 0.26;
-  g.add(ring);
+  frameHolder.add(ring);
   g.userData.ring = ring;
 
   // Shaft connecting pedestal to frame
@@ -492,7 +580,7 @@ figures.forEach((person, i) => {
     new THREE.MeshStandardMaterial({color:col.hex, metalness:0.8, roughness:0.3})
   );
   shaft.position.y = 0.85;
-  g.add(shaft);
+  frameHolder.add(shaft);
 
   // Frame center Y
   const FCY = FH/2 + 1.45;
@@ -509,7 +597,7 @@ figures.forEach((person, i) => {
     const b = new THREE.Mesh(new THREE.BoxGeometry(bw, bh, bd), barMat);
     b.position.set(bx, by, bz);
     b.castShadow = true;
-    g.add(b);
+    frameHolder.add(b);
   });
 
   // Corner gems
@@ -521,7 +609,7 @@ figures.forEach((person, i) => {
       new THREE.MeshStandardMaterial({color:col.glow, emissive:col.glow, emissiveIntensity:1.2, metalness:1, roughness:0})
     );
     gem.position.set(gx, gy, FD/2+0.04);
-    g.add(gem);
+    frameHolder.add(gem);
   });
 
   // Invisible hit plane for raycasting (covers whole frame)
@@ -531,7 +619,7 @@ figures.forEach((person, i) => {
   );
   hit.position.set(0, FCY, FD/2+0.01);
   hit.userData = {figureIndex: i};
-  g.add(hit);
+  frameHolder.add(hit);
   hitMeshes.push(hit);
 
   // Lights
@@ -610,17 +698,9 @@ renderer.domElement.addEventListener('mousemove', e => {
   lbl.style.top  = (e.clientY - 18) + 'px';
 });
 
-let lastClick=-1, lastClickTime=0;
 renderer.domElement.addEventListener('click', () => {
-  if(hovIdx < 0) return;
-  const now=Date.now();
-  if(hovIdx===lastClick && now-lastClickTime<450){
-    // Double-click → enter 3D room
-    window.location.href=`room.html?id=${figures[hovIdx].id}`;
-  } else {
-    openPanel(hovIdx);
-  }
-  lastClick=hovIdx; lastClickTime=now;
+  if (isFocusing || hovIdx < 0) return;
+  openPanel(hovIdx);
 });
 
 // Stop auto-rotate on user interaction
@@ -628,95 +708,183 @@ renderer.domElement.addEventListener('pointerdown', () => {
   controls.autoRotate = false;
 });
 
-// ─── FOCUS MODE ──────────────────────────────────────────────────────
+// ─── FOCUS MODE & 3D STATUES ─────────────────────────────────────────
 const focusUI = document.getElementById('focus-ui');
 const focusLink = document.getElementById('btn-detail-link');
+const btnSpinStatue = document.getElementById('btn-spin-statue');
+const btnZoomInfographic = document.getElementById('btn-zoom-infographic');
+const infoModal = document.getElementById('infographic-modal');
+const infoModalImg = document.getElementById('infographic-modal-img');
 const focusGroup = new THREE.Group();
 cssScene.add(focusGroup);
 
+// Dedicated 3D Statue stage group & lighting in WebGL scene
+const activeStatueHolder = new THREE.Group();
+scene.add(activeStatueHolder);
+
+const statueKeyLight = new THREE.DirectionalLight(0xfff1c9, 0);
+const statueRimLight = new THREE.PointLight(0xffcf6b, 0, 14);
+scene.add(statueKeyLight);
+scene.add(statueKeyLight.target);
+scene.add(statueRimLight);
+
+let activeStatueMesh = null;
+let statueSpin360 = false;
+let statueRiseProgress = 1;
 let originalCamPos = new THREE.Vector3();
 let isFocusing = false;
 
+btnSpinStatue.addEventListener('click', (e) => {
+  e.stopPropagation();
+  statueSpin360 = !statueSpin360;
+  btnSpinStatue.classList.toggle('active', statueSpin360);
+});
+
+btnZoomInfographic.addEventListener('click', (e) => {
+  e.stopPropagation();
+  if (infoModalImg.src) infoModal.classList.add('open');
+});
+
+document.getElementById('btn-close-modal').addEventListener('click', (e) => {
+  e.stopPropagation();
+  infoModal.classList.remove('open');
+});
+infoModal.addEventListener('click', (e) => {
+  if (e.target === infoModal) infoModal.classList.remove('open');
+});
+
+function buildAchievementsHTML(p) {
+  const achsHTML = (p.achievements || []).slice(0, 3).map((a, n) => `
+    <div class="f-ach-item">
+      <span class="f-ach-num">0${n + 1}</span>
+      <div class="f-ach-text"><h4>${a.title}</h4><p>${a.desc || ''}</p></div>
+    </div>`).join('');
+  return `<div class="f-label"><span class="material-symbols-outlined" style="font-size:14px;vertical-align:middle;margin-right:6px;">auto_awesome</span> Dấu ấn lịch sử tiêu biểu</div><div class="f-ach">${achsHTML}</div>`;
+}
+
 function openPanel(i) {
-  if(isFocusing) return;
+  if (selIdx === i && isFocusing) return;
+  if (!isFocusing) {
+    originalCamPos.copy(camera.position);
+  }
   isFocusing = true;
   selIdx = i;
+  statueSpin360 = false;
+  btnSpinStatue.classList.remove('active');
   const p = figures[i];
+  const col = COLS[i] || COLS[0];
 
-  // Save camera
-  originalCamPos.copy(camera.position);
   controls.autoRotate = false;
 
-  // Move camera to focus (Zoom lại gần như bản đầu: RADIUS-8.5)
+  // Hide all 2D CSS3D portraits so neighboring portraits never overlap the 3D panels,
+  // and hide non-selected background frames so focus stays cleanly on the 3D Statue!
+  groups.forEach((g, idx) => {
+    g.userData.cssObj.visible = false;
+    g.visible = (idx === i);
+    if (g.userData.frameHolder) g.userData.frameHolder.visible = false;
+  });
+  titleObj.visible = false;
+
+  // Position & raise the 3D Statue of the selected historical figure
+  activeStatueHolder.clear();
   const angle = (i / figures.length) * Math.PI * 2;
-  const focusDist = RADIUS - 8.5; 
+  const figX = Math.sin(angle) * RADIUS;
+  const figZ = Math.cos(angle) * RADIUS;
+
+  activeStatueMesh = createDanhNhanStatue(THREE, p, {
+    envMap: statueEnvMap,
+    accentHex: col.glow
+  });
+  activeStatueHolder.position.set(figX, 0, figZ);
+  // Face directly toward the camera at the inner ring
+  activeStatueHolder.rotation.set(0, angle + Math.PI, 0);
+  activeStatueMesh.userData.baseRotY = 0;
+  activeStatueHolder.add(activeStatueMesh);
+  statueRiseProgress = 0;
+
+  // Aim warm museum lights onto the 3D Statue
+  const camOffsetDist = window.innerWidth < 900 ? 13.5 : 8.8;
+  const focusDist = RADIUS - camOffsetDist;
   const camX = Math.sin(angle) * focusDist;
   const camZ = Math.cos(angle) * focusDist;
-  
-  camera.userData.targetPos = new THREE.Vector3(camX, 4.2, camZ);
-  controls.target.set(Math.sin(angle)*RADIUS, 4.5, Math.cos(angle)*RADIUS);
 
-  // Build 3D Panels
+  statueKeyLight.position.set(camX + Math.cos(angle) * 3.5, 8.5, camZ - Math.sin(angle) * 3.5);
+  statueKeyLight.target.position.set(figX, 2.6, figZ);
+  statueKeyLight.intensity = 2.8;
+
+  statueRimLight.position.set(Math.sin(angle) * (RADIUS + 2.8), 4.6, Math.cos(angle) * (RADIUS + 2.8));
+  statueRimLight.intensity = 4.5;
+
+  camera.userData.targetPos = new THREE.Vector3(camX, 3.2, camZ);
+  controls.target.set(figX, 2.55, figZ);
+  controls.minDistance = 4.5;
+
+  // Build 3D Left & Right Panels around the Center 3D Statue
   focusGroup.clear();
-  
+
   // Left Panel: Bio + Metadata
   const bioDiv = document.createElement('div');
   bioDiv.className = 'f-panel';
-  const metasHTML = (p.metadata||[]).slice(0,4).map(m=>`
+  const metasHTML = (p.metadata || []).slice(0, 4).map(m => `
     <div class="f-m-item"><span class="f-m-label">${m.label}</span>${m.value}</div>`).join('');
-    
+
   bioDiv.innerHTML = `
     <div class="f-label"><span class="material-symbols-outlined" style="font-size:14px;vertical-align:middle;margin-right:6px;">auto_awesome</span> Danh nhân văn hóa</div>
     <div class="f-name">${p.name}</div>
     <div class="f-title">${p.title || p.lifespan}</div>
-    <div class="f-quote">${(p.quote||'').replace(/^"|"$/g,'')}</div>
-    <div class="f-bio-text">${p.summary || p.bio.substring(0, 350) + '...'}</div>
+    <div class="f-quote">${(p.quote || '').replace(/^"|"$/g, '')}</div>
+    <div class="f-bio-text">${p.summary || p.bio.substring(0, 320) + '...'}</div>
     <div class="f-meta">${metasHTML}</div>
   `;
   const bioObj = new CSS3DObject(bioDiv);
-  bioObj.scale.setScalar(0.012);
-  bioObj.position.set(-7.5, 0, 0); // Thu hẹp lại (11 -> 7.5)
-  bioObj.rotation.y = 0.35; 
+  bioObj.scale.setScalar(0.0105);
+  bioObj.position.set(-6.8, 0, 0);
+  bioObj.rotation.y = 0.30;
   focusGroup.add(bioObj);
 
-  // Right Panel: Achievements or Infographic
+  // Right Panel: Infographic (Prioritize posterImage || infographicImage) or Achievements
   const achDiv = document.createElement('div');
-  
-  if (p.infographicImage) {
-    // Kiểu dáng riêng cho Infographic: không nền đen, không padding rộng
+  const infoSrc = p.posterImage || p.infographicImage;
+
+  if (infoSrc) {
     achDiv.className = 'f-panel-infographic';
     achDiv.innerHTML = `
-      <div class="f-label" style="text-align: center; margin-bottom: 15px;"><span class="material-symbols-outlined" style="font-size:14px;vertical-align:middle;margin-right:6px;">auto_awesome</span> INFOGRAPHIC</div>
-      <div style="overflow: hidden; border-radius: 12px; box-shadow: 0 20px 50px rgba(0,0,0,0.8); border: 1px solid rgba(212,175,55,0.3);">
-        <img src="${p.infographicImage}" style="width: 100%; height: auto; display: block; transition: transform 0.6s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+      <div class="f-label" style="text-align: center; margin-bottom: 14px;"><span class="material-symbols-outlined" style="font-size:14px;vertical-align:middle;margin-right:6px;">auto_awesome</span> INFOGRAPHIC DANH NHÂN</div>
+      <div class="info-img-wrap">
+        <img alt="Infographic ${p.name}" src="${infoSrc}">
       </div>
     `;
+    const imgNode = achDiv.querySelector('img');
+    imgNode.onerror = () => {
+      achDiv.className = 'f-panel';
+      achDiv.innerHTML = buildAchievementsHTML(p);
+      btnZoomInfographic.style.display = 'none';
+    };
+    infoModalImg.src = infoSrc;
+    btnZoomInfographic.style.display = 'inline-flex';
   } else {
     achDiv.className = 'f-panel';
-    const achsHTML = (p.achievements||[]).slice(0,3).map((a,n)=>`
-      <div class="f-ach-item">
-        <span class="f-ach-num">0${n+1}</span>
-        <div class="f-ach-text"><h4>${a.title}</h4><p>${a.desc||''}</p></div>
-      </div>`).join('');
-    achDiv.innerHTML = `<div class="f-label"><span class="material-symbols-outlined" style="font-size:14px;vertical-align:middle;margin-right:6px;">auto_awesome</span> Dấu ấn lịch sử tiêu biểu</div><div class="f-ach">${achsHTML}</div>`;
+    achDiv.innerHTML = buildAchievementsHTML(p);
+    infoModalImg.src = '';
+    btnZoomInfographic.style.display = 'none';
   }
-  
+
   const achObj = new CSS3DObject(achDiv);
-  achObj.scale.setScalar(0.012);
-  achObj.position.set(7.5, 0, 0); // Thu hẹp lại (11 -> 7.5)
-  achObj.rotation.y = -0.35;
+  achObj.scale.setScalar(0.0105);
+  achObj.position.set(6.8, 0, 0);
+  achObj.rotation.y = -0.30;
   focusGroup.add(achObj);
 
-  // Position whole group in front of target figure
-  focusGroup.position.set(Math.sin(angle)*RADIUS, 4.5, Math.cos(angle)*RADIUS);
-  focusGroup.lookAt(0, 4.5, 0);
-  focusGroup.translateZ(-4.8); // Điều chỉnh lại độ sâu (-3.5 -> -4.8)
+  // Place panels symmetrically behind/flanking the 3D Statue
+  focusGroup.position.set(figX, 2.75, figZ);
+  focusGroup.lookAt(0, 2.75, 0);
+  focusGroup.translateZ(-3.2);
 
   focusLink.href = `detail.html?id=${p.id}`;
   focusUI.classList.add('open');
-  
-  // Hide hint entirely
+
   document.getElementById('hint').style.display = 'none';
+  lbl.style.opacity = '0';
   updateDots(i);
 }
 
@@ -727,12 +895,26 @@ document.getElementById('btn-close-focus').addEventListener('click', (e) => {
 
 function closeFocus() {
   focusUI.classList.remove('open');
+  infoModal.classList.remove('open');
   focusGroup.clear();
+  activeStatueHolder.clear();
+  activeStatueMesh = null;
+  statueKeyLight.intensity = 0;
+  statueRimLight.intensity = 0;
+
+  // Restore all 8 gallery portraits & frames
+  groups.forEach((g) => {
+    g.visible = true;
+    g.userData.cssObj.visible = true;
+    if (g.userData.frameHolder) g.userData.frameHolder.visible = true;
+  });
+  titleObj.visible = true;
+
   camera.userData.targetPos = originalCamPos.clone();
-  controls.target.set(0, 4, 0);
+  controls.target.set(0, 1.5, 0);
+  controls.minDistance = 10;
   selIdx = -1;
   isFocusing = false;
-  // Show hint back
   document.getElementById('hint').style.display = 'block';
   updateDots(-1);
 }
@@ -773,19 +955,43 @@ function animate() {
     titleObj.position.y = 10 + Math.sin(t * 0.5) * 0.3;
   }
 
-  // Hover
-  ray.setFromCamera(mouse, camera);
-  const hits = ray.intersectObjects(hitMeshes, false);
-  const nh = hits.length > 0 ? hits[0].object.userData.figureIndex : -1;
-  if(nh !== hovIdx) {
-    hovIdx = nh;
-    if(hovIdx >= 0){
-      lbl.textContent = figures[hovIdx].name;
-      lbl.style.opacity = '1';
-      renderer.domElement.style.cursor = 'pointer';
+  // Hover (disabled when already inspecting a figure's 3D statue)
+  if (!isFocusing) {
+    ray.setFromCamera(mouse, camera);
+    const hits = ray.intersectObjects(hitMeshes, false);
+    const nh = hits.length > 0 ? hits[0].object.userData.figureIndex : -1;
+    if(nh !== hovIdx) {
+      hovIdx = nh;
+      if(hovIdx >= 0){
+        lbl.textContent = figures[hovIdx].name;
+        lbl.style.opacity = '1';
+        renderer.domElement.style.cursor = 'pointer';
+      } else {
+        lbl.style.opacity = '0';
+        renderer.domElement.style.cursor = 'default';
+      }
+    }
+  } else {
+    hovIdx = -1;
+    renderer.domElement.style.cursor = 'grab';
+  }
+
+  // Animate active 3D Statue rise & rotation
+  if (activeStatueMesh) {
+    if (statueRiseProgress < 1) {
+      statueRiseProgress = Math.min(1, statueRiseProgress + 0.045);
+      const ease = 1 - Math.pow(1 - statueRiseProgress, 3);
+      activeStatueMesh.position.y = -1.2 * (1 - ease);
+      activeStatueMesh.scale.setScalar(0.85 + 0.15 * ease);
+    }
+    if (statueSpin360) {
+      activeStatueMesh.rotation.y += 0.015;
     } else {
-      lbl.style.opacity = '0';
-      renderer.domElement.style.cursor = 'default';
+      // Gentle living sway so 3D depth shines
+      activeStatueMesh.rotation.y += (Math.sin(t * 0.65) * 0.18 - activeStatueMesh.rotation.y) * 0.06;
+    }
+    if (activeStatueMesh.userData.halo) {
+      activeStatueMesh.userData.halo.rotation.z = t * 0.3;
     }
   }
 

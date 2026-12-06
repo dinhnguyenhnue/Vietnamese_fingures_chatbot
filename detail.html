@@ -13,6 +13,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
     rel="stylesheet" />
+  <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.165.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.165.0/examples/jsm/"}}</script>
 
   <script id="tailwind-config">
     tailwind.config = {
@@ -483,7 +484,7 @@
               </div>
             </div>
             
-            <div class="relative group overflow-hidden rounded-xl bg-surface-container-highest shadow-sm border border-outline-variant/20">
+            <div class="relative group overflow-hidden rounded-xl min-h-[320px] bg-surface-container-highest shadow-sm border border-outline-variant/20">
               <img id="image-element"
                 class="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-105" src=""
                 alt="Hero Image" />
@@ -495,8 +496,35 @@
             </div>
           </div>
 
-          <!-- Legacy Column -->
+          <!-- Legacy & 3D Statue Column -->
           <div class="col-span-12 lg:col-span-5 space-y-8">
+            <!-- Interactive 3D Statue Monument Card -->
+            <div class="rounded-2xl overflow-hidden shadow-xl border border-[#d4af37]/40 bg-gradient-to-b from-[#260508] via-[#160204] to-[#0c0102] text-[#fcf9f0] relative">
+              <div class="flex items-center justify-between px-5 py-3.5 border-b border-[#d4af37]/20 bg-black/25">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-[#d4af37] text-lg">3d_rotation</span>
+                  <h4 class="serif-text text-base font-bold tracking-wider uppercase text-[#f3d26b]">Tượng đài 3D Danh nhân</h4>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <button id="btn-statue-autorotate" type="button" title="Bật/tắt tự động xoay"
+                    class="px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-[#d4af37]/20 text-[#ffd978] border border-[#d4af37]/40 hover:bg-[#d4af37] hover:text-black transition-colors">
+                    Tự xoay
+                  </button>
+                  <button id="btn-statue-reset" type="button" title="Đặt lại góc nhìn"
+                    class="p-1 rounded-md text-[#ffd978] hover:bg-white/10 transition-colors flex items-center justify-center">
+                    <span class="material-symbols-outlined text-base">center_focus_strong</span>
+                  </button>
+                </div>
+              </div>
+              <div id="detail-statue-canvas" class="w-full h-[380px] sm:h-[420px] cursor-grab active:cursor-grabbing relative"></div>
+              <div class="px-5 py-2.5 bg-black/40 border-t border-[#d4af37]/15 flex items-center justify-between text-[11px] text-[#fcf9f0]/70">
+                <span>Kéo chuột để xoay 360° • Cuộn để thu phóng</span>
+                <a href="museum.html" class="text-[#ffd978] font-bold hover:underline flex items-center gap-1">
+                  Bảo tàng 3D <span class="material-symbols-outlined text-xs">open_in_new</span>
+                </a>
+              </div>
+            </div>
+
             <div class="bg-primary p-10 rounded-xl text-white shadow-sm border border-outline-variant/10">
               <div class="flex items-center gap-3 mb-6">
                 <span class="material-symbols-outlined text-primary-fixed"
@@ -544,8 +572,8 @@
         class="mt-20 pt-8 border-t border-outline-variant/10 flex justify-between items-center text-stone-400 text-sm tracking-widest uppercase font-bold">
         <div>© 2026 TINH HOA VIỆT - DI SẢN VĂN HÓA</div>
         <div class="flex gap-6">
-          <a class="hover:text-primary transition-colors" href="#">TÀI LIỆU THAM KHẢO</a>
-          <a class="hover:text-primary transition-colors" href="#">BẢN QUYỀN NỘI DUNG</a>
+          <a class="hover:text-primary transition-colors" href="tailieu.html">TÀI LIỆU THAM KHẢO</a>
+          <span>NỘI DUNG PHỤC VỤ HỌC TẬP &amp; NGHIÊN CỨU</span>
         </div>
       </footer>
     </main>
@@ -898,13 +926,13 @@
          
          feedback.classList.remove('hidden');
          if (chosen === correctAns) {
-            feedback.innerHTML = '<span class="material-symbols-outlined text-lg align-middle mr-1">check_circle</span> Trả lời chính xác!';
-            feedback.className = 'feedback-msg mt-4 text-center rounded-lg p-3 bg-green-50 text-green-700 font-bold border border-green-200';
+            feedback.innerHTML = '<div class="flex items-center justify-between gap-2"><span><span class="material-symbols-outlined text-lg align-middle mr-1">check_circle</span> Trả lời chính xác!</span><button type="button" onclick="resetQuizItem(this)" class="text-xs underline font-semibold opacity-80 hover:opacity-100 shrink-0">Làm lại</button></div>';
+            feedback.className = 'feedback-msg mt-4 rounded-lg p-3 bg-green-50 text-green-700 font-bold border border-green-200';
             btn.classList.add('bg-green-600', 'text-white', 'border-green-600', 'opacity-100');
             btn.classList.remove('border-primary', 'text-primary', 'border-stone-400', 'text-stone-500', 'opacity-50');
          } else {
-            feedback.innerHTML = '<span class="material-symbols-outlined text-lg align-middle mr-1">cancel</span> Chưa chính xác! Hãy đọc kỹ lại bài học nhé.';
-            feedback.className = 'feedback-msg mt-4 text-center rounded-lg p-3 bg-red-50 text-red-700 font-bold border border-red-200';
+            feedback.innerHTML = '<div class="flex items-center justify-between gap-2"><span><span class="material-symbols-outlined text-lg align-middle mr-1">cancel</span> Chưa chính xác! Hãy đọc kỹ lại bài học nhé.</span><button type="button" onclick="resetQuizItem(this)" class="text-xs underline font-semibold opacity-80 hover:opacity-100 shrink-0">Làm lại</button></div>';
+            feedback.className = 'feedback-msg mt-4 rounded-lg p-3 bg-red-50 text-red-700 font-bold border border-red-200';
             btn.classList.add('bg-red-500', 'text-white', 'border-red-500', 'opacity-100');
             btn.classList.remove('border-primary', 'text-primary', 'border-stone-400', 'text-stone-500', 'opacity-50');
             
@@ -912,11 +940,26 @@
             btns.forEach(b => {
                if(b.textContent.trim() === 'Đúng' && correctAns === 'Đ') {
                   b.classList.add('bg-green-600', 'text-white', 'border-green-600', 'opacity-100');
+                  b.classList.remove('border-primary', 'text-primary', 'opacity-50');
                } else if (b.textContent.trim() === 'Sai' && correctAns === 'S') {
                   b.classList.add('bg-green-600', 'text-white', 'border-green-600', 'opacity-100');
+                  b.classList.remove('border-stone-400', 'text-stone-500', 'opacity-50');
                }
             });
          }
+      }
+
+      window.resetQuizItem = function(resetBtn) {
+         const container = resetBtn.closest('.quiz-item');
+         const feedback = container.querySelector('.feedback-msg');
+         const btns = container.querySelectorAll('div.flex.gap-4 > button');
+         btns.forEach(b => {
+            b.disabled = false;
+            b.classList.remove('bg-green-600', 'bg-red-500', 'text-white', 'border-green-600', 'border-red-500', 'opacity-50', 'opacity-100', 'cursor-not-allowed');
+            b.classList.add('active:scale-95');
+         });
+         feedback.classList.add('hidden');
+         feedback.innerHTML = '';
       }
 
       // 5. Render Resources
@@ -971,6 +1014,41 @@
         mainContent.classList.add('loaded');
       }, 50);
     });
+  </script>
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+    import { mountStatueViewer } from './statue3d.js';
+
+    const initStatue = () => {
+      if (typeof danhNhanData === 'undefined') return;
+      const params = new URLSearchParams(window.location.search);
+      const cid = params.get('id');
+      const person = danhNhanData.find(p => p.id === cid) || danhNhanData[0];
+      const container = document.getElementById('detail-statue-canvas');
+      if (!container || !person) return;
+
+      const viewer = mountStatueViewer({ THREE, OrbitControls, container, person });
+      if (!viewer) return;
+
+      const btnRotate = document.getElementById('btn-statue-autorotate');
+      const btnReset = document.getElementById('btn-statue-reset');
+      if (btnRotate) {
+        btnRotate.onclick = () => {
+          const on = viewer.toggleAutoRotate();
+          btnRotate.classList.toggle('opacity-50', !on);
+        };
+      }
+      if (btnReset) {
+        btnReset.onclick = () => viewer.resetView();
+      }
+    };
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initStatue);
+    } else {
+      initStatue();
+    }
   </script>
 </body>
 
