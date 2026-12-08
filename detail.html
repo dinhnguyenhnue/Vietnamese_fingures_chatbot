@@ -517,6 +517,7 @@
                 </div>
               </div>
               <div id="detail-statue-canvas" class="w-full h-[380px] sm:h-[420px] cursor-grab active:cursor-grabbing relative"></div>
+              <div id="detail-statue-credit" class="hidden px-5 py-2 bg-black/30 border-t border-[#d4af37]/10 text-[11px] text-[#fcf9f0]/60 [&_a]:text-[#ffd978] [&_a:hover]:underline"></div>
               <div class="px-5 py-2.5 bg-black/40 border-t border-[#d4af37]/15 flex items-center justify-between text-[11px] text-[#fcf9f0]/70">
                 <span>Kéo chuột để xoay 360° • Cuộn để thu phóng</span>
                 <a href="museum.html" class="text-[#ffd978] font-bold hover:underline flex items-center gap-1">
@@ -1018,7 +1019,7 @@
   <script type="module">
     import * as THREE from 'three';
     import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-    import { mountStatueViewer } from './statue3d.js';
+    import { mountStatueViewer, getSketchfabInfo, mountSketchfabEmbed, sketchfabCreditHTML } from './statue3d.js';
 
     const initStatue = () => {
       if (typeof danhNhanData === 'undefined') return;
@@ -1027,6 +1028,23 @@
       const person = danhNhanData.find(p => p.id === cid) || danhNhanData[0];
       const container = document.getElementById('detail-statue-canvas');
       if (!container || !person) return;
+
+      // Có bản quét 3D thật trên Sketchfab → nhúng trực tiếp, kèm ghi nguồn tác giả
+      const sf = getSketchfabInfo(person);
+      if (sf) {
+        mountSketchfabEmbed(container, sf);
+        container.classList.remove('cursor-grab', 'active:cursor-grabbing');
+        const credit = document.getElementById('detail-statue-credit');
+        if (credit) {
+          credit.innerHTML = sketchfabCreditHTML(sf);
+          credit.classList.remove('hidden');
+        }
+        ['btn-statue-autorotate', 'btn-statue-reset'].forEach((id) => {
+          const b = document.getElementById(id);
+          if (b) b.style.display = 'none';
+        });
+        return;
+      }
 
       const viewer = mountStatueViewer({ THREE, OrbitControls, container, person });
       if (!viewer) return;

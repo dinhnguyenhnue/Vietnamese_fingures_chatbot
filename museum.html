@@ -240,6 +240,31 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content
   justify-content: center;
   padding: 32px;
 }
+#scan-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 950;
+  background: rgba(10, 1, 2, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 72px 24px 24px;
+}
+#scan-modal.open { display: flex; }
+#scan-modal iframe {
+  width: min(1100px, 94vw);
+  height: min(680px, 74vh);
+  border: 2px solid rgba(212, 175, 55, 0.5);
+  border-radius: 16px;
+  background: #0c0102;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.95);
+}
+#scan-credit { color: rgba(252, 249, 240, 0.65); font: 12px Inter, sans-serif; text-align: center; }
+#scan-credit a { color: #ffd978; }
 #infographic-modal.open {
   display: flex;
 }
@@ -422,10 +447,19 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content
     <button type="button" id="btn-zoom-infographic" class="focus-action-btn" style="display:none;">
       <span class="material-symbols-outlined" style="font-size:16px;">zoom_in</span> Phóng to Infographic
     </button>
+    <button type="button" id="btn-view-scan" class="focus-action-btn" style="display:none;">
+      <span class="material-symbols-outlined" style="font-size:16px;">view_in_ar</span> Xem bản quét 3D thật
+    </button>
     <a id="btn-detail-link" href="detail.html">
       <span class="material-symbols-outlined" style="font-size:16px;">menu_book</span> Xem hồ sơ đầy đủ
     </a>
   </div>
+</div>
+
+<div id="scan-modal">
+  <button type="button" id="btn-close-scan" class="focus-action-btn" style="position:absolute;top:24px;right:32px;">✕ Đóng</button>
+  <iframe id="scan-iframe" title="Bản quét 3D" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe>
+  <div id="scan-credit"></div>
 </div>
 
 <div id="infographic-modal">
@@ -441,7 +475,10 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { CSS3DRenderer, CSS3DObject } from 'three/addons/renderers/CSS3DRenderer.js';
-import { createDanhNhanStatue, getStatueEnvMap } from './statue3d.js';
+import {
+  createDanhNhanStatue, getStatueEnvMap, hasStatueGLB, loadStatueGLB,
+  getSketchfabInfo, sketchfabEmbedUrl, sketchfabCreditHTML
+} from './statue3d.js';
 
 // ─── DATA ─────────────────────────────────────────────────────────────
 const COLS = [
@@ -734,6 +771,33 @@ let statueRiseProgress = 1;
 let originalCamPos = new THREE.Vector3();
 let isFocusing = false;
 
+// Bản quét 3D thật (Sketchfab) mở trong cửa sổ riêng
+const btnViewScan = document.getElementById('btn-view-scan');
+const scanModal = document.getElementById('scan-modal');
+const scanIframe = document.getElementById('scan-iframe');
+const scanCredit = document.getElementById('scan-credit');
+let currentScan = null;
+let statueLoadToken = 0;
+
+btnViewScan.addEventListener('click', (e) => {
+  e.stopPropagation();
+  if (!currentScan) return;
+  scanIframe.src = sketchfabEmbedUrl(currentScan.uid);
+  scanCredit.innerHTML = sketchfabCreditHTML(currentScan);
+  scanModal.classList.add('open');
+});
+function closeScanModal() {
+  scanModal.classList.remove('open');
+  scanIframe.src = 'about:blank';
+}
+document.getElementById('btn-close-scan').addEventListener('click', (e) => {
+  e.stopPropagation();
+  closeScanModal();
+});
+scanModal.addEventListener('click', (e) => {
+  if (e.target === scanModal) closeScanModal();
+});
+
 btnSpinStatue.addEventListener('click', (e) => {
   e.stopPropagation();
   statueSpin360 = !statueSpin360;
@@ -801,6 +865,21 @@ function openPanel(i) {
   activeStatueMesh.userData.baseRotY = 0;
   activeStatueHolder.add(activeStatueMesh);
   statueRiseProgress = 0;
+
+  // Nếu có file GLB thật: tải nền rồi thay tượng mô phỏng
+  const loadToken = ++statueLoadToken;
+  if (hasStatueGLB(p)) {
+    loadStatueGLB(THREE, p).then((glb) => {
+      if (loadToken !== statueLoadToken || !isFocusing) return;
+      activeStatueHolder.clear();
+      activeStatueMesh = glb;
+      activeStatueHolder.add(glb);
+      statueRiseProgress = 0;
+    }).catch((err) => console.warn('Không tải được GLB, giữ tượng mô phỏng:', err));
+  }
+
+  currentScan = getSketchfabInfo(p);
+  btnViewScan.style.display = currentScan ? 'inline-flex' : 'none';
 
   // Aim warm museum lights onto the 3D Statue
   const camOffsetDist = window.innerWidth < 900 ? 13.5 : 8.8;
@@ -899,6 +978,10 @@ function closeFocus() {
   focusGroup.clear();
   activeStatueHolder.clear();
   activeStatueMesh = null;
+  statueLoadToken++;
+  currentScan = null;
+  btnViewScan.style.display = 'none';
+  closeScanModal();
   statueKeyLight.intensity = 0;
   statueRimLight.intensity = 0;
 

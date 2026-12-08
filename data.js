@@ -1766,3 +1766,49 @@ const danhNhanData = [
     ]
   }
 ];
+
+// ─── MÔ HÌNH 3D CỦA TƯỢNG DANH NHÂN ─────────────────────────────────────
+// Mỗi danh nhân có thể có:
+//   sketchfab: bản quét 3D công khai trên Sketchfab, nhúng bằng iframe (phải ghi nguồn tác giả).
+//   glb:       đường dẫn tới file .glb trong thư mục models/ (bản tự quét hoặc tạo bằng AI).
+// Thứ tự ưu tiên: trang chi tiết dùng sketchfab → glb → tượng mô phỏng bằng code.
+// Bảo tàng 3D dùng glb → tượng mô phỏng; nếu có sketchfab thì hiện nút "Xem bản quét 3D".
+// Khi có file .glb mới: chép vào website/models/ rồi điền đường dẫn vào trường glb bên dưới.
+const statueModels = {
+  "chu-van-an":        { glb: null },
+  "nguyen-trai":       {
+    glb: null,
+    sketchfab: {
+      uid: "d8f7972a369143fd8161a36cda61ba2e",
+      title: "Tượng 3D Nguyễn Trãi (Đền Xương Giang)",
+      author: "3D Master Co.,Ltd",
+      authorUrl: "https://sketchfab.com/congtytnhh3dmaster"
+    }
+  },
+  "le-huu-trac":       { glb: null },
+  "le-quy-don":        { glb: null },
+  "nguyen-du":         { glb: null },
+  "ho-xuan-huong":     { glb: null },
+  "nguyen-dinh-chieu": {
+    glb: null,
+    sketchfab: {
+      uid: "be5c9b4355964a7c92a778208a8123d8",
+      title: "Tượng gỗ Nguyễn Đình Chiểu",
+      author: "Bảo tàng Bến Tre",
+      authorUrl: "https://sketchfab.com/baotangbentre"
+    }
+  },
+  "ho-chi-minh":       {
+    glb: null,
+    sketchfab: {
+      uid: "4e50e876e28b4a25883bf66816f9ea96",
+      title: "Tượng Bác Hồ tại Quốc Học Huế",
+      author: "huequochoc",
+      authorUrl: "https://sketchfab.com/huequochoc"
+    }
+  }
+};
+
+danhNhanData.forEach((p) => {
+  p.model3d = statueModels[p.id] || null;
+});

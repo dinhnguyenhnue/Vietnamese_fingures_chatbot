@@ -991,6 +991,117 @@ export function createDanhNhanStatue(THREE, person, options = {}) {
   return root;
 }
 
+// ─── MÔ HÌNH 3D THẬT (GLB / SKETCHFAB) ────────────────────────────────────
+
+const THREE_CDN = 'https://unpkg.com/three@0.165.0/examples/jsm/';
+const GLB_TARGET_HEIGHT = 4.2; // chiều cao chuẩn (đơn vị cảnh) để GLB khớp với bệ & camera hiện có
+const GLB_MAX_WIDTH = 2.6;     // giới hạn bề ngang để mô hình rộng không tràn khung
+let gltfLoaderPromise = null;
+
+function getGLTFLoader() {
+  if (!gltfLoaderPromise) {
+    gltfLoaderPromise = Promise.all([
+      import('three/addons/loaders/GLTFLoader.js'),
+      import('three/addons/loaders/DRACOLoader.js'),
+      import('three/addons/libs/meshopt_decoder.module.js')
+    ]).then(([{ GLTFLoader }, { DRACOLoader }, { MeshoptDecoder }]) => {
+      const loader = new GLTFLoader();
+      const draco = new DRACOLoader();
+      draco.setDecoderPath(THREE_CDN + 'libs/draco/gltf/');
+      loader.setDRACOLoader(draco);
+      loader.setMeshoptDecoder(MeshoptDecoder);
+      return loader;
+    });
+  }
+  return gltfLoaderPromise;
+}
+
+/** Có file GLB khai báo cho danh nhân này không. */
+export function hasStatueGLB(person) {
+  return !!(person && person.model3d && person.model3d.glb);
+}
+
+/** Thông tin bản quét Sketchfab (hoặc null). */
+export function getSketchfabInfo(person) {
+  return (person && person.model3d && person.model3d.sketchfab) || null;
+}
+
+/**
+ * Tải tượng từ file .glb (nén Draco/Meshopt đều được), chuẩn hóa kích thước,
+ * đặt đáy tượng ở y = 0 và căn giữa, để thay thế trực tiếp tượng mô phỏng.
+ * Trả về Promise<THREE.Group>; reject nếu không tải được.
+ */
+export async function loadStatueGLB(THREE, person, { onProgress } = {}) {
+  if (!hasStatueGLB(person)) throw new Error('Không có GLB cho ' + (person && person.id));
+  const loader = await getGLTFLoader();
+  const gltf = await loader.loadAsync(person.model3d.glb, (e) => {
+    if (onProgress && e.total) onProgress(e.loaded / e.total);
+  });
+  const model = gltf.scene;
+  model.traverse((o) => {
+    if (o.isMesh) {
+      o.castShadow = true;
+      o.receiveShadow = true;
+    }
+  });
+
+  const box = new THREE.Box3().setFromObject(model);
+  const size = box.getSize(new THREE.Vector3());
+  const fit = Math.min(
+    GLB_TARGET_HEIGHT / (size.y || 1),
+    GLB_MAX_WIDTH / (Math.max(size.x, size.z) || 1)
+  );
+  model.scale.setScalar(fit);
+  box.setFromObject(model);
+  const center = box.getCenter(new THREE.Vector3());
+  model.position.set(-center.x, -box.min.y, -center.z);
+
+  const root = new THREE.Group();
+  root.name = `statue-glb-${person.id}`;
+  root.userData.isScan = true;
+  root.add(model);
+  return root;
+}
+
+/** URL nhúng Sketchfab với giao diện tối giản. */
+export function sketchfabEmbedUrl(uid) {
+  const q = 'autostart=1&preload=1&dnt=1&ui_infos=0&ui_watermark=0&ui_ar=0&ui_help=0' +
+    '&ui_settings=0&ui_vr=0&ui_annotations=0&ui_theme=dark&ui_inspector=0';
+  return `https://sketchfab.com/models/${encodeURIComponent(uid)}/embed?${q}`;
+}
+
+/** Thẻ ghi nguồn bắt buộc khi dùng mô hình của người khác. */
+export function sketchfabCreditHTML(sf) {
+  const esc = (t) => String(t || '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const modelUrl = `https://sketchfab.com/3d-models/${encodeURIComponent(sf.uid)}`;
+  return `Mô hình: <a href="${modelUrl}" target="_blank" rel="noopener">${esc(sf.title)}</a>` +
+    ` — tác giả <a href="${esc(sf.authorUrl)}" target="_blank" rel="noopener">${esc(sf.author)}</a> (Sketchfab)`;
+}
+
+/** Tạo iframe Sketchfab trong container (thay toàn bộ nội dung). */
+export function mountSketchfabEmbed(container, sf) {
+  container.innerHTML = '';
+  const iframe = document.createElement('iframe');
+  iframe.src = sketchfabEmbedUrl(sf.uid);
+  iframe.title = sf.title;
+  iframe.loading = 'lazy';
+  iframe.allow = 'autoplay; fullscreen; xr-spatial-tracking';
+  iframe.setAttribute('allowfullscreen', '');
+  iframe.style.cssText = 'width:100%;height:100%;border:0;display:block;';
+  container.appendChild(iframe);
+  return iframe;
+}
+
+function createLoadingBadge(container) {
+  const el = document.createElement('div');
+  el.style.cssText = 'position:absolute;left:50%;bottom:14px;transform:translateX(-50%);' +
+    'padding:6px 14px;border-radius:999px;background:rgba(0,0,0,.55);color:#ffd978;' +
+    'font:600 11px Inter,sans-serif;letter-spacing:.08em;pointer-events:none;';
+  el.textContent = 'ĐANG TẢI MÔ HÌNH 3D…';
+  container.appendChild(el);
+  return el;
+}
+
 /**
  * Mounts an interactive 360° 3D Statue Viewer inside any HTML container (used on detail.html).
  */
@@ -1060,9 +1171,26 @@ export function mountStatueViewer({ THREE, OrbitControls, container, person }) {
   floorRing.position.y = 0.01;
   scene.add(floorRing);
 
-  // Build statue
-  const statue = createDanhNhanStatue(THREE, person, { envMap, accentHex: 0xd4af37 });
+  // Build statue: tượng mô phỏng hiện ngay, nếu có GLB thì tải rồi thay thế
+  let statue = createDanhNhanStatue(THREE, person, { envMap, accentHex: 0xd4af37 });
   scene.add(statue);
+  let disposed = false;
+  if (hasStatueGLB(person)) {
+    if (getComputedStyle(container).position === 'static') container.style.position = 'relative';
+    const badge = createLoadingBadge(container);
+    loadStatueGLB(THREE, person, {
+      onProgress: (f) => { badge.textContent = `ĐANG TẢI MÔ HÌNH 3D… ${Math.round(f * 100)}%`; }
+    }).then((glb) => {
+      if (disposed) return;
+      scene.remove(statue);
+      statue = glb;
+      scene.add(statue);
+      badge.remove();
+    }).catch((err) => {
+      console.warn('Không tải được GLB, giữ tượng mô phỏng:', err);
+      badge.remove();
+    });
+  }
 
   // Floating golden dust particles
   const pCount = 45;
@@ -1122,6 +1250,7 @@ export function mountStatueViewer({ THREE, OrbitControls, container, person }) {
       return controls.autoRotate;
     },
     dispose() {
+      disposed = true;
       if (animId) cancelAnimationFrame(animId);
       window.removeEventListener('resize', onResize);
       renderer.dispose();
