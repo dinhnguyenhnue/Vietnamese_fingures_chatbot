@@ -359,9 +359,9 @@
       <div
         class="h-16 px-8 flex items-center justify-between bg-surface-container-low border-b border-outline-variant/10">
         <div class="flex items-center gap-4">
-          <div class="w-10 h-10 rounded-full flex items-center justify-center">
+          <div id="header-avatar-wrap" class="w-10 h-10 rounded-full flex items-center justify-center bg-primary/10 border border-primary/20 shadow-sm overflow-hidden">
             <img id="header-avatar" alt="Portrait"
-              class="w-full h-full rounded-full object-cover border border-primary/20 shadow-sm" src="" />
+              class="w-full h-full rounded-full object-cover" src="" />
           </div>
           <div>
             <h1 class="font-headline text-2xl text-primary font-bold tracking-tight">Trợ lý AI Tinh Hoa Việt</h1>
@@ -461,9 +461,13 @@
           a.className = "cursor-pointer sidebar-item-inactive text-stone-500 dark:text-stone-400 lg:hover:translate-x-1 flex items-center px-4 py-3 lg:px-8 lg:py-4 lg:ml-4 shrink-0 rounded-full lg:rounded-l-full bg-surface-container-high/50 lg:bg-transparent";
         }
 
+        const sidebarAvatar = p.headerAvatar || p.avatar;
         a.innerHTML = `
-          <div class="w-8 h-8 lg:w-10 lg:h-10 rounded-md overflow-hidden ring-1 ring-black/10 shrink-0 mr-3 shadow-sm bg-white">
-            <img src="${p.headerAvatar || p.avatar}" class="w-full h-full object-cover object-top">
+          <div class="w-8 h-8 lg:w-10 lg:h-10 rounded-md overflow-hidden ring-1 ring-black/10 shrink-0 mr-3 shadow-sm bg-white flex items-center justify-center">
+            ${sidebarAvatar
+              ? `<img src="${sidebarAvatar}" class="w-full h-full object-cover object-top" alt="${p.name}">`
+              : `<span class="material-symbols-outlined text-[20px] text-[#690008]">${p.sidebarIcon || 'person'}</span>`
+            }
           </div>
           <span class="font-sans text-[16px] font-bold whitespace-nowrap">${p.name}</span>
         `;
@@ -477,8 +481,14 @@
 
       // 3. Render Header and Flyout Menu
       const headerAvatar = document.getElementById('header-avatar');
-      headerAvatar.src = person.headerAvatar;
-      headerAvatar.className = `w-full h-full rounded-full object-cover border border-primary/20 shadow-sm ${person.imagePosition || ""}`;
+      const headerAvatarWrap = document.getElementById('header-avatar-wrap');
+      const headerImgSrc = person.headerAvatar || person.avatar;
+      if (headerImgSrc) {
+        headerAvatar.src = headerImgSrc;
+        headerAvatar.className = `w-full h-full rounded-full object-cover ${person.imagePosition || ""}`;
+      } else if (headerAvatarWrap) {
+        headerAvatarWrap.innerHTML = `<span class="material-symbols-outlined text-primary">${person.sidebarIcon || 'person'}</span>`;
+      }
       document.getElementById('header-role').textContent = person.chatRole;
       document.getElementById('input-person-icon').textContent = person.sidebarIcon;
 
@@ -487,8 +497,11 @@
       danhNhanData.forEach(p => {
          const btn = document.createElement('button');
          const isAct = p.id === currentId;
-         btn.className = `w-10 h-10 flex-shrink-0 rounded-full border-2 transition-all overflow-hidden bg-white cursor-pointer ml-1 first:ml-0 ${isAct ? 'flyout-active-avatar' : 'border-transparent opacity-60 flyout-avatar active:scale-95'}`;
-         btn.innerHTML = `<img src="${p.headerAvatar || p.avatar}" class="w-full h-full object-cover object-top" title="${p.name}" alt="${p.name}"/>`;
+         const flyAvatar = p.headerAvatar || p.avatar;
+         btn.className = `w-10 h-10 flex-shrink-0 rounded-full border-2 transition-all overflow-hidden bg-white flex items-center justify-center cursor-pointer ml-1 first:ml-0 ${isAct ? 'flyout-active-avatar' : 'border-transparent opacity-60 flyout-avatar active:scale-95'}`;
+         btn.innerHTML = flyAvatar
+           ? `<img src="${flyAvatar}" class="w-full h-full object-cover object-top" title="${p.name}" alt="${p.name}"/>`
+           : `<span class="material-symbols-outlined text-[20px] text-[#690008]" title="${p.name}">${p.sidebarIcon || 'person'}</span>`;
          btn.onclick = () => {
              if (!isAct) smoothNavigate(`code_chatbot.html?id=${p.id}`);
          };
@@ -510,13 +523,21 @@
       // 4. Initial AI Message Setup
       const chatMessagesBox = document.getElementById('chat-messages');
 
+      function renderChatAvatarHTML(p) {
+        const src = p.chatAvatar || p.headerAvatar || p.avatar;
+        if (src) {
+          return `<img alt="Avatar" class="w-full h-full rounded-full object-cover border border-primary/20 shadow-sm ${p.imagePosition || ''}" src="${src}" />`;
+        }
+        return `<div class="w-full h-full rounded-full bg-primary/10 border border-primary/20 shadow-sm flex items-center justify-center text-primary"><span class="material-symbols-outlined text-base">${p.sidebarIcon || 'person'}</span></div>`;
+      }
+
       function addAIBubble(htmlContent) {
         const bubble = document.createElement('div');
         bubble.className = "flex flex-col items-start animate-bubble-entrance mt-6";
         bubble.innerHTML = `
           <div class="flex gap-4 items-start max-w-[85%]">
             <div class="w-8 h-8 rounded-full flex-shrink-0 flex items-center justify-center mt-1">
-              <img alt="Avatar" class="w-full h-full rounded-full object-cover border border-primary/20 shadow-sm ${person.imagePosition || ''}" src="${person.chatAvatar}" />
+              ${renderChatAvatarHTML(person)}
             </div>
             <div class="chat-bubble-ai p-6 rounded-xl rounded-tl-none">
               ${htmlContent}
@@ -587,7 +608,7 @@
         bubble.innerHTML = `
           <div class="flex gap-4 items-start max-w-[85%]">
             <div class="w-8 h-8 rounded-full flex-shrink-0 flex items-center justify-center mt-1">
-              <img alt="Avatar" class="w-full h-full rounded-full object-cover border border-primary/20 shadow-sm ${person.imagePosition || ''}" src="${person.chatAvatar}" />
+              ${renderChatAvatarHTML(person)}
             </div>
             <div class="chat-bubble-ai p-6 rounded-xl rounded-tl-none">
               <p id="${contentId}" class="chat-text-content font-body"></p>
@@ -649,7 +670,7 @@
           <div id="${typingId}" class="flex flex-col items-start mt-6">
             <div class="flex gap-4 items-start max-w-[85%]">
               <div class="w-8 h-8 rounded-full flex-shrink-0 flex items-center justify-center mt-1">
-                <img alt="Avatar" class="w-full h-full rounded-full object-cover border border-primary/20 shadow-sm" src="${person.chatAvatar}" />
+                ${renderChatAvatarHTML(person)}
               </div>
               <div class="bg-surface-container-lowest border border-outline-variant/10 p-4 rounded-xl rounded-tl-none shadow-sm">
                 <div class="typing-indicator"><span></span><span></span><span></span></div>

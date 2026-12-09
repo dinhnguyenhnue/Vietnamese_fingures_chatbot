@@ -565,19 +565,25 @@ figures.forEach((person, i) => {
   g.userData.ppos = pos;
 
   // ── CSS3D image ───────────────────────────────────────────────────
+  const figImgSrc = person.image || person.headerAvatar || person.avatar || '';
   const imgEl = document.createElement('img');
   imgEl.className = 'fig-img';
-  imgEl.src = person.image || person.headerAvatar || person.avatar || '';
   imgEl.alt = person.name;
-  imgEl.onerror = () => {
-    // Fallback: colored div with initials
-    imgEl.style.display = 'none';
-    fallback.style.display = 'flex';
-  };
 
   const fallback = document.createElement('div');
   fallback.style.cssText = `width:200px;height:280px;display:none;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:48px;color:rgba(212,175,55,0.5);background:#0c0306;border-radius:2px;`;
   fallback.textContent = person.name.charAt(0);
+
+  if (figImgSrc) {
+    imgEl.src = figImgSrc;
+    imgEl.onerror = () => {
+      imgEl.style.display = 'none';
+      fallback.style.display = 'flex';
+    };
+  } else {
+    imgEl.style.display = 'none';
+    fallback.style.display = 'flex';
+  }
 
   const wrapper = document.createElement('div');
   // pointer-events:none fixes hover detection — prevents CSS3D from blocking WebGL mouse events

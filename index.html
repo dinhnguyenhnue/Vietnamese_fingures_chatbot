@@ -801,15 +801,21 @@
         card.href = `detail.html?id=${p.id}`;
         card.className = "card-element rounded-xl overflow-hidden flex flex-col shadow-2xl";
 
-        const image = p.image || p.headerAvatar || p.avatar || "placeholder.jpg";
+        const image = p.image || p.headerAvatar || p.avatar || "";
         const name = p.name || "Danh nhân";
         const lifespan = p.lifespan || "Lịch sử";
         const title = p.title || "Văn hóa Việt";
         const quote = p.quote ? p.quote.toString().replace(/^"|"$/g, '') : "Để lại di sản cho muôn đời sau...";
+        const icon = p.sidebarIcon || "person";
+        const imgMarkup = image
+          ? `<img src="${image}" alt="${name}">`
+          : `<div class="w-full h-full flex flex-col items-center justify-center bg-gradient-to-b from-[#3d060a] via-[#240305] to-[#120102] text-accent/55">
+               <span class="material-symbols-outlined" style="font-size:64px;">${icon}</span>
+             </div>`;
 
         card.innerHTML = `
           <div class="card-img-wrap">
-            <img src="${image}" alt="${name}">
+            ${imgMarkup}
             <div class="card-img-overlay"></div>
             <div class="card-title-badge">${title}</div>
             <div class="card-name-overlay">
