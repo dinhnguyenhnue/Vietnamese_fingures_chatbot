@@ -544,8 +544,8 @@
         class="mt-20 pt-8 border-t border-outline-variant/10 flex justify-between items-center text-stone-400 text-sm tracking-widest uppercase font-bold">
         <div>© 2026 TINH HOA VIỆT - DI SẢN VĂN HÓA</div>
         <div class="flex gap-6">
-          <a class="hover:text-primary transition-colors" href="#">TÀI LIỆU THAM KHẢO</a>
-          <a class="hover:text-primary transition-colors" href="#">BẢN QUYỀN NỘI DUNG</a>
+          <a class="hover:text-primary transition-colors" href="tailieu.html">TÀI LIỆU THAM KHẢO</a>
+          <span>NỘI DUNG PHỤC VỤ HỌC TẬP &amp; NGHIÊN CỨU</span>
         </div>
       </footer>
     </main>
@@ -914,13 +914,13 @@
          
          feedback.classList.remove('hidden');
          if (chosen === correctAns) {
-            feedback.innerHTML = '<span class="material-symbols-outlined text-lg align-middle mr-1">check_circle</span> Trả lời chính xác!';
-            feedback.className = 'feedback-msg mt-4 text-center rounded-lg p-3 bg-green-50 text-green-700 font-bold border border-green-200';
+            feedback.innerHTML = '<div class="flex items-center justify-between gap-2"><span><span class="material-symbols-outlined text-lg align-middle mr-1">check_circle</span> Trả lời chính xác!</span><button type="button" onclick="resetQuizItem(this)" class="text-xs underline font-semibold opacity-80 hover:opacity-100 shrink-0">Làm lại</button></div>';
+            feedback.className = 'feedback-msg mt-4 rounded-lg p-3 bg-green-50 text-green-700 font-bold border border-green-200';
             btn.classList.add('bg-green-600', 'text-white', 'border-green-600', 'opacity-100');
             btn.classList.remove('border-primary', 'text-primary', 'border-stone-400', 'text-stone-500', 'opacity-50');
          } else {
-            feedback.innerHTML = '<span class="material-symbols-outlined text-lg align-middle mr-1">cancel</span> Chưa chính xác! Hãy đọc kỹ lại bài học nhé.';
-            feedback.className = 'feedback-msg mt-4 text-center rounded-lg p-3 bg-red-50 text-red-700 font-bold border border-red-200';
+            feedback.innerHTML = '<div class="flex items-center justify-between gap-2"><span><span class="material-symbols-outlined text-lg align-middle mr-1">cancel</span> Chưa chính xác! Hãy đọc kỹ lại bài học nhé.</span><button type="button" onclick="resetQuizItem(this)" class="text-xs underline font-semibold opacity-80 hover:opacity-100 shrink-0">Làm lại</button></div>';
+            feedback.className = 'feedback-msg mt-4 rounded-lg p-3 bg-red-50 text-red-700 font-bold border border-red-200';
             btn.classList.add('bg-red-500', 'text-white', 'border-red-500', 'opacity-100');
             btn.classList.remove('border-primary', 'text-primary', 'border-stone-400', 'text-stone-500', 'opacity-50');
             
@@ -928,11 +928,26 @@
             btns.forEach(b => {
                if(b.textContent.trim() === 'Đúng' && correctAns === 'Đ') {
                   b.classList.add('bg-green-600', 'text-white', 'border-green-600', 'opacity-100');
+                  b.classList.remove('border-primary', 'text-primary', 'opacity-50');
                } else if (b.textContent.trim() === 'Sai' && correctAns === 'S') {
                   b.classList.add('bg-green-600', 'text-white', 'border-green-600', 'opacity-100');
+                  b.classList.remove('border-stone-400', 'text-stone-500', 'opacity-50');
                }
             });
          }
+      }
+
+      window.resetQuizItem = function(resetBtn) {
+         const container = resetBtn.closest('.quiz-item');
+         const feedback = container.querySelector('.feedback-msg');
+         const btns = container.querySelectorAll('div.flex.gap-4 > button');
+         btns.forEach(b => {
+            b.disabled = false;
+            b.classList.remove('bg-green-600', 'bg-red-500', 'text-white', 'border-green-600', 'border-red-500', 'opacity-50', 'opacity-100', 'cursor-not-allowed');
+            b.classList.add('active:scale-95');
+         });
+         feedback.classList.add('hidden');
+         feedback.innerHTML = '';
       }
 
       // 5. Render Resources

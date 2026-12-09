@@ -3,9 +3,8 @@ const danhNhanData = [
     id: "chu-van-an",
     name: "Chu Văn An",
     sidebarIcon: "school",
-    posterImage: "https://drive.google.com/thumbnail?id=1zFYPqzeE11TRbfLJtrQrVzHPrHs4kIHM&sz=w1000",
-    infographicImage: "https://drive.google.com/thumbnail?id=1p9eJ6eg5jfY-u6PZCyw0kWbuR4igZQhe&sz=w1000",
-    title: "Vạn Thế Sư Biểu",
+    posterImage: "https://drive.google.com/thumbnail?id=1zFYPqzeE11TRbfLJtrQrVzHPrHs4kIHM&sz=w1600",
+    infographicImage: "https://drive.google.com/thumbnail?id=1zFYPqzeE11TRbfLJtrQrVzHPrHs4kIHM&sz=w1600",
     quote: '"Ta chưa từng thấy người nào không có phẩm hạnh mà có thể dạy bảo người khác thành người có đức."',
     bioTitle: "Tiểu sử",
     bio: "Chu Văn An (1292 – 1370), tên thật là Chu An, tự là Linh Triệt, hiệu là Tiều Ẩn. Ông là một nhà giáo, thầy thuốc, đại quan dưới triều Trần. Được tôn vinh là \"Vạn thế sư biểu\" (Người thầy mẫu mực của muôn đời), ông nổi tiếng với sự cương trực, thanh liêm và học vấn uyên thâm.",
@@ -400,7 +399,8 @@ const danhNhanData = [
     id: "nguyen-trai",
     name: "Nguyễn Trãi",
     sidebarIcon: "history_edu",
-    infographicImage: "https://drive.google.com/thumbnail?id=1Tz8kbLXOaKXofic3Ufx-f0dLY3NDP4_u&sz=w1000",
+    posterImage: "https://drive.google.com/thumbnail?id=1Tz8kbLXOaKXofic3Ufx-f0dLY3NDP4_u&sz=w1600",
+    infographicImage: "https://drive.google.com/thumbnail?id=1Tz8kbLXOaKXofic3Ufx-f0dLY3NDP4_u&sz=w1600",
     title: "Mưu phạt tâm công",
     quote: '"Việc nhân nghĩa cốt ở yên dân / Quân điếu phạt trước lo trừ bạo."',
     bioTitle: "Tiểu sử",
@@ -1049,8 +1049,8 @@ const danhNhanData = [
       "Bà phản kháng thế nào trước thói trọng nam khinh nữ?",
       "Tại sao thơ bà vừa tục lại vừa trong sáng?"
     ],
-    posterImage: "https://drive.google.com/thumbnail?id=1ZDqOPNUZx0RGzz75gt_38pVVPgWrsh2b&sz=w1000",
-    infographicImage: "https://drive.google.com/thumbnail?id=1CGC54spCNe1qCZn06WunPQI_yGsld_0H&sz=w1000",
+    posterImage: "https://drive.google.com/thumbnail?id=1ZDqOPNUZx0RGzz75gt_38pVVPgWrsh2b&sz=w1600",
+    infographicImage: "https://drive.google.com/thumbnail?id=1ZDqOPNUZx0RGzz75gt_38pVVPgWrsh2b&sz=w1600",
     chatRole: "Bà chúa thơ Nôm",
     gemLink: "https://gemini.google.com/gem/1i7dppJR9xh7TbnzBp-s9BblbrUFl6Hd9?usp=sharing",
     initialAIChat: `
@@ -1074,9 +1074,9 @@ const danhNhanData = [
         items: [
           {
             title: "Infographic Về Danh Nhân",
-            link: "https://drive.google.com/file/d/152cyWUGj6oFhtg_MqHuHq-f4wUE2vPvc/view",
+            link: "https://drive.google.com/file/d/1ZDqOPNUZx0RGzz75gt_38pVVPgWrsh2b/view?usp=drive_link",
             type: "image",
-            thumbnail: "https://drive.google.com/thumbnail?id=1CGC54spCNe1qCZn06WunPQI_yGsld_0H&sz=w1000"
+            thumbnail: "https://drive.google.com/thumbnail?id=1ZDqOPNUZx0RGzz75gt_38pVVPgWrsh2b&sz=w1000"
           }
         ]
       }
