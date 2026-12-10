@@ -124,6 +124,13 @@ const danhNhanData = [
         categoryDesc: "Dùng cho phần Tôn vinh, UNESCO vinh danh",
         items: [
           {
+            title: "Ảnh tượng Chu Văn An (H17)",
+            desc: "Tượng danh nhân",
+            link: "https://drive.google.com/file/d/1f3TrS4l9uKvYXCBZ2sIXCSVuLVyOdA7D/view?usp=sharing",
+            thumbnail: "https://drive.google.com/thumbnail?id=1f3TrS4l9uKvYXCBZ2sIXCSVuLVyOdA7D&sz=w1000",
+            type: "image"
+          },
+          {
             title: "Sự kiện UNESCO vinh danh",
             desc: "Minh họa quá trình vinh danh Chu Văn An là danh nhân văn hóa thế giới",
             link: "https://drive.google.com/file/d/1MtNtGHGjWW--Vmz2_yHXSFPI0AuW0hqt/view?usp=drive_link",
@@ -452,7 +459,8 @@ const danhNhanData = [
           { title: "Dư địa chí", link: "https://drive.google.com/file/d/1s7XhCX4TWYDrjTfcyd_0GLaQjdbfrZsa/view?usp=sharing", type: "image", thumbnail: "https://drive.google.com/thumbnail?id=1s7XhCX4TWYDrjTfcyd_0GLaQjdbfrZsa&sz=w1000" },
           { title: "Ức Trai thi tập", link: "https://drive.google.com/file/d/1c1sstUWKZINbTQh58KaAPm23gN_koRoX/view?usp=sharing", type: "image", thumbnail: "https://drive.google.com/thumbnail?id=1c1sstUWKZINbTQh58KaAPm23gN_koRoX&sz=w1000" },
           { title: "Đền thờ Thường Tín", link: "https://drive.google.com/file/d/1iQK8DqjDHgnuUk4Mcx0LpwUfsVGjTEY_/view?usp=sharing", type: "image", thumbnail: "https://drive.google.com/thumbnail?id=1iQK8DqjDHgnuUk4Mcx0LpwUfsVGjTEY_&sz=w1000" },
-          { title: "Đền thờ Côn Sơn", link: "https://drive.google.com/file/d/1ZPAsfWHbjpW7B9ZGUZHlPrFg5UfY5Yhw/view?usp=sharing", type: "image", thumbnail: "https://drive.google.com/thumbnail?id=1ZPAsfWHbjpW7B9ZGUZHlPrFg5UfY5Yhw&sz=w1000" }
+          { title: "Đền thờ Côn Sơn", link: "https://drive.google.com/file/d/1ZPAsfWHbjpW7B9ZGUZHlPrFg5UfY5Yhw/view?usp=sharing", type: "image", thumbnail: "https://drive.google.com/thumbnail?id=1ZPAsfWHbjpW7B9ZGUZHlPrFg5UfY5Yhw&sz=w1000" },
+          { title: "Tượng Nguyễn Trãi", link: "https://drive.google.com/file/d/1pLieaRANYlFk2BUbbXdi8AzguA9DsmI0/view?usp=sharing", type: "image", thumbnail: "https://drive.google.com/thumbnail?id=1pLieaRANYlFk2BUbbXdi8AzguA9DsmI0&sz=w1000" }
         ]
       }
     ],
@@ -589,7 +597,7 @@ const danhNhanData = [
     bio: "Lê Hữu Trác (1724–1791), biệt hiệu Hải Thượng Lãn Ông, là một đại danh y, nhà văn hóa lớn của Việt Nam thế kỷ 18. Ông không chỉ có y thuật lỗi lạc mà còn đề cao y đức, coi trọng tính mạng con người trên hết. Di sản của ông đặt nền móng vô cùng vững chắc cho nền y học cổ truyền nước nhà.",
     lifespan: "1724 - 1791",
     hometown: "Liêu Xá, Yên Mỹ",
-    image: "",
+    image: "https://drive.google.com/thumbnail?id=1yW52CNguwAPSL-ls6FhmqefGh0TQYxdP&sz=w1000",
     imageCaptionTitle: "Bách khoa Y học",
     imageTitle: "Hải Thượng y tông tâm lĩnh",
     imageDesc: "Tác phẩm đông y đồ sộ nhất Việt Nam gồm 28 tập, 66 quyển.",
@@ -603,8 +611,8 @@ const danhNhanData = [
       "Tại sao ngài lại xưng là Hải Thượng Lãn Ông?",
       "Cảm nghĩ của ông khi chữa bệnh ở phủ Chúa Trịnh?"
     ],
-    chatAvatar: "",
-    headerAvatar: "",
+    chatAvatar: "https://drive.google.com/thumbnail?id=1yW52CNguwAPSL-ls6FhmqefGh0TQYxdP&sz=w1000",
+    headerAvatar: "https://drive.google.com/thumbnail?id=1yW52CNguwAPSL-ls6FhmqefGh0TQYxdP&sz=w1000",
     chatRole: "Đại Y Tôn Lỗi Lạc",
     gemLink: "https://gemini.google.com/gem/1FQqSaFj7d5GPjCfeATDMM5dxmLuFSmKE?usp=sharing",
     initialAIChat: `
@@ -627,6 +635,12 @@ const danhNhanData = [
         categoryTitle: "Hình ảnh tư liệu",
         items: [
           {
+            title: "Ảnh chân dung Lê Hữu Trác",
+            link: "https://drive.google.com/file/d/1yW52CNguwAPSL-ls6FhmqefGh0TQYxdP/view?usp=drive_link",
+            thumbnail: "https://drive.google.com/thumbnail?id=1yW52CNguwAPSL-ls6FhmqefGh0TQYxdP&sz=w1000",
+            type: "image"
+          },
+          {
             title: "Cuốn Hải thượng y tông tâm lĩnh",
             desc: "Bộ bách khoa toàn thư y học cổ truyền có giá trị lịch sử và thực tiễn to lớn",
             link: "https://drive.google.com/file/d/1ec51mt_WQ4BO-ZxpAFOQzmZUddsCgt2Z/view?usp=drive_link",
@@ -638,6 +652,13 @@ const danhNhanData = [
             desc: "Tác phẩm ghi chép chuyến đi chữa bệnh ở kinh thành của Lê Hữu Trác",
             link: "https://drive.google.com/file/d/1RExevuG5-0-YyiVMjRfTXTaJwTVERCe-/view?usp=drive_link",
             thumbnail: "https://drive.google.com/thumbnail?id=1RExevuG5-0-YyiVMjRfTXTaJwTVERCe-&sz=w1000",
+            type: "image"
+          },
+          {
+            title: "Tượng đài Lê Hữu Trác",
+            desc: "Tượng đài vinh danh Hải Thượng Lãn Ông Lê Hữu Trác tại khu di tích",
+            link: "https://drive.google.com/file/d/1h7ttHDG71SDYNyCgF2uYXbbOW3RtAp9f/view?usp=drive_link",
+            thumbnail: "https://drive.google.com/thumbnail?id=1h7ttHDG71SDYNyCgF2uYXbbOW3RtAp9f&sz=w1000",
             type: "image"
           },
           {
@@ -663,6 +684,7 @@ const danhNhanData = [
         type: "text_media",
         title: "2. Cuộc đời",
         html: "<p>Lê Hữu Trác hiệu là Hải Thượng Lãn Ông, sinh ra tại thôn Văn Xá, làng Liêu Xá, huyện Đường Hào, phủ Thượng Hồng, tỉnh Hải Dương (nay thuộc xã Hoàng Hữu Nam, huyện Yên Mỹ, tỉnh Hải Dương). Tuy nhiên ông sống nhiều ở quê mẹ xứ Bầu Thượng, xã Tĩnh Diệm, huyện Hương Sơn, tỉnh Hà Tĩnh (nay là xã Sơn Quang, huyện Hương Sơn). Ông là con thứ bảy của Lê Hữu Mưu và bà Bùi Thị Thưởng. Dòng họ của ông có truyền thống khoa bảng, năm Kỷ Mùi (1739) Lê Hữu Trác 20 tuổi thì cha qua đời, ông rời kinh thành về nhà, vừa trông nom gia đình, vừa chăm chỉ đèn sách, thi vào tam trường, sau đó không thi nữa.</p><p class='mt-3'><strong>Hải Thượng Lãn Ông:</strong> Hải Thượng là hai chữ đầu của quê cha (Hải Dương) và quê mẹ (Bầu Thượng); Lãn ông nghĩa là “ông lười” ngụ ý lười biếng với danh lợi.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=1yW52CNguwAPSL-ls6FhmqefGh0TQYxdP&sz=w1000", url: "https://drive.google.com/file/d/1yW52CNguwAPSL-ls6FhmqefGh0TQYxdP/view?usp=drive_link" },
         task: "Tóm tắt những hoạt động tiêu biểu trong cuộc đời của Lê Hữu Trác đối với nền y học nước nhà.",
         taskUrl: "https://aseanmotbian.my.canva.site/hoatdongcuocdoilehuutrac"
       },
@@ -709,7 +731,8 @@ const danhNhanData = [
         id: "s5",
         type: "text_media",
         title: "5. Lịch sử vinh danh",
-        html: "<p>Lê Hữu Trác được tôn vinh là ông tổ của ngành y học cổ truyền Việt Nam. Năm 2023, Đại hội đồng UNESCO lần thứ 42 đã thông qua Nghị quyết kỷ niệm 300 năm ngày sinh của ông. Tối ngày 27/12/2024, lễ kỷ niệm trang trọng được tổ chức tại Hà Tĩnh đón bằng vinh danh của UNESCO và xếp hạng di tích quốc gia đặc biệt.</p>"
+        html: "<p>Lê Hữu Trác được tôn vinh là ông tổ của ngành y học cổ truyền Việt Nam. Năm 2023, Đại hội đồng UNESCO lần thứ 42 đã thông qua Nghị quyết kỷ niệm 300 năm ngày sinh của ông. Tối ngày 27/12/2024, lễ kỷ niệm trang trọng được tổ chức tại Hà Tĩnh đón bằng vinh danh của UNESCO và xếp hạng di tích quốc gia đặc biệt.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=1h7ttHDG71SDYNyCgF2uYXbbOW3RtAp9f&sz=w1000", url: "https://drive.google.com/file/d/1h7ttHDG71SDYNyCgF2uYXbbOW3RtAp9f/view?usp=drive_link" }
       },
       {
         id: "s6",
@@ -793,7 +816,7 @@ const danhNhanData = [
     bio: "Nguyễn Du (1765–1820), tự Tố Như, là nhà thơ lớn nhất của văn học trung đại Việt Nam. Sống trong giai đoạn lịch sử đầy biến động, ông thấu hiểu sâu sắc nỗi thống khổ của nhân dân. Qua các tác phẩm của mình, đặc biệt là Truyện Kiều, ông đã đưa ngôn ngữ tiếng Việt (chữ Nôm) lên đỉnh cao nghệ thuật.",
     lifespan: "1765 - 1820",
     hometown: "Nghi Xuân, Hà Tĩnh",
-    image: "",
+    image: "https://drive.google.com/thumbnail?id=19LwP_dwBoL0hDWBninQFfTEJo4wU8mnR&sz=w1000",
     imageCaptionTitle: "Tác phẩm kiệt xuất",
     imageTitle: "Truyện Kiều",
     imageDesc: "Tuyệt tác gồm 3254 câu thơ lục bát khơi gợi lòng trắc ẩn của bao thế hệ.",
@@ -807,8 +830,8 @@ const danhNhanData = [
       "Ngài nghĩ gì về chữ Tâm và chữ Tài?",
       "Truyện Kiều được sáng tác lấy cảm hứng từ đâu?"
     ],
-    chatAvatar: "",
-    headerAvatar: "",
+    chatAvatar: "https://drive.google.com/thumbnail?id=19LwP_dwBoL0hDWBninQFfTEJo4wU8mnR&sz=w1000",
+    headerAvatar: "https://drive.google.com/thumbnail?id=19LwP_dwBoL0hDWBninQFfTEJo4wU8mnR&sz=w1000",
     chatRole: "đại thi hào Văn Học",
     gemLink: "https://gemini.google.com/gem/1KvJP34yNqYLU81xnZ7SyxBZ3ACmvn3-q?usp=sharing",
     initialAIChat: `
@@ -902,6 +925,7 @@ const danhNhanData = [
         type: "text_media",
         title: "2. Cuộc đời",
         html: "<p>Nguyễn Du (1765-1820), tên chữ là Tố Như, hiệu Thanh Hiên, sinh tại Thăng Long. Cha là Tham tụng (Tể tướng) Nguyễn Nghiễm quê ở làng Tiên Điền, Nghi Xuân, Hà Tĩnh. Dòng họ Nguyễn Tiên Điền có truyền thống khoa bảng vang danh cả nước. Mẹ ông là bà Trần Thị Tần, người Bắc Ninh có tài hát xướng dân ca nổi tiếng.</p><p class='mt-3'>Tài năng thiên bẩm kết hợp cùng cuộc đời chìm nổi, đi nhiều, thấu hiểu cảnh ngộ bá tánh đã trui rèn nên một nhân cách văn hóa vĩ đại của dân tộc. Ông là người yêu nước sắt son và có công đầu trong việc chuẩn hóa, nâng tầm ngôn ngữ tiếng Việt dân tộc.</p>",
+        media: { type: "image", src: "https://drive.google.com/thumbnail?id=19LwP_dwBoL0hDWBninQFfTEJo4wU8mnR&sz=w1000", url: "https://drive.google.com/file/d/19LwP_dwBoL0hDWBninQFfTEJo4wU8mnR/view?usp=drive_link" },
         task: "Xây dựng thẻ hồ sơ thông tin về cuộc đời danh nhân Nguyễn Du.",
         taskUrl: "https://aseanmotbian.my.canva.site/hosodanhnhannguyendu"
       },
@@ -1031,10 +1055,10 @@ const danhNhanData = [
     bio: "Hồ Xuân Hương (sống vào cuối thế kỷ 18 - đầu thế kỷ 19), được mệnh danh là 'Bà chúa thơ Nôm', là một trong những hiện tượng văn học độc đáo và xuất chúng nhất trong lịch sử văn học trung đại Việt Nam. Bằng ngòi bút tài hoa, sắc sảo và mang đậm chất trào phúng dân gian, bà đã mạnh mẽ xé toạc bức màn đạo đức giả của giới nho sĩ phong kiến đương thời. Thơ Hồ Xuân Hương không chỉ là tiếng cười mỉa mai, lên án những lề thói Nho giáo hà khắc mà còn là tiếng khóc xót xa, đồng cảm cho thân phận bọt bèo của người phụ nữ chịu kiếp đa thê lẽ mọn. Vượt lên trên bi kịch cá nhân, các tác phẩm của bà chói lọi tinh thần nhân văn sâu sắc, ngợi ca sức sống phồn thực mãnh liệt và kiên cường đòi hỏi quyền bình đẳng, tự do yêu đương cho phái đẹp. Những cống hiến phi thường ấy đã đưa bà trở thành Danh nhân Văn hóa Thế giới được UNESCO vinh danh.",
     lifespan: "1772 - 1822",
     hometown: "Quỳnh Lưu, Nghệ An",
-    image: "",
-    avatar: "",
-    headerAvatar: "",
-    chatAvatar: "",
+    image: "https://drive.google.com/thumbnail?id=1AzvhHjcTsxkEDlMojYSiUV8IF4cWhG9Z&sz=w1000",
+    avatar: "https://drive.google.com/thumbnail?id=1AzvhHjcTsxkEDlMojYSiUV8IF4cWhG9Z&sz=w1000",
+    headerAvatar: "https://drive.google.com/thumbnail?id=1AzvhHjcTsxkEDlMojYSiUV8IF4cWhG9Z&sz=w1000",
+    chatAvatar: "https://drive.google.com/thumbnail?id=1AzvhHjcTsxkEDlMojYSiUV8IF4cWhG9Z&sz=w1000",
     imagePosition: "object-top",
     imageCaptionTitle: "Đấu tranh vì phụ nữ",
     imageTitle: "Thơ Nôm Hồ Xuân Hương",
@@ -1077,6 +1101,12 @@ const danhNhanData = [
             link: "https://drive.google.com/file/d/1ZDqOPNUZx0RGzz75gt_38pVVPgWrsh2b/view?usp=drive_link",
             type: "image",
             thumbnail: "https://drive.google.com/thumbnail?id=1ZDqOPNUZx0RGzz75gt_38pVVPgWrsh2b&sz=w1000"
+          },
+          {
+            title: "Chân dung",
+            link: "https://drive.google.com/file/d/1AzvhHjcTsxkEDlMojYSiUV8IF4cWhG9Z/view?usp=drive_link",
+            type: "image",
+            thumbnail: "https://drive.google.com/thumbnail?id=1AzvhHjcTsxkEDlMojYSiUV8IF4cWhG9Z&sz=w1000"
           }
         ]
       }
